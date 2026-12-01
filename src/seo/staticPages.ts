@@ -35,8 +35,8 @@ import {
   textDirection,
 } from "../guides/locales.ts";
 import type { GuideLocale } from "../guides/locales.ts";
-import { EVIDENCE_PREFIX, inlineText, parseMarkdown, withoutRepeatedUpdatedLine } from "../guides/markdown.ts";
-import type { Block, Inline, ListBlock } from "../guides/markdown.ts";
+import { EVIDENCE_PREFIX, inlineText, parseMarkdown, tablePresentation, withoutRepeatedUpdatedLine } from "../guides/markdown.ts";
+import type { Block, Inline, ListBlock, TableBlock } from "../guides/markdown.ts";
 import { resolveQuickAnswers } from "../guides/moneyQuickAnswers.ts";
 import { moneyQuickAnswersFor } from "../guides/moneyQuickAnswersLocales.ts";
 import { RENTING_COPY, RENTING_MOVE_OUT_STEPS, RENTING_STEPS } from "../guides/rentingJourneyData.ts";
@@ -182,6 +182,22 @@ function renderList(block: ListBlock, context: RenderContext): string {
   return `<${tag}${start}>${items}</${tag}>`;
 }
 
+/** The same table markup as the app (GuideMarkdown.tsx). */
+function renderTable(table: TableBlock, context: RenderContext): string {
+  const { label, rowHeaders } = tablePresentation(table);
+  const cell = (nodes: Inline[], column: number, header: boolean) => {
+    const align = table.align[column] ? ` class="align-${table.align[column]}"` : "";
+    const content = renderInline(nodes, context);
+    if (header && nodes.length > 0) return `<th scope="col"${align}>${content}</th>`;
+    if (!header && column === 0 && rowHeaders) return `<th scope="row"${align}>${content}</th>`;
+    return `<td${align}>${content}</td>`;
+  };
+  const row = (cells: Inline[][], header: boolean) => `<tr>${cells.map((nodes, column) => cell(nodes, column, header)).join("")}</tr>`;
+  const body = table.rows.length > 0 ? `<tbody>${table.rows.map((cells) => row(cells, false)).join("")}</tbody>` : "";
+  const name = label ? ` aria-label="${escapeHtml(label)}"` : "";
+  return `<div class="guide-table" role="region"${name} tabindex="0"><table><thead>${row(table.header, true)}</thead>${body}</table></div>`;
+}
+
 export function renderBlocks(blocks: Block[], context: RenderContext): string {
   return blocks
     .map((block) => {
@@ -196,6 +212,8 @@ export function renderBlocks(blocks: Block[], context: RenderContext): string {
           return renderList(block, context);
         case "blockquote":
           return `<blockquote>${renderBlocks(block.children, context)}</blockquote>`;
+        case "table":
+          return renderTable(block, context);
         case "rule":
           return "<hr>";
       }
