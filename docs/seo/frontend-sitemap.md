@@ -22,9 +22,11 @@ for 3 h 50 min and to 10 more for 1 h 52 min. The backend sitemap has no
     Hubs and homes get none, because no single reliable date describes them.
   - Any release artifact yields exactly the sitemap of the pages it serves,
     including an older one restored by a rollback.
-  - `build:release` writes `dist/sitemap.xml` and fails if it does not list
-    exactly the canonical inventory. The existing check against the backend
-    sitemap stays as a publication-consistency check at build time.
+  - `build:release` writes `dist/sitemap.xml` and fails unless it lists exactly
+    the release's canonical pages, once each, with the published locales as
+    hreflang and each Guide's lastmod (`scripts/seo/release-sitemap.mjs`). The
+    reference is the backend content catalogue. The public sitemap describes the
+    live release, so a build only reports its difference from it.
 - **Two-phase publication** (`scripts/edge/publish-sitemap.mjs`), run by the
   deploy workflow from its own commit, so rollbacks to older releases get the
   same handling:

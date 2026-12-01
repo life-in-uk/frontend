@@ -221,7 +221,7 @@ npx vite preview --host 127.0.0.1 --port 4173          # serves dist/<path>/inde
   is the only deployable build. It requires a public https origin, prerenders
   with the same pipeline (`scripts/seo/`), writes `dist/seo-redirects.json`
   (zh-CN short URLs → 301 → `/zh-CN/…`), validates every page against the
-  published inventory and the backend sitemap, and exits nonzero on any
+  published inventory, its own sitemap included, and exits nonzero on any
   problem. Hosting requirements: `docs/seo-hosting.md`.
 - `npm run test:seo:browser` checks every sitemap URL as raw HTML, the app
   taking over with JavaScript, and no-JS phone layouts (Urdu RTL).
