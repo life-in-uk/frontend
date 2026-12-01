@@ -2,7 +2,7 @@
 #
 # One job, because every step needs the previous one's output: lint and unit
 # tests, the production release build (type-check, prerender, SEO validation
-# against the inventory and backend sitemap), release-output checks, the
+# against the inventory), release-output checks, the
 # generated CloudFront function, and the whole hosting contract on the local
 # edge emulator. The build reads the public production Guide API
 # (https://lifeinuk.info/api, read-only GETs) so pages are checked against the

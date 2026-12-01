@@ -1,0 +1,2740 @@
+{
+"catalogue": [
+[
+"health-and-care-worker-visa",
+"work-visa"
+],
+[
+"adult-social-care-worker-sponsorship",
+"work-visa"
+],
+[
+"find-uk-jobs-with-visa-sponsorship",
+"work-visa"
+],
+[
+"check-skilled-worker-job-offer",
+"work-visa"
+],
+[
+"uk-options-after-graduation",
+"work-visa"
+],
+[
+"graduate-visa-uk",
+"work-visa"
+],
+[
+"uk-self-assessment-register-file-pay",
+"money"
+],
+[
+"uk-paye-tax-codes-national-insurance",
+"money"
+],
+[
+"sending-money-abroad-safely",
+"money"
+],
+[
+"uk-mobile-plans-sim-only-payg",
+"household-services"
+],
+[
+"renting-repairs-damp-mould-england",
+"renting"
+],
+[
+"renting-moving-home-utilities-checklist",
+"renting"
+],
+[
+"uk-credit-history-and-credit-score",
+"money"
+],
+[
+"uk-pet-insurance-vet-fees",
+"household-services"
+],
+[
+"uk-home-insurance-buildings-contents",
+"household-services"
+],
+[
+"uk-home-emergency-cover-vs-service-plan",
+"household-services"
+],
+[
+"uk-energy-tariffs-switching",
+"household-services"
+],
+[
+"uk-car-insurance-cover-before-driving",
+"household-services"
+],
+[
+"uk-broadband-contracts-switching",
+"household-services"
+],
+[
+"uk-breakdown-cover-roadside-assistance",
+"household-services"
+],
+[
+"uk-school-stages-and-year-groups",
+"education"
+],
+[
+"sixth-form-or-fe-college-england",
+"education"
+],
+[
+"send-school-support-england",
+"education"
+],
+[
+"secondary-school-year-7-applications-england",
+"education"
+],
+[
+"school-meals-attendance-and-transport-england",
+"education"
+],
+[
+"primary-school-reception-applications-england",
+"education"
+],
+[
+"joining-school-during-gcses-england",
+"education"
+],
+[
+"joining-school-after-moving-to-uk",
+"education"
+],
+[
+"in-year-school-admissions-england",
+"education"
+],
+[
+"english-language-support-at-school-england",
+"education"
+],
+[
+"choosing-a-school-and-admission-appeals-england",
+"education"
+],
+[
+"visiting-family-uk-visitor-visa-eta",
+"family-visa"
+],
+[
+"national-insurance-number-newcomers",
+"money"
+],
+[
+"renting-moving-out-deposit",
+"renting"
+],
+[
+"renting-broadband",
+"renting"
+],
+[
+"renting-tv-licence",
+"renting"
+],
+[
+"renting-water",
+"renting"
+],
+[
+"renting-energy",
+"renting"
+],
+[
+"renting-council-tax",
+"renting"
+],
+[
+"renting-moving-in-inventory",
+"renting"
+],
+[
+"renting-deposits-fees",
+"renting"
+],
+[
+"renting-tenancy-agreement",
+"renting"
+],
+[
+"renting-finding-viewing",
+"renting"
+],
+[
+"renting-guarantors",
+"renting"
+],
+[
+"renting-referencing-checks",
+"renting"
+],
+[
+"renting-letting-agent-overview",
+"renting"
+],
+[
+"partner-visa-financial-requirement",
+"family-visa"
+],
+[
+"partner-visa-relationship-evidence",
+"family-visa"
+],
+[
+"partner-visa-application-process",
+"family-visa"
+],
+[
+"partner-visa-dependent-children",
+"family-visa"
+],
+[
+"partner-visa-routes-overview",
+"family-visa"
+],
+[
+"skilled-worker-settlement-ilr",
+"work-visa"
+],
+[
+"settlement-british-citizenship",
+"settlement"
+],
+[
+"settlement-earned-settlement-tracker",
+"settlement"
+],
+[
+"settlement-after-ilr",
+"settlement"
+],
+[
+"settlement-other-routes",
+"settlement"
+],
+[
+"settlement-children-dependants",
+"settlement"
+],
+[
+"settlement-application-process",
+"settlement"
+],
+[
+"settlement-documents-evidence",
+"settlement"
+],
+[
+"settlement-english-life-in-uk-test",
+"settlement"
+],
+[
+"settlement-continuous-residence-absences",
+"settlement"
+],
+[
+"settlement-long-residence",
+"settlement"
+],
+[
+"settlement-partner-ilr",
+"settlement"
+],
+[
+"settlement-ilr-overview",
+"settlement"
+],
+[
+"skilled-worker-dependants",
+"work-visa"
+],
+[
+"skilled-worker-job-loss-sponsorship-ends",
+"work-visa"
+],
+[
+"skilled-worker-occupations-salary",
+"work-visa"
+],
+[
+"skilled-worker-sponsorship-cos",
+"work-visa"
+],
+[
+"skilled-worker-switch-extend-change-employer",
+"work-visa"
+],
+[
+"skilled-worker-english-documents",
+"work-visa"
+],
+[
+"skilled-worker-overview",
+"work-visa"
+],
+[
+"registering-with-a-gp-england",
+"health-nhs"
+],
+[
+"open-uk-bank-account-new-arrival",
+"money"
+],
+[
+"nhs-interpreter-language-help-england",
+"health-nhs"
+],
+[
+"visiting-parents-healthcare-england",
+"health-nhs"
+],
+[
+"urgent-dental-care-england",
+"health-nhs"
+],
+[
+"nhs-dentist-england",
+"health-nhs"
+],
+[
+"chinese-medical-records-vaccinations-england",
+"health-nhs"
+],
+[
+"medicines-prescriptions-england",
+"health-nhs"
+],
+[
+"nhs-ihs-costs-england",
+"health-nhs"
+],
+[
+"where-to-go-when-ill-england",
+"health-nhs"
+]
+],
+"topicGuide": {
+"zh-CN": {
+"slug": "partner-visa-dependent-children",
+"category": "family-visa",
+"title": "孩子随伴侣签证一起来英国：先看孩子和你们的关系",
+"summary": "伴侣签证路线下，孩子随父母一方申请时要看什么：基本条件、孩子和英国伴侣的关系（三种情形）、Home Office 指引怎么写“单方负责”和“严重且令人信服的考虑”、另一位父母还在抚养或是否同意、收养和监护、收入住宿、未婚夫/妻和已在英国的孩子。核对日期 2026 年 11 月 15 日。",
+"content": "# 孩子随伴侣签证一起来英国：先看孩子和你们的关系\n\n> **核对日期：2026 年 11 月 15 日。** 这篇只根据当天生效的英国移民规则和 Home Office 公开的指引整理。移民规则经常修改，**以你申请当天的规则为准**。\n>\n> **满足本文提到的某一项要求，不代表签证一定获批。** 孩子的申请要同时满足全部要求，也不能触发 Part Suitability 里的拒签理由；不符合要求的，申请会被拒。[查看官方依据](#guide-evidence-all-requirements-apply)\n>\n> 这篇是一般信息，**不是法律意见，也没有经过律师审核**。孩子随行的情况往往涉及家庭法和个人细节，特别是另一位父母还在抚养、涉及收养或监护时，请咨询在 IAA（移民咨询管理局）注册的移民顾问或律师。\n\n> 这篇只讲英国移民规则 **Appendix FM** 伴侣路线下的孩子：孩子的父亲或母亲持有（或正在申请）伴侣签证，孩子跟着一起申请。父母一方已经定居、孩子可能不需要家庭签证的情况，以及随工作和学生签证的父母申请的，规则不同，不在这篇范围（见第九节）。这篇也不涉及国籍、入籍或护照问题。\n\n## 一、先看三件事\n\n孩子能不能一起申请，**不是自动的**。可以按这个顺序看：\n\n1. **孩子本人**：年龄、有没有结婚、是不是已经独立生活。\n2. **孩子跟着谁**：孩子的父亲或母亲（下面叫“随行的父母一方”）持有或正在申请伴侣签证。[查看官方依据](#guide-evidence-route-is-parent-route)\n3. **孩子和英国这边伴侣的关系**：这决定孩子要满足哪一种情形（见第三节）。\n\n伴侣路线下孩子的要求写在 Appendix FM 本身，不适用工作和学生签证家属使用的 Appendix Children。[查看官方依据](#guide-evidence-appendix-children-not-fm)\n\n## 二、所有孩子都要满足的基本条件\n\n- 申请日**未满 18 岁**；没有结婚或民事伴侣关系；没有组成自己的家庭；没有过独立生活；有证明身份和国籍的护照或其他文件。[查看官方依据](#guide-evidence-basic-requirements)\n- 孩子在英国要有**合适的照护和住宿安排**，并符合英国相关法律。[查看官方依据](#guide-evidence-care-arrangements)\n- 入境签证申请中，如果 Home Office 认为孩子的父母或父母的伴侣**会对孩子构成风险**，申请必须被拒。[查看官方依据](#guide-evidence-safeguarding-refusal)\n- 收入和住宿也要符合要求（见第八节）。\n\n## 三、关键：孩子和英国这边的伴侣是什么关系\n\n除了基本条件，孩子还要符合下面**三种情形之一**：[查看官方依据](#guide-evidence-three-limbs)\n\n- **情形一：英国伴侣也是孩子的父母**。例如孩子是你们两人的孩子。\n- **情形二：随行的父母一方对孩子负“单方责任”**，也就是这位父母一直并且现在仍然负责孩子成长中的重要决定（见第四节）。常见于孩子是申请人以前关系中的孩子，英国伴侣不是孩子的父母。\n- **情形三：有严重且令人信服的家庭或其他考虑**，使拒绝孩子入境不可取，并且已为孩子安排好合适的照护。\n\n几点说明：\n\n- 规则里的“父母”指**亲生父母、法律上的父母**（例如孩子出生时生母的配偶或民事伴侣），以及**符合条件的养父母**。**继父母不在这个定义里**，所以英国伴侣是孩子的继父或继母时，不能按情形一，要看情形二或情形三。[查看官方依据](#guide-evidence-parent-definition)\n- 这三种情形**没有按孩子是否在婚姻中出生来区分**；你们是已婚、民事伴侣、未婚伴侣还是未婚夫/妻，都适用同样的三种情形。[查看官方依据](#guide-evidence-no-birth-status-distinction)\n- **境内和境外的写法不同**：孩子已经在英国、申请居留的，情形二除了“单方负责”，还可以是孩子**通常和随行的父母一方生活，而不和另一位父母生活**。在英国境外申请入境签证**没有**这个选项，只能看单方负责（或情形一、情形三）。[查看官方依据](#guide-evidence-in-country-normally-lives-with)\n- 这个境内选项只是满足情形二的一种方式：孩子**仍要满足年龄、照护安排、收入和住宿等其他全部要求**，随行的父母一方也要已经或同时获批伴侣居留。和孩子住在一起本身，不代表申请一定获批。规则没有解释“通常一起生活”具体怎么认定；Home Office 的 Family life 指引在**父母路线**部分说明过这个说法可以用哪些材料证明（例如学校、医生等机构的信件），但那一段不是为孩子随伴侣签证写的。[查看官方依据](#guide-evidence-in-country-normally-lives-with)\n\n## 四、“单方负责”是什么意思\n\n移民规则**没有定义**“单方负责”（sole responsibility）。Home Office 的儿童指引（Annex FM 3.2）是工作人员处理孩子申请时参考的说明，现行 Family life 指引在讲 Appendix FM 下孩子的申请时也指向它。[查看官方依据](#guide-evidence-children-guidance-pointer) 这份儿童指引原本是为旧规则 Part 8 中使用同样表述的段落写的，下面只介绍它本身怎么写，最终由 Home Office 按全部证据判断。\n\n- **指引的说法**：单方负责指孩子的抚养责任实际上**主要由这一位父母承担**。这位父母要证明，自己（通常是较长时间以来）一直并且现在仍然对孩子成长中的**重要决定负最终责任**，为孩子提供**大部分经济和情感支持**，并且一直保持对孩子的照护和管教。[查看官方依据](#guide-evidence-sole-responsibility-guidance)\n- **分隔两地时**：日常照顾只能交给别人。指引希望照顾孩子的亲属是主张单方负责一方的亲属，而不是另一位父母的亲属；这位父母仍要证明自己保留了对孩子成长的最终责任，并提供大部分经济和情感支持。[查看官方依据](#guide-evidence-sole-responsibility-separated)\n- **会看哪些情况**：指引列出的因素包括分开了多久、出国前孩子由谁照顾、之后谁负责日常照顾、谁按什么比例负担费用、谁决定孩子住在哪里、上什么学校、宗教等重要事情、和孩子保持联系的程度，以及另一位父母和其亲属在照顾中的角色。这些因素不是穷尽的。[查看官方依据](#guide-evidence-sole-responsibility-factors)\n- **抚养令**：指引写道，英国法院的居住令（或原有的抚养令）把孩子交给**已在英国定居或正获准定居**的父母时，一般应被接受为满足单方负责的证据；境外的抚养令要在英国法院登记后才可能被承认。持伴侣签证的父母**还没有定居**，这段说明并不直接对应；有没有抚养令，都要准备能说明实际由谁负责孩子的其他材料。[查看官方依据](#guide-evidence-custody-order-guidance)\n- **不要和父母路线混在一起**：父母路线用的是另一个说法 sole parental responsibility（单方父母责任），Family life 指引对它的解释写在父母路线部分，不能直接拿来判断孩子随伴侣签证的情形。[查看官方依据](#guide-evidence-parent-route-term-differs)\n\n## 五、另一位亲生父母还在参与抚养\n\n如果另一位亲生父母仍参与孩子的成长，要注意：判断单方负责时，指引把另一位父母和其亲属在照顾中扮演的角色列为要考虑的因素。[查看官方依据](#guide-evidence-sole-responsibility-factors) 这种情况下，可能要看情形三（严重且令人信服的考虑）；孩子达不到要求时，Home Office 还须考虑例外情况。[查看官方依据](#guide-evidence-children-guidance-pointer)\n\n**另一位父母是否同意**：移民规则没有把另一位父母同意列为孩子随伴侣签证的单独条件。不过，Home Office 评估例外情况时，指引把“是否已证明随行父母负单方责任，或孩子的另一位父母已同意孩子搬到英国、并且这样做符合孩子最佳利益”列为要考虑的因素。[查看官方依据](#guide-evidence-other-parent-consent-factor) 带孩子离开所在国家是否需要另一位父母同意，还要看当地法律，本文不涉及。这类情况请先咨询在 IAA 注册的移民顾问或律师。\n\n## 六、“严重且令人信服的考虑”是什么意思\n\n规则同样没有解释这个说法。Home Office 儿童指引写明，这项规定的目的，是只在孩子**无法在本国由父母或亲属得到适当照顾**时，才让孩子来英国，而不是为了英国亲属的意愿或利益。[查看官方依据](#guide-evidence-serious-compelling-purpose)\n\n指引还写明，随行的父母一方本身**还没有定居**时（持伴侣签证就属于这种情况），要考虑的情况**只与孩子本人有关**，而且要比孩子所在国家其他孩子的一般情况特殊；例如只是在英国可以上公立学校，并不足够。[查看官方依据](#guide-evidence-serious-compelling-child-focus)\n\n在所有涉及孩子的决定中，Home Office 都要把孩子的**最佳利益作为首要（但不是唯一）的考虑**。[查看官方依据](#guide-evidence-best-interests-primary) 是否符合这一情形，由 Home Office 按个案决定。\n\n## 七、收养、监护和其他复杂关系\n\n- **收养**：养父母只有在两种情况下才属于规则里的“父母”：在英国境外常住时，按**英国承认其收养令的国家**的主管机关或法院决定收养；或孩子已按 Appendix Adoption 或 Part 8 获得许可，并在需要时已在英国正式完成收养。其他收养情况不在这篇范围。[查看官方依据](#guide-evidence-adoption-definition)\n- **监护或由其他亲属照顾**：这条路线要求持伴侣签证（或正在申请）的一方**是孩子的父母**。只是孩子的监护人或其他亲属的，不属于这条路线的情形。[查看官方依据](#guide-evidence-guardian-not-parent)\n\n这些情况请先咨询在 IAA 注册的移民顾问或律师。\n\n## 八、收入和住宿\n\n- 孩子申请时同样要满足收入要求：一般标准是 **£29,000**（也可以用存款补足，或在英国伴侣领取规定福利时按“充分维持”判断）。随行的父母一方符合伴侣路线过渡标准条件的，按过渡标准计算，孩子也计入人数。[查看官方依据](#guide-evidence-child-financial)\n- 可以算英国伴侣的工作收入；随行的父母一方的工作收入，**只有在其人在英国、没有非法工作时**才算。[查看官方依据](#guide-evidence-child-income-sources)\n- 还要证明全家有足够的住宿，同住但不在申请里的家人也要算进去。[查看官方依据](#guide-evidence-child-accommodation)\n\n收入和存款的详细算法，见《伴侣签证的收入要求：£29,000 到底怎么算》。\n\n## 九、未婚夫/妻、已在英国的孩子，以及本文不涉及的情况\n\n- **随未婚夫/妻签证**：规则里的“伴侣”包括未婚夫/妻，所以孩子也可以随持未婚夫/妻签证的父母申请；孩子的签证和父母的签证**同时到期**。[查看官方依据](#guide-evidence-fiance-child)\n- **结婚或登记之后**：持未婚夫/妻签证的父母一方在英国结婚或登记民事伴侣后，要**申请延期**为伴侣居留，获批后才有工作和学习的权利。[查看官方依据](#guide-evidence-fiance-switch) 孩子要继续留在英国的，按下一条“孩子已经在英国”的方式申请居留。\n- **孩子已经在英国**：申请居留时，随行的父母一方须已经或同时获批伴侣居留；年龄要求是申请日未满 18 岁，或第一次按这条路线获批时未满 18 岁。[查看官方依据](#guide-evidence-in-country-route)\n- **本文不涉及**：父母一方已经有永居或定居身份时，孩子**可能不需要家庭签证**，而是看能否申请定居；父母一方在欧盟定居计划下有定居或预定居身份的，孩子可能可以申请欧盟定居计划；孩子在英国、父母无法把孩子加入申请时，可能可以按私人生活申请。[查看官方依据](#guide-evidence-settled-parent-pointer) 孩子本人可能已经是英国公民的，也不在这篇范围。这些情况请先看 GOV.UK 的说明，必要时咨询在 IAA 注册的移民顾问或律师。\n\n## 十、批准多久，以及满 18 岁\n\n- 孩子获批的签证或居留，和随行的父母一方的签证**同时到期**，并适用同样的不得申领公共资金条件。[查看官方依据](#guide-evidence-grant-in-line)\n- 孩子在入境签证申请提交后、决定前满 18 岁的，Home Office 指引写明仍按未满 18 岁处理。[查看官方依据](#guide-evidence-turning-18-entry)\n\n## 十一、达不到要求怎么办\n\n孩子达不到收入或关系要求时，Home Office 须考虑例外情况，并且必须把受影响孩子的**最佳利益作为首要考虑因素**。[查看官方依据](#guide-evidence-exceptional-best-interests) 例外情况按个案判断，不能当作备选计划；请先咨询在 IAA 注册的移民顾问或律师。\n\n## 官方资料\n\n- UK Visas and Immigration — Immigration Rules Appendix FM: family members — https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-family-members\n- UK Visas and Immigration — Immigration Rules Appendix Children — https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-children\n- UK Visas and Immigration — Immigration Rules Part Suitability — https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-suitability\n- UK Visas and Immigration — Immigration Rules: Introduction（paragraph 6 definitions） — https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction\n- Home Office — Annex FM 3.2: children guidance（accessible version） — https://www.gov.uk/government/publications/chapter-8-appendix-fm-family-members/annex-fm-32-children-guidance-accessible-version\n- Home Office — Family life (as a partner or parent) and exceptional circumstances（Version 30.0） — https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible\n- GOV.UK — Family visas: apply, extend or switch（Apply as a child；Apply as a partner or spouse；After you apply） — https://www.gov.uk/uk-family-visa/child\n\n以上资料的查阅日期为 2026 年 11 月 15 日。\n",
+"publishedAt": "2026-11-15T20:44:59Z",
+"updatedAt": "2026-11-15T20:44:59Z",
+"sources": [
+{
+"key": "appendix-fm",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Appendix FM: family members",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-family-members",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "appendix-children",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Appendix Children",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-children",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "part-suitability",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Part Suitability",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-suitability",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "rules-introduction",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules: Introduction（paragraph 6 definitions）",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "annex-fm-3-2",
+"organisation": "Home Office（GOV.UK）",
+"title": "Annex FM 3.2: children guidance（accessible version）",
+"url": "https://www.gov.uk/government/publications/chapter-8-appendix-fm-family-members/annex-fm-32-children-guidance-accessible-version",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "family-life-guidance",
+"organisation": "Home Office",
+"title": "Family life (as a partner or parent) and exceptional circumstances (Version 30.0)",
+"url": "https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "gov-uk-family-visa",
+"organisation": "GOV.UK",
+"title": "Family visas: apply, extend or switch",
+"url": "https://www.gov.uk/uk-family-visa/child",
+"accessedAt": "2026-11-15T19:20:00Z"
+}
+],
+"evidence": [
+{
+"key": "all-requirements-apply",
+"statement": "孩子的入境签证须满足 EC-C.1.1 的全部条件（包括不触发 Suitability 拒签理由并满足 E-ECC 全部要求）；不符合要求的申请会被拒。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "EC-C.1.1; D-ECC.1.2",
+"excerpt": null,
+"note": "EC-C.1.1：(a) 在英国境外；(b) 有效申请；(c) 不因 Section S-EC 被拒；(d) \"must meet all of the requirements of Section E-ECC\"。D-ECC.1.2：不符合要求的 \"the application will be refused\"。"
+}
+]
+},
+{
+"key": "route-is-parent-route",
+"statement": "这条路线是孩子随在英国持有（或正在获得）Appendix FM 伴侣签证的父母一方申请；在英国境外申请入境签证，在英国境内申请居留。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "EC-C.1.1(a); E-ECC.1.6; R-LTRC.1.1(a)",
+"excerpt": null,
+"note": "E-ECC.1.6：\"One of the applicant’s parents must be in the UK with limited leave to enter or remain, or be being granted, or have been granted, entry clearance, as a partner or a parent under this Appendix or have protection status in the UK\"。EC-C.1.1(a) 要求在境外；R-LTRC.1.1(a) 要求在境内。本文只讲父母一方是伴侣签证的情形。"
+}
+]
+},
+{
+"key": "appendix-children-not-fm",
+"statement": "Appendix Children 的适用路线清单里没有 Appendix FM；伴侣路线下孩子的要求写在 Appendix FM 本身。",
+"supports": [
+{
+"sourceKey": "appendix-children",
+"locator": "Applicant applying as a dependent child (list of routes)",
+"excerpt": null,
+"note": "清单列出 Skilled Worker、Student、Global Talent 等数十条路线，未列 Appendix FM。"
+}
+]
+},
+{
+"key": "basic-requirements",
+"statement": "孩子在申请日须未满 18 岁，没有结婚或民事伴侣关系，没有组成独立的家庭单位，也没有过独立生活；须提供证明身份和国籍的护照或其他文件。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.A1.1; E-ECC.1.2–1.5",
+"excerpt": null,
+"note": "E-ECC.A1.1：\"passport or other document which satisfactorily establishes their identity and nationality\"；1.2 \"under the age of 18 at the date of application\"；1.3 不得已婚或有民事伴侣；1.4 \"not have formed an independent family unit\"；1.5 \"not be leading an independent life\"。"
+}
+]
+},
+{
+"key": "care-arrangements",
+"statement": "孩子在英国须有合适的照护和住宿安排，并符合英国相关法律。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.7; E-LTRC.1.7",
+"excerpt": null,
+"note": "原文：\"suitable arrangements for the child’s care and accommodation in the UK which must comply with relevant UK law\"。"
+}
+]
+},
+{
+"key": "safeguarding-refusal",
+"statement": "Appendix FM 的入境签证申请，如果决定者认为申请人的父母或父母的伴侣会对申请人构成风险，申请必须被拒。",
+"supports": [
+{
+"sourceKey": "part-suitability",
+"locator": "SUI 6.1 (Appendix FM: Safeguarding Ground)",
+"excerpt": null,
+"note": "原文：\"An application for entry clearance under Appendix FM must be refused if the decision maker considers the applicant’s parent or parent’s partner poses a risk to the applicant.\""
+}
+]
+},
+{
+"key": "three-limbs",
+"statement": "除基本条件外，还须符合三种情形之一：英国伴侣也是孩子的父母；孩子随行的父母一方一直并且现在仍对孩子的成长负单方责任；或存在使拒绝孩子入境不可取的严重且令人信服的家庭或其他考虑，并且已为孩子安排合适的照护。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6(a)–(c)",
+"excerpt": null,
+"note": "(a) \"the applicant’s parent’s partner under Appendix FM is also a parent of the applicant\"；(b) \"the applicant’s parent has had and continues to have sole responsibility for the child’s upbringing\"；(c) \"there are serious and compelling family or other considerations which make exclusion of the child undesirable and suitable arrangements have been made for the child’s care\"。"
+}
+]
+},
+{
+"key": "parent-definition",
+"statement": "规则里的“父母”指亲生父母、法律上的父母（例如孩子出生时生母的配偶或民事伴侣、持有亲子令的人）以及符合条件的养父母；继父母不在这个定义里。",
+"supports": [
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\"",
+"excerpt": null,
+"note": "定义为 (a) biological parent；(b) legal parent（含 birth mother、spouse or civil partner of the birth mother at the time of the child’s birth、parental order holder）；(c) adoptive parent（见 adoption 记录）。定义中没有 step-parent。"
+}
+]
+},
+{
+"key": "no-birth-status-distinction",
+"statement": "E-ECC.1.6 的三种情形看的是父母关系、单方负责或严重且令人信服的考虑，没有按孩子是否在婚姻中出生来区分；伴侣的定义包括配偶、民事伴侣、未婚夫/妻和未婚伴侣。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6; GEN.1.2",
+"excerpt": null,
+"note": "E-ECC.1.6 原文没有提及父母的婚姻状况或孩子的出生时间；GEN.1.2 定义 \"partner\" 包括 spouse、civil partner、fiancé(e) or proposed civil partner、unmarried partner。"
+}
+]
+},
+{
+"key": "in-country-normally-lives-with",
+"statement": "在英国境内申请居留时，第二种情形多了一个选项：孩子通常和这位父母一起生活，而不和另一位父母一起生活。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRC.1.6(b)",
+"excerpt": null,
+"note": "原文：\"has had and continues to have sole responsibility for the child’s upbringing or the applicant normally lives with this parent and not their other parent\"。入境签证的 E-ECC.1.6(b) 没有这一选项。"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRC.1.1; R-LTRC.1.1(c)(ii)–(iii)",
+"excerpt": null,
+"note": "这只是 E-LTRC.1.6 的一个选项：E-LTRC.1.1 要求 \"all of the requirements of paragraphs E-LTRC.1.2. to 2.7. must be met\"，R-LTRC.1.1(c) 还要求父母一方已经或同时获批相应居留。\"normally lives with\" 在 Appendix FM 中没有定义。"
+},
+{
+"sourceKey": "family-life-guidance",
+"locator": "9.2 Eligibility that must be met by a parent…; Normally lives with",
+"excerpt": null,
+"note": "Family life 指引对 normally lives with 的说明写在父母路线部分，例如：\"There is no specified evidence that the applicant has to provide in order to demonstrate whom a child normally lives with\"；孩子路线没有对应说明。"
+}
+]
+},
+{
+"key": "sole-responsibility-factors",
+"statement": "Home Office 儿童指引列出判断单方负责时可能考虑的因素（不是穷尽的）：分开的时间、出国前的照顾安排、之后谁负责日常照顾、谁按什么比例负担费用、谁作出住在哪里、上什么学校、宗教等重要决定、和孩子保持联系的程度，以及另一位父母和其亲属在照顾中的角色。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.3 Where it is not clear which parent has established \"sole responsibility\"",
+"excerpt": null,
+"note": "指引列出 7 项因素，引言为 \"These may include\"；其中包括 \"who takes the important decisions about the child’s upbringing, such as where and with whom the child lives, the choice of school, religious practice\" 和 \"what part in the child’s care and upbringing is played by the parent not in the United Kingdom and his relatives\"。"
+}
+]
+},
+{
+"key": "children-guidance-pointer",
+"statement": "现行 Family life 指引在讲 Appendix FM 下孩子的申请时，指向 Annex FM 3.2 儿童指引；孩子达不到收入或关系要求时，须接着考虑例外情况（GEN.3.1、GEN.3.2）。",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "8. Children whose sponsor has protection status in the UK",
+"excerpt": null,
+"note": "原文：\"For further guidance on children see: Annex FM 3.2: children guidance.\"；\"you must go onto consider whether they meet the exceptional circumstances requirements set out at GEN.3.1. and GEN.3.2.\"。"
+}
+]
+},
+{
+"key": "serious-compelling-child-focus",
+"statement": "Home Office 儿童指引写明，作为担保人的父母本身还没有定居时，要考虑的情况只与孩子本人有关，而且要比孩子所在国家其他孩子的一般情况特殊；只是在英国可以上公立学校并不足够。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "1.2 Where the sponsor is not a parent; 1.3 Where the sponsor is a parent",
+"excerpt": null,
+"note": "1.3：父母未定居的，\"the relevant circumstances relate solely to the child (as detailed in 1.2. above)\"；1.2：\"These circumstances should be exceptional in comparison with the ordinary circumstances of other children in his home country\"；\"It would not, for instance, be sufficient to show he would be better off here by being able to attend a state school\"。"
+}
+]
+},
+{
+"key": "adoption-definition",
+"statement": "养父母只有在两种情况下才属于规则里的“父母”：在英国境外常住时，按英国承认其收养令的国家的主管机关或法院决定收养；或孩子已按 Appendix Adoption 或 Part 8 获得许可，并在需要时已在英国正式完成收养。",
+"supports": [
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\" (c)",
+"excerpt": null,
+"note": "(c)(i) \"when habitually resident outside the UK, adopted a child in accordance with a decision taken by the competent administrative authority or court in a country whose adoption orders are recognised by the UK\"；(c)(ii) \"whose adopted child has been granted permission under Appendix Adoption, or Part 8… and, if applicable, the adoption has been formally completed in the UK\"。"
+}
+]
+},
+{
+"key": "guardian-not-parent",
+"statement": "这条路线要求持伴侣签证（或正在申请）的一方是孩子的父母；只是孩子的监护人或其他亲属，不属于 E-ECC.1.6 的情形。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6",
+"excerpt": null,
+"note": "原文以 \"One of the applicant’s parents must be…\" 开头；\"parent\" 按 paragraph 6.2 定义，不包括 guardian。"
+},
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\"",
+"excerpt": null,
+"note": "定义只包括 biological、legal 和符合条件的 adoptive parent。"
+}
+]
+},
+{
+"key": "fiance-child",
+"statement": "伴侣包括未婚夫/妻，所以孩子也可以随持未婚夫/妻签证的父母申请；孩子获批的签证和父母的签证同时到期。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "GEN.1.2(iii); E-ECC.1.6; D-ECC.1.1",
+"excerpt": null,
+"note": "GEN.1.2(iii) 把 fiancé(e) or proposed civil partner 列为 partner；E-ECC.1.6 要求父母一方 \"as a partner… under this Appendix\"；D-ECC.1.1 \"will expire at the same time as the leave granted to the applicant’s parent under Appendix FM\"。"
+}
+]
+},
+{
+"key": "grant-in-line",
+"statement": "孩子获批的入境签证或居留，和孩子随行的父母一方的签证同时到期，并适用同样的不得申领公共资金条件。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "D-ECC.1.1; D-LTRC.1.1(a)",
+"excerpt": null,
+"note": "D-ECC.1.1：\"a duration which will expire at the same time as the leave granted to the applicant’s parent\"，\"subject to the same conditions in respect of recourse to public funds as that parent\"；D-LTRC.1.1(a) 对境内居留作同样规定。"
+}
+]
+},
+{
+"key": "in-country-route",
+"statement": "孩子在英国境内申请居留时，其父母一方须已经或同时获批 Appendix FM 的伴侣居留；年龄要求是申请日未满 18 岁，或第一次按这条路线获批时未满 18 岁。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "R-LTRC.1.1(a), (c)(iii); E-LTRC.1.2",
+"excerpt": null,
+"note": "R-LTRC.1.1(c)(iii)：父母一方 \"has been or is at the same time being granted leave to remain under paragraph D-LTRP.1.1.\" 等；E-LTRC.1.2：\"under the age of 18 at the date of application or when first granted leave as a child under this route\"。"
+}
+]
+},
+{
+"key": "child-financial",
+"statement": "孩子申请时同样要满足收入要求：一般标准是 £29,000（也可以用存款或在英国伴侣领取规定福利时按“充分维持”判断）；父母符合伴侣路线过渡标准条件的，按过渡标准计算，孩子也计入人数。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.1; E-ECC.2.3; E-ECC.2.5–2.6; E-LTRC.2.1; E-LTRC.2.5",
+"excerpt": null,
+"note": "E-ECC.2.1(a)：\"a specified gross annual income of at least £29,000\"，(b) 存款公式，(c) E-ECC.2.3 福利情形；E-ECC.2.5：父母 \"meets the requirements of E-LTRP.3.5\" 时按 £18,600 加孩子金额，\"child\" 包括申请人；E-ECC.2.6 上限 £29,000。"
+}
+]
+},
+{
+"key": "child-income-sources",
+"statement": "计算孩子申请的收入时，可以算英国伴侣的工作收入；孩子随行的父母一方的工作收入，只有在其人在英国且没有非法工作时才算。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.2(a)–(b)",
+"excerpt": null,
+"note": "(a) \"income of… the applicant’s parent’s partner from specified employment or self-employment\"；(b) \"income of the applicant’s parent from specified employment or self employment if they are in the UK unless they are working illegally\"。"
+}
+]
+},
+{
+"key": "child-accommodation",
+"statement": "孩子申请时还要证明全家有足够的住宿，同住但不在申请里的家人也要算进去。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.4; E-LTRC.2.4",
+"excerpt": null,
+"note": "原文包括 \"other family members who are not included in the application but who live in the same household\"；不得 overcrowded 或违反 public health regulations。"
+}
+]
+},
+{
+"key": "exceptional-best-interests",
+"statement": "达不到要求时，Home Office 须考虑例外情况；在考虑时，必须把受影响孩子的最佳利益作为首要考虑因素。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "GEN.3.3(1)–(2)",
+"excerpt": null,
+"note": "原文：\"the decision-maker must take into account, as a primary consideration, the best interests of any relevant child\"；relevant child 指申请日未满 18 岁、会受拒签影响的人。"
+}
+]
+},
+{
+"key": "turning-18-entry",
+"statement": "Home Office 指引写明：孩子在入境签证申请提交后、决定前满 18 岁的，仍按未满 18 岁处理。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "2.1 Entry Clearance",
+"excerpt": null,
+"note": "原文：孩子 \"reaches the age of 18 after such an application has been lodged, but before it has been decided… the application is to be decided in the same way as if the child was still under 18\"。"
+}
+]
+},
+{
+"key": "sole-responsibility-guidance",
+"statement": "Home Office 儿童指引把单方负责描述为：孩子的抚养责任实际上主要由这一位父母承担；这位父母要证明自己一直并且现在仍然对孩子成长中的重要决定负最终责任，提供大部分经济和情感支持，并保持对孩子的照护和管教。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4. Sole responsibility; 4.1 Establishing that a parent has had \"sole responsibility\"",
+"excerpt": null,
+"note": "原文：\"rests chiefly with one parent\"；\"the ultimate responsibility for the major decisions relating to the child’s upbringing, and provides the child with the majority of the financial and emotional support he requires\"；\"has had and continues to have care and control of the child\"。本节标题写明针对 paragraphs 297(i)(e), 298(i)(c) & 301(i)(b)（旧 Part 8）。"
+}
+]
+},
+{
+"key": "sole-responsibility-separated",
+"statement": "父母和孩子分隔两地时，日常照顾只能交给别人；指引希望照顾孩子的亲属是主张单方负责一方的亲属，这位父母仍要证明保留了对孩子成长的最终责任，并提供大部分经济和情感支持。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.2 Where the child and the parent claiming sole responsibility are separated",
+"excerpt": null,
+"note": "原文：\"the physical day to day care of the child must be entrusted to others\"；\"they should be the relatives of the parent claiming “sole responsibility” rather than those of the other parent\"。"
+}
+]
+},
+{
+"key": "custody-order-guidance",
+"statement": "指引写明，居住令（或原有的抚养令）把孩子交给已在英国定居或正获准定居的父母时，一般应被接受为满足单方负责的证据；某些境外抚养令在英国法院登记后才可能被承认。持伴侣签证的父母尚未定居，这段说明并不直接对应。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.4 Legal Custody",
+"excerpt": null,
+"note": "原文：\"should normally be accepted as evidence that the “sole responsibility” requirement of the Rules is met provided that it gives responsibility for the child to the parent who is settled here or being admitted for settlement\"；境外抚养令：\"provided they have been registered with the courts here\"。"
+}
+]
+},
+{
+"key": "parent-route-term-differs",
+"statement": "父母路线使用 sole parental responsibility（单方父母责任）这一不同说法；Family life 指引对它的解释写在父母路线的“Relationship with the child”部分，不是孩子随伴侣签证的单方负责要求。",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "9.2 Eligibility that must be met by a parent…; Relationship with the child; Sole parental responsibility",
+"excerpt": null,
+"note": "父母路线规则要求 \"the applicant must have sole parental responsibility for the child or the child normally lives with the applicant and not their other parent\"；孩子路线 E-ECC.1.6(b) 的原文是 \"sole responsibility for the child’s upbringing\"。"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6(b)",
+"excerpt": null,
+"note": "原文：\"the applicant’s parent has had and continues to have sole responsibility for the child’s upbringing\"。"
+}
+]
+},
+{
+"key": "other-parent-consent-factor",
+"statement": "移民规则没有把另一位父母同意列为孩子随伴侣签证的单独条件；Home Office 评估例外情况时，把是否已证明单方负责，或孩子的另一位父母已同意孩子搬到英国、且符合孩子最佳利益，列为考虑因素之一。",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "11. Exceptional circumstances; 11.6 The best interests of a relevant child",
+"excerpt": null,
+"note": "原文：\"whether it has been shown that the applicant or their partner has sole parental responsibility for the child, or that the child’s other parent has consented to the child’s relocation to the UK and that this is in the child’s best interests\"。"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.2–E-ECC.1.7; E-LTRC.1.2–E-LTRC.1.7",
+"excerpt": null,
+"note": "孩子路线的关系要求中没有另一位父母同意这一项。"
+}
+]
+},
+{
+"key": "serious-compelling-purpose",
+"statement": "Home Office 儿童指引写明，这项规定的目的，是只在孩子无法在本国由父母或亲属得到适当照顾时才让孩子来英国，而不是为了英国亲属的意愿或利益。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "1. Serious and compelling family or other considerations",
+"excerpt": null,
+"note": "原文：\"only where that child could not be adequately cared for by his parents or relatives in his own country\"；\"It has never been the intention of the Rules that a child should be admitted here due to the wish of or for the benefit of other relatives in this country.\""
+}
+]
+},
+{
+"key": "best-interests-primary",
+"statement": "在涉及孩子的决定中，孩子的最佳利益是首要但不是唯一的考虑。",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "3.2 Applications in respect of children",
+"excerpt": null,
+"note": "原文：\"the best interests of a child will be a primary consideration, although not the only consideration, when making decisions affecting children\"。"
+}
+]
+},
+{
+"key": "settled-parent-pointer",
+"statement": "GOV.UK 写明：父母至少一方有永居或永久居留证明时，孩子可能不需要家庭签证；父母有欧盟定居计划身份的，孩子可能可以申请欧盟定居计划；孩子在英国而父母无法把孩子加入申请的，可能可以按私人生活申请。",
+"supports": [
+{
+"sourceKey": "gov-uk-family-visa",
+"locator": "Apply as a child",
+"excerpt": null,
+"note": "原文：\"You may not need a family visa if at least one of your parents has indefinite leave to remain or proof of permanent residence.\"；\"If your parent has settled or pre-settled status under the EU Settlement Scheme you may be able to apply to the free EU Settlement Scheme.\"；\"If your parent cannot include you in their form and you’re in the UK, you may be eligible to apply for Private Life in the UK.\""
+}
+]
+},
+{
+"key": "fiance-switch",
+"statement": "持未婚夫/妻签证的人结婚或登记民事伴侣后，须申请延期在英国的居留；获批后才有工作和学习的权利。结婚未在签证期内完成的，规则要求说明充分理由并提供会在 6 个月内完成的证据。",
+"supports": [
+{
+"sourceKey": "gov-uk-family-visa",
+"locator": "Apply as a partner or spouse; After you apply",
+"excerpt": null,
+"note": "原文：\"After you marry or become civil partners, you’ll need to apply to extend your stay in the UK. If your application is approved, you’ll have the right to work or study.\""
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRP.1.11",
+"excerpt": null,
+"note": "原文：\"If the applicant is in the UK with leave as a fiancé(e) or proposed civil partner and the marriage or civil partnership did not take place during that period of leave, there must be good reason why and evidence that it will take place within the next 6 months.\""
+}
+]
+}
+]
+},
+"zh-TW": {
+"slug": "partner-visa-dependent-children",
+"category": "family-visa",
+"title": "孩子隨伴侶簽證一起來英國：先看孩子和你們的關係",
+"summary": "伴侶簽證路線下，孩子隨父母一方申請時要看什麼：基本條件、孩子和英國伴侶的關係（三種情形）、Home Office 指引怎麼寫“單方負責”和“嚴重且令人信服的考慮”、另一位父母還在撫養或是否同意、收養和監護、收入住宿、未婚夫/妻和已在英國的孩子。核對日期 2026 年 11 月 15 日。",
+"content": "# 孩子隨伴侶簽證一起來英國：先看孩子和你們的關係\n\n> **核對日期：2026 年 11 月 15 日。** 這篇只根據當天生效的英國移民規則和 Home Office 公開的指引整理。移民規則經常修改，**以你申請當天的規則為準**。\n>\n> **滿足本文提到的某一項要求，不代表簽證一定獲批。** 孩子的申請要同時滿足全部要求，也不能觸發 Part Suitability 裡的拒簽理由；不符合要求的，申請會被拒。[查看官方依據](#guide-evidence-all-requirements-apply)\n>\n> 這篇是一般資訊，**不是法律意見，也沒有經過律師審核**。孩子隨行的情況往往涉及家庭法和個人細節，特別是另一位父母還在撫養、涉及收養或監護時，請諮詢在 IAA（移民諮詢管理局）註冊的移民顧問或律師。\n\n> 這篇只講英國移民規則 **Appendix FM** 伴侶路線下的孩子：孩子的父親或母親持有（或正在申請）伴侶簽證，孩子跟著一起申請。父母一方已經定居、孩子可能不需要家庭簽證的情況，以及隨工作和學生簽證的父母申請的，規則不同，不在這篇範圍（見第九節）。這篇也不涉及國籍、入籍或護照問題。\n\n## 一、先看三件事\n\n孩子能不能一起申請，**不是自動的**。可以按這個順序看：\n\n1. **孩子本人**：年齡、有沒有結婚、是不是已經獨立生活。\n2. **孩子跟著誰**：孩子的父親或母親（下面叫“隨行的父母一方”）持有或正在申請伴侶簽證。[查看官方依據](#guide-evidence-route-is-parent-route)\n3. **孩子和英國這邊伴侶的關係**：這決定孩子要滿足哪一種情形（見第三節）。\n\n伴侶路線下孩子的要求寫在 Appendix FM 本身，不適用工作和學生簽證家屬使用的 Appendix Children。[查看官方依據](#guide-evidence-appendix-children-not-fm)\n\n## 二、所有孩子都要滿足的基本條件\n\n- 申請日**未滿 18 歲**；沒有結婚或民事伴侶關係；沒有組成自己的家庭；沒有過獨立生活；有證明身份和國籍的護照或其他文件。[查看官方依據](#guide-evidence-basic-requirements)\n- 孩子在英國要有**合適的照護和住宿安排**，並符合英國相關法律。[查看官方依據](#guide-evidence-care-arrangements)\n- 入境簽證申請中，如果 Home Office 認為孩子的父母或父母的伴侶**會對孩子構成風險**，申請必須被拒。[查看官方依據](#guide-evidence-safeguarding-refusal)\n- 收入和住宿也要符合要求（見第八節）。\n\n## 三、關鍵：孩子和英國這邊的伴侶是什麼關係\n\n除了基本條件，孩子還要符合下面**三種情形之一**：[查看官方依據](#guide-evidence-three-limbs)\n\n- **情形一：英國伴侶也是孩子的父母**。例如孩子是你們兩人的孩子。\n- **情形二：隨行的父母一方對孩子負“單方責任”**，也就是這位父母一直並且現在仍然負責孩子成長中的重要決定（見第四節）。常見於孩子是申請人以前關係中的孩子，英國伴侶不是孩子的父母。\n- **情形三：有嚴重且令人信服的家庭或其他考慮**，使拒絕孩子入境不可取，並且已為孩子安排好合適的照護。\n\n幾點說明：\n\n- 規則裡的“父母”指**親生父母、法律上的父母**（例如孩子出生時生母的配偶或民事伴侶），以及**符合條件的養父母**。**繼父母不在這個定義裡**，所以英國伴侶是孩子的繼父或繼母時，不能按情形一，要看情形二或情形三。[查看官方依據](#guide-evidence-parent-definition)\n- 這三種情形**沒有按孩子是否在婚姻中出生來區分**；你們是已婚、民事伴侶、未婚伴侶還是未婚夫/妻，都適用同樣的三種情形。[查看官方依據](#guide-evidence-no-birth-status-distinction)\n- **境內和境外的寫法不同**：孩子已經在英國、申請居留的，情形二除了“單方負責”，還可以是孩子**通常和隨行的父母一方生活，而不和另一位父母生活**。在英國境外申請入境簽證**沒有**這個選項，只能看單方負責（或情形一、情形三）。[查看官方依據](#guide-evidence-in-country-normally-lives-with)\n- 這個境內選項只是滿足情形二的一種方式：孩子**仍要滿足年齡、照護安排、收入和住宿等其他全部要求**，隨行的父母一方也要已經或同時獲批伴侶居留。和孩子住在一起本身，不代表申請一定獲批。規則沒有解釋“通常一起生活”具體怎麼認定；Home Office 的 Family life 指引在**父母路線**部分說明過這個說法可以用哪些材料證明（例如學校、醫生等機構的信件），但那一段不是為孩子隨伴侶簽證寫的。[查看官方依據](#guide-evidence-in-country-normally-lives-with)\n\n## 四、“單方負責”是什麼意思\n\n移民規則**沒有定義**“單方負責”（sole responsibility）。Home Office 的兒童指引（Annex FM 3.2）是工作人員處理孩子申請時參考的說明，現行 Family life 指引在講 Appendix FM 下孩子的申請時也指向它。[查看官方依據](#guide-evidence-children-guidance-pointer) 這份兒童指引原本是為舊規則 Part 8 中使用同樣表述的段落寫的，下面只介紹它本身怎麼寫，最終由 Home Office 按全部證據判斷。\n\n- **指引的說法**：單方負責指孩子的撫養責任實際上**主要由這一位父母承擔**。這位父母要證明，自己（通常是較長時間以來）一直並且現在仍然對孩子成長中的**重要決定負最終責任**，為孩子提供**大部分經濟和情感支持**，並且一直保持對孩子的照護和管教。[查看官方依據](#guide-evidence-sole-responsibility-guidance)\n- **分隔兩地時**：日常照顧只能交給別人。指引希望照顧孩子的親屬是主張單方負責一方的親屬，而不是另一位父母的親屬；這位父母仍要證明自己保留了對孩子成長的最終責任，並提供大部分經濟和情感支持。[查看官方依據](#guide-evidence-sole-responsibility-separated)\n- **會看哪些情況**：指引列出的因素包括分開了多久、出國前孩子由誰照顧、之後誰負責日常照顧、誰按什麼比例負擔費用、誰決定孩子住在哪裡、上什麼學校、宗教等重要事情、和孩子保持聯繫的程度，以及另一位父母和其親屬在照顧中的角色。這些因素不是窮盡的。[查看官方依據](#guide-evidence-sole-responsibility-factors)\n- **撫養令**：指引寫道，英國法院的居住令（或原有的撫養令）把孩子交給**已在英國定居或正獲准定居**的父母時，一般應被接受為滿足單方負責的證據；境外的撫養令要在英國法院登記後才可能被承認。持伴侶簽證的父母**還沒有定居**，這段說明並不直接對應；有沒有撫養令，都要準備能說明實際由誰負責孩子的其他材料。[查看官方依據](#guide-evidence-custody-order-guidance)\n- **不要和父母路線混在一起**：父母路線用的是另一個說法 sole parental responsibility（單方父母責任），Family life 指引對它的解釋寫在父母路線部分，不能直接拿來判斷孩子隨伴侶簽證的情形。[查看官方依據](#guide-evidence-parent-route-term-differs)\n\n## 五、另一位親生父母還在參與撫養\n\n如果另一位親生父母仍參與孩子的成長，要注意：判斷單方負責時，指引把另一位父母和其親屬在照顧中扮演的角色列為要考慮的因素。[查看官方依據](#guide-evidence-sole-responsibility-factors) 這種情況下，可能要看情形三（嚴重且令人信服的考慮）；孩子達不到要求時，Home Office 還須考慮例外情況。[查看官方依據](#guide-evidence-children-guidance-pointer)\n\n**另一位父母是否同意**：移民規則沒有把另一位父母同意列為孩子隨伴侶簽證的單獨條件。不過，Home Office 評估例外情況時，指引把“是否已證明隨行父母負單方責任，或孩子的另一位父母已同意孩子搬到英國、並且這樣做符合孩子最佳利益”列為要考慮的因素。[查看官方依據](#guide-evidence-other-parent-consent-factor) 帶孩子離開所在國家是否需要另一位父母同意，還要看當地法律，本文不涉及。這類情況請先諮詢在 IAA 註冊的移民顧問或律師。\n\n## 六、“嚴重且令人信服的考慮”是什麼意思\n\n規則同樣沒有解釋這個說法。Home Office 兒童指引寫明，這項規定的目的，是只在孩子**無法在本國由父母或親屬得到適當照顧**時，才讓孩子來英國，而不是為了英國親屬的意願或利益。[查看官方依據](#guide-evidence-serious-compelling-purpose)\n\n指引還寫明，隨行的父母一方本身**還沒有定居**時（持伴侶簽證就屬於這種情況），要考慮的情況**只與孩子本人有關**，而且要比孩子所在國家其他孩子的一般情況特殊；例如只是在英國可以上公立學校，並不足夠。[查看官方依據](#guide-evidence-serious-compelling-child-focus)\n\n在所有涉及孩子的決定中，Home Office 都要把孩子的**最佳利益作為首要（但不是唯一）的考慮**。[查看官方依據](#guide-evidence-best-interests-primary) 是否符合這一情形，由 Home Office 按個案決定。\n\n## 七、收養、監護和其他複雜關係\n\n- **收養**：養父母只有在兩種情況下才屬於規則裡的“父母”：在英國境外常住時，按**英國承認其收養令的國家**的主管機關或法院決定收養；或孩子已按 Appendix Adoption 或 Part 8 獲得許可，並在需要時已在英國正式完成收養。其他收養情況不在這篇範圍。[查看官方依據](#guide-evidence-adoption-definition)\n- **監護或由其他親屬照顧**：這條路線要求持伴侶簽證（或正在申請）的一方**是孩子的父母**。只是孩子的監護人或其他親屬的，不屬於這條路線的情形。[查看官方依據](#guide-evidence-guardian-not-parent)\n\n這些情況請先諮詢在 IAA 註冊的移民顧問或律師。\n\n## 八、收入和住宿\n\n- 孩子申請時同樣要滿足收入要求：一般標準是 **£29,000**（也可以用存款補足，或在英國伴侶領取規定福利時按“充分維持”判斷）。隨行的父母一方符合伴侶路線過渡標準條件的，按過渡標準計算，孩子也計入人數。[查看官方依據](#guide-evidence-child-financial)\n- 可以算英國伴侶的工作收入；隨行的父母一方的工作收入，**只有在其人在英國、沒有非法工作時**才算。[查看官方依據](#guide-evidence-child-income-sources)\n- 還要證明全家有足夠的住宿，同住但不在申請裡的家人也要算進去。[查看官方依據](#guide-evidence-child-accommodation)\n\n收入和存款的詳細算法，見《伴侶簽證的收入要求：£29,000 到底怎麼算》。\n\n## 九、未婚夫/妻、已在英國的孩子，以及本文不涉及的情況\n\n- **隨未婚夫/妻簽證**：規則裡的“伴侶”包括未婚夫/妻，所以孩子也可以隨持未婚夫/妻簽證的父母申請；孩子的簽證和父母的簽證**同時到期**。[查看官方依據](#guide-evidence-fiance-child)\n- **結婚或登記之後**：持未婚夫/妻簽證的父母一方在英國結婚或登記民事伴侶後，要**申請延期**為伴侶居留，獲批後才有工作和學習的權利。[查看官方依據](#guide-evidence-fiance-switch) 孩子要繼續留在英國的，按下一條“孩子已經在英國”的方式申請居留。\n- **孩子已經在英國**：申請居留時，隨行的父母一方須已經或同時獲批伴侶居留；年齡要求是申請日未滿 18 歲，或第一次按這條路線獲批時未滿 18 歲。[查看官方依據](#guide-evidence-in-country-route)\n- **本文不涉及**：父母一方已經有永居或定居身份時，孩子**可能不需要家庭簽證**，而是看能否申請定居；父母一方在歐盟定居計劃下有定居或預定居身份的，孩子可能可以申請歐盟定居計劃；孩子在英國、父母無法把孩子加入申請時，可能可以按私人生活申請。[查看官方依據](#guide-evidence-settled-parent-pointer) 孩子本人可能已經是英國公民的，也不在這篇範圍。這些情況請先看 GOV.UK 的說明，必要時諮詢在 IAA 註冊的移民顧問或律師。\n\n## 十、批准多久，以及滿 18 歲\n\n- 孩子獲批的簽證或居留，和隨行的父母一方的簽證**同時到期**，並適用同樣的不得申領公共資金條件。[查看官方依據](#guide-evidence-grant-in-line)\n- 孩子在入境簽證申請提交後、決定前滿 18 歲的，Home Office 指引寫明仍按未滿 18 歲處理。[查看官方依據](#guide-evidence-turning-18-entry)\n\n## 十一、達不到要求怎麼辦\n\n孩子達不到收入或關係要求時，Home Office 須考慮例外情況，並且必須把受影響孩子的**最佳利益作為首要考慮因素**。[查看官方依據](#guide-evidence-exceptional-best-interests) 例外情況按個案判斷，不能當作備選計劃；請先諮詢在 IAA 註冊的移民顧問或律師。\n\n## 官方資料\n\n- UK Visas and Immigration — Immigration Rules Appendix FM: family members — https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-family-members\n- UK Visas and Immigration — Immigration Rules Appendix Children — https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-children\n- UK Visas and Immigration — Immigration Rules Part Suitability — https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-suitability\n- UK Visas and Immigration — Immigration Rules: Introduction（paragraph 6 definitions） — https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction\n- Home Office — Annex FM 3.2: children guidance（accessible version） — https://www.gov.uk/government/publications/chapter-8-appendix-fm-family-members/annex-fm-32-children-guidance-accessible-version\n- Home Office — Family life (as a partner or parent) and exceptional circumstances（Version 30.0） — https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible\n- GOV.UK — Family visas: apply, extend or switch（Apply as a child；Apply as a partner or spouse；After you apply） — https://www.gov.uk/uk-family-visa/child\n\n以上資料的查閱日期為 2026 年 11 月 15 日。\n",
+"publishedAt": "2026-11-15T20:44:59Z",
+"updatedAt": "2026-11-15T20:44:59Z",
+"sources": [
+{
+"key": "appendix-fm",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Appendix FM: family members",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-family-members",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "appendix-children",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Appendix Children",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-children",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "part-suitability",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Part Suitability",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-suitability",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "rules-introduction",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules: Introduction（paragraph 6 definitions）",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "annex-fm-3-2",
+"organisation": "Home Office（GOV.UK）",
+"title": "Annex FM 3.2: children guidance（accessible version）",
+"url": "https://www.gov.uk/government/publications/chapter-8-appendix-fm-family-members/annex-fm-32-children-guidance-accessible-version",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "family-life-guidance",
+"organisation": "Home Office",
+"title": "Family life (as a partner or parent) and exceptional circumstances (Version 30.0)",
+"url": "https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "gov-uk-family-visa",
+"organisation": "GOV.UK",
+"title": "Family visas: apply, extend or switch",
+"url": "https://www.gov.uk/uk-family-visa/child",
+"accessedAt": "2026-11-15T19:20:00Z"
+}
+],
+"evidence": [
+{
+"key": "all-requirements-apply",
+"statement": "孩子的入境簽證須滿足 EC-C.1.1 的全部條件（包括不觸發 Suitability 拒簽理由並滿足 E-ECC 全部要求）；不符合要求的申請會被拒。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "EC-C.1.1; D-ECC.1.2",
+"excerpt": null,
+"note": "EC-C.1.1：(a) 在英國境外；(b) 有效申請；(c) 不因 Section S-EC 被拒；(d) \"must meet all of the requirements of Section E-ECC\"。D-ECC.1.2：不符合要求的 \"the application will be refused\"。"
+}
+]
+},
+{
+"key": "route-is-parent-route",
+"statement": "這條路線是孩子隨在英國持有（或正在獲得）Appendix FM 伴侶簽證的父母一方申請；在英國境外申請入境簽證，在英國境內申請居留。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "EC-C.1.1(a); E-ECC.1.6; R-LTRC.1.1(a)",
+"excerpt": null,
+"note": "E-ECC.1.6：\"One of the applicant’s parents must be in the UK with limited leave to enter or remain, or be being granted, or have been granted, entry clearance, as a partner or a parent under this Appendix or have protection status in the UK\"。EC-C.1.1(a) 要求在境外；R-LTRC.1.1(a) 要求在境內。本文只講父母一方是伴侶簽證的情形。"
+}
+]
+},
+{
+"key": "appendix-children-not-fm",
+"statement": "Appendix Children 的適用路線清單裡沒有 Appendix FM；伴侶路線下孩子的要求寫在 Appendix FM 本身。",
+"supports": [
+{
+"sourceKey": "appendix-children",
+"locator": "Applicant applying as a dependent child (list of routes)",
+"excerpt": null,
+"note": "清單列出 Skilled Worker、Student、Global Talent 等數十條路線，未列 Appendix FM。"
+}
+]
+},
+{
+"key": "basic-requirements",
+"statement": "孩子在申請日須未滿 18 歲，沒有結婚或民事伴侶關係，沒有組成獨立的家庭單位，也沒有過獨立生活；須提供證明身份和國籍的護照或其他文件。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.A1.1; E-ECC.1.2–1.5",
+"excerpt": null,
+"note": "E-ECC.A1.1：\"passport or other document which satisfactorily establishes their identity and nationality\"；1.2 \"under the age of 18 at the date of application\"；1.3 不得已婚或有民事伴侶；1.4 \"not have formed an independent family unit\"；1.5 \"not be leading an independent life\"。"
+}
+]
+},
+{
+"key": "care-arrangements",
+"statement": "孩子在英國須有合適的照護和住宿安排，並符合英國相關法律。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.7; E-LTRC.1.7",
+"excerpt": null,
+"note": "原文：\"suitable arrangements for the child’s care and accommodation in the UK which must comply with relevant UK law\"。"
+}
+]
+},
+{
+"key": "safeguarding-refusal",
+"statement": "Appendix FM 的入境簽證申請，如果決定者認為申請人的父母或父母的伴侶會對申請人構成風險，申請必須被拒。",
+"supports": [
+{
+"sourceKey": "part-suitability",
+"locator": "SUI 6.1 (Appendix FM: Safeguarding Ground)",
+"excerpt": null,
+"note": "原文：\"An application for entry clearance under Appendix FM must be refused if the decision maker considers the applicant’s parent or parent’s partner poses a risk to the applicant.\""
+}
+]
+},
+{
+"key": "three-limbs",
+"statement": "除基本條件外，還須符合三種情形之一：英國伴侶也是孩子的父母；孩子隨行的父母一方一直並且現在仍對孩子的成長負單方責任；或存在使拒絕孩子入境不可取的嚴重且令人信服的家庭或其他考慮，並且已為孩子安排合適的照護。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6(a)–(c)",
+"excerpt": null,
+"note": "(a) \"the applicant’s parent’s partner under Appendix FM is also a parent of the applicant\"；(b) \"the applicant’s parent has had and continues to have sole responsibility for the child’s upbringing\"；(c) \"there are serious and compelling family or other considerations which make exclusion of the child undesirable and suitable arrangements have been made for the child’s care\"。"
+}
+]
+},
+{
+"key": "parent-definition",
+"statement": "規則裡的“父母”指親生父母、法律上的父母（例如孩子出生時生母的配偶或民事伴侶、持有親子令的人）以及符合條件的養父母；繼父母不在這個定義裡。",
+"supports": [
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\"",
+"excerpt": null,
+"note": "定義為 (a) biological parent；(b) legal parent（含 birth mother、spouse or civil partner of the birth mother at the time of the child’s birth、parental order holder）；(c) adoptive parent（見 adoption 記錄）。定義中沒有 step-parent。"
+}
+]
+},
+{
+"key": "no-birth-status-distinction",
+"statement": "E-ECC.1.6 的三種情形看的是父母關係、單方負責或嚴重且令人信服的考慮，沒有按孩子是否在婚姻中出生來區分；伴侶的定義包括配偶、民事伴侶、未婚夫/妻和未婚伴侶。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6; GEN.1.2",
+"excerpt": null,
+"note": "E-ECC.1.6 原文沒有提及父母的婚姻狀況或孩子的出生時間；GEN.1.2 定義 \"partner\" 包括 spouse、civil partner、fiancé(e) or proposed civil partner、unmarried partner。"
+}
+]
+},
+{
+"key": "in-country-normally-lives-with",
+"statement": "在英國境內申請居留時，第二種情形多了一個選項：孩子通常和這位父母一起生活，而不和另一位父母一起生活。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRC.1.6(b)",
+"excerpt": null,
+"note": "原文：\"has had and continues to have sole responsibility for the child’s upbringing or the applicant normally lives with this parent and not their other parent\"。入境簽證的 E-ECC.1.6(b) 沒有這一選項。"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRC.1.1; R-LTRC.1.1(c)(ii)–(iii)",
+"excerpt": null,
+"note": "這只是 E-LTRC.1.6 的一個選項：E-LTRC.1.1 要求 \"all of the requirements of paragraphs E-LTRC.1.2. to 2.7. must be met\"，R-LTRC.1.1(c) 還要求父母一方已經或同時獲批相應居留。\"normally lives with\" 在 Appendix FM 中沒有定義。"
+},
+{
+"sourceKey": "family-life-guidance",
+"locator": "9.2 Eligibility that must be met by a parent…; Normally lives with",
+"excerpt": null,
+"note": "Family life 指引對 normally lives with 的說明寫在父母路線部分，例如：\"There is no specified evidence that the applicant has to provide in order to demonstrate whom a child normally lives with\"；孩子路線沒有對應說明。"
+}
+]
+},
+{
+"key": "sole-responsibility-factors",
+"statement": "Home Office 兒童指引列出判斷單方負責時可能考慮的因素（不是窮盡的）：分開的時間、出國前的照顧安排、之後誰負責日常照顧、誰按什麼比例負擔費用、誰作出住在哪裡、上什麼學校、宗教等重要決定、和孩子保持聯繫的程度，以及另一位父母和其親屬在照顧中的角色。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.3 Where it is not clear which parent has established \"sole responsibility\"",
+"excerpt": null,
+"note": "指引列出 7 項因素，引言為 \"These may include\"；其中包括 \"who takes the important decisions about the child’s upbringing, such as where and with whom the child lives, the choice of school, religious practice\" 和 \"what part in the child’s care and upbringing is played by the parent not in the United Kingdom and his relatives\"。"
+}
+]
+},
+{
+"key": "children-guidance-pointer",
+"statement": "現行 Family life 指引在講 Appendix FM 下孩子的申請時，指向 Annex FM 3.2 兒童指引；孩子達不到收入或關係要求時，須接著考慮例外情況（GEN.3.1、GEN.3.2）。",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "8. Children whose sponsor has protection status in the UK",
+"excerpt": null,
+"note": "原文：\"For further guidance on children see: Annex FM 3.2: children guidance.\"；\"you must go onto consider whether they meet the exceptional circumstances requirements set out at GEN.3.1. and GEN.3.2.\"。"
+}
+]
+},
+{
+"key": "serious-compelling-child-focus",
+"statement": "Home Office 兒童指引寫明，作為擔保人的父母本身還沒有定居時，要考慮的情況只與孩子本人有關，而且要比孩子所在國家其他孩子的一般情況特殊；只是在英國可以上公立學校並不足夠。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "1.2 Where the sponsor is not a parent; 1.3 Where the sponsor is a parent",
+"excerpt": null,
+"note": "1.3：父母未定居的，\"the relevant circumstances relate solely to the child (as detailed in 1.2. above)\"；1.2：\"These circumstances should be exceptional in comparison with the ordinary circumstances of other children in his home country\"；\"It would not, for instance, be sufficient to show he would be better off here by being able to attend a state school\"。"
+}
+]
+},
+{
+"key": "adoption-definition",
+"statement": "養父母只有在兩種情況下才屬於規則裡的“父母”：在英國境外常住時，按英國承認其收養令的國家的主管機關或法院決定收養；或孩子已按 Appendix Adoption 或 Part 8 獲得許可，並在需要時已在英國正式完成收養。",
+"supports": [
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\" (c)",
+"excerpt": null,
+"note": "(c)(i) \"when habitually resident outside the UK, adopted a child in accordance with a decision taken by the competent administrative authority or court in a country whose adoption orders are recognised by the UK\"；(c)(ii) \"whose adopted child has been granted permission under Appendix Adoption, or Part 8… and, if applicable, the adoption has been formally completed in the UK\"。"
+}
+]
+},
+{
+"key": "guardian-not-parent",
+"statement": "這條路線要求持伴侶簽證（或正在申請）的一方是孩子的父母；只是孩子的監護人或其他親屬，不屬於 E-ECC.1.6 的情形。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6",
+"excerpt": null,
+"note": "原文以 \"One of the applicant’s parents must be…\" 開頭；\"parent\" 按 paragraph 6.2 定義，不包括 guardian。"
+},
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\"",
+"excerpt": null,
+"note": "定義只包括 biological、legal 和符合條件的 adoptive parent。"
+}
+]
+},
+{
+"key": "fiance-child",
+"statement": "伴侶包括未婚夫/妻，所以孩子也可以隨持未婚夫/妻簽證的父母申請；孩子獲批的簽證和父母的簽證同時到期。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "GEN.1.2(iii); E-ECC.1.6; D-ECC.1.1",
+"excerpt": null,
+"note": "GEN.1.2(iii) 把 fiancé(e) or proposed civil partner 列為 partner；E-ECC.1.6 要求父母一方 \"as a partner… under this Appendix\"；D-ECC.1.1 \"will expire at the same time as the leave granted to the applicant’s parent under Appendix FM\"。"
+}
+]
+},
+{
+"key": "grant-in-line",
+"statement": "孩子獲批的入境簽證或居留，和孩子隨行的父母一方的簽證同時到期，並適用同樣的不得申領公共資金條件。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "D-ECC.1.1; D-LTRC.1.1(a)",
+"excerpt": null,
+"note": "D-ECC.1.1：\"a duration which will expire at the same time as the leave granted to the applicant’s parent\"，\"subject to the same conditions in respect of recourse to public funds as that parent\"；D-LTRC.1.1(a) 對境內居留作同樣規定。"
+}
+]
+},
+{
+"key": "in-country-route",
+"statement": "孩子在英國境內申請居留時，其父母一方須已經或同時獲批 Appendix FM 的伴侶居留；年齡要求是申請日未滿 18 歲，或第一次按這條路線獲批時未滿 18 歲。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "R-LTRC.1.1(a), (c)(iii); E-LTRC.1.2",
+"excerpt": null,
+"note": "R-LTRC.1.1(c)(iii)：父母一方 \"has been or is at the same time being granted leave to remain under paragraph D-LTRP.1.1.\" 等；E-LTRC.1.2：\"under the age of 18 at the date of application or when first granted leave as a child under this route\"。"
+}
+]
+},
+{
+"key": "child-financial",
+"statement": "孩子申請時同樣要滿足收入要求：一般標準是 £29,000（也可以用存款或在英國伴侶領取規定福利時按“充分維持”判斷）；父母符合伴侶路線過渡標準條件的，按過渡標準計算，孩子也計入人數。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.1; E-ECC.2.3; E-ECC.2.5–2.6; E-LTRC.2.1; E-LTRC.2.5",
+"excerpt": null,
+"note": "E-ECC.2.1(a)：\"a specified gross annual income of at least £29,000\"，(b) 存款公式，(c) E-ECC.2.3 福利情形；E-ECC.2.5：父母 \"meets the requirements of E-LTRP.3.5\" 時按 £18,600 加孩子金額，\"child\" 包括申請人；E-ECC.2.6 上限 £29,000。"
+}
+]
+},
+{
+"key": "child-income-sources",
+"statement": "計算孩子申請的收入時，可以算英國伴侶的工作收入；孩子隨行的父母一方的工作收入，只有在其人在英國且沒有非法工作時才算。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.2(a)–(b)",
+"excerpt": null,
+"note": "(a) \"income of… the applicant’s parent’s partner from specified employment or self-employment\"；(b) \"income of the applicant’s parent from specified employment or self employment if they are in the UK unless they are working illegally\"。"
+}
+]
+},
+{
+"key": "child-accommodation",
+"statement": "孩子申請時還要證明全家有足夠的住宿，同住但不在申請裡的家人也要算進去。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.4; E-LTRC.2.4",
+"excerpt": null,
+"note": "原文包括 \"other family members who are not included in the application but who live in the same household\"；不得 overcrowded 或違反 public health regulations。"
+}
+]
+},
+{
+"key": "exceptional-best-interests",
+"statement": "達不到要求時，Home Office 須考慮例外情況；在考慮時，必須把受影響孩子的最佳利益作為首要考慮因素。",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "GEN.3.3(1)–(2)",
+"excerpt": null,
+"note": "原文：\"the decision-maker must take into account, as a primary consideration, the best interests of any relevant child\"；relevant child 指申請日未滿 18 歲、會受拒簽影響的人。"
+}
+]
+},
+{
+"key": "turning-18-entry",
+"statement": "Home Office 指引寫明：孩子在入境簽證申請提交後、決定前滿 18 歲的，仍按未滿 18 歲處理。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "2.1 Entry Clearance",
+"excerpt": null,
+"note": "原文：孩子 \"reaches the age of 18 after such an application has been lodged, but before it has been decided… the application is to be decided in the same way as if the child was still under 18\"。"
+}
+]
+},
+{
+"key": "sole-responsibility-guidance",
+"statement": "Home Office 兒童指引把單方負責描述為：孩子的撫養責任實際上主要由這一位父母承擔；這位父母要證明自己一直並且現在仍然對孩子成長中的重要決定負最終責任，提供大部分經濟和情感支持，並保持對孩子的照護和管教。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4. Sole responsibility; 4.1 Establishing that a parent has had \"sole responsibility\"",
+"excerpt": null,
+"note": "原文：\"rests chiefly with one parent\"；\"the ultimate responsibility for the major decisions relating to the child’s upbringing, and provides the child with the majority of the financial and emotional support he requires\"；\"has had and continues to have care and control of the child\"。本節標題寫明針對 paragraphs 297(i)(e), 298(i)(c) & 301(i)(b)（舊 Part 8）。"
+}
+]
+},
+{
+"key": "sole-responsibility-separated",
+"statement": "父母和孩子分隔兩地時，日常照顧只能交給別人；指引希望照顧孩子的親屬是主張單方負責一方的親屬，這位父母仍要證明保留了對孩子成長的最終責任，並提供大部分經濟和情感支持。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.2 Where the child and the parent claiming sole responsibility are separated",
+"excerpt": null,
+"note": "原文：\"the physical day to day care of the child must be entrusted to others\"；\"they should be the relatives of the parent claiming “sole responsibility” rather than those of the other parent\"。"
+}
+]
+},
+{
+"key": "custody-order-guidance",
+"statement": "指引寫明，居住令（或原有的撫養令）把孩子交給已在英國定居或正獲准定居的父母時，一般應被接受為滿足單方負責的證據；某些境外撫養令在英國法院登記後才可能被承認。持伴侶簽證的父母尚未定居，這段說明並不直接對應。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.4 Legal Custody",
+"excerpt": null,
+"note": "原文：\"should normally be accepted as evidence that the “sole responsibility” requirement of the Rules is met provided that it gives responsibility for the child to the parent who is settled here or being admitted for settlement\"；境外撫養令：\"provided they have been registered with the courts here\"。"
+}
+]
+},
+{
+"key": "parent-route-term-differs",
+"statement": "父母路線使用 sole parental responsibility（單方父母責任）這一不同說法；Family life 指引對它的解釋寫在父母路線的“Relationship with the child”部分，不是孩子隨伴侶簽證的單方負責要求。",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "9.2 Eligibility that must be met by a parent…; Relationship with the child; Sole parental responsibility",
+"excerpt": null,
+"note": "父母路線規則要求 \"the applicant must have sole parental responsibility for the child or the child normally lives with the applicant and not their other parent\"；孩子路線 E-ECC.1.6(b) 的原文是 \"sole responsibility for the child’s upbringing\"。"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6(b)",
+"excerpt": null,
+"note": "原文：\"the applicant’s parent has had and continues to have sole responsibility for the child’s upbringing\"。"
+}
+]
+},
+{
+"key": "other-parent-consent-factor",
+"statement": "移民規則沒有把另一位父母同意列為孩子隨伴侶簽證的單獨條件；Home Office 評估例外情況時，把是否已證明單方負責，或孩子的另一位父母已同意孩子搬到英國、且符合孩子最佳利益，列為考慮因素之一。",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "11. Exceptional circumstances; 11.6 The best interests of a relevant child",
+"excerpt": null,
+"note": "原文：\"whether it has been shown that the applicant or their partner has sole parental responsibility for the child, or that the child’s other parent has consented to the child’s relocation to the UK and that this is in the child’s best interests\"。"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.2–E-ECC.1.7; E-LTRC.1.2–E-LTRC.1.7",
+"excerpt": null,
+"note": "孩子路線的關係要求中沒有另一位父母同意這一項。"
+}
+]
+},
+{
+"key": "serious-compelling-purpose",
+"statement": "Home Office 兒童指引寫明，這項規定的目的，是只在孩子無法在本國由父母或親屬得到適當照顧時才讓孩子來英國，而不是為了英國親屬的意願或利益。",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "1. Serious and compelling family or other considerations",
+"excerpt": null,
+"note": "原文：\"only where that child could not be adequately cared for by his parents or relatives in his own country\"；\"It has never been the intention of the Rules that a child should be admitted here due to the wish of or for the benefit of other relatives in this country.\""
+}
+]
+},
+{
+"key": "best-interests-primary",
+"statement": "在涉及孩子的決定中，孩子的最佳利益是首要但不是唯一的考慮。",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "3.2 Applications in respect of children",
+"excerpt": null,
+"note": "原文：\"the best interests of a child will be a primary consideration, although not the only consideration, when making decisions affecting children\"。"
+}
+]
+},
+{
+"key": "settled-parent-pointer",
+"statement": "GOV.UK 寫明：父母至少一方有永居或永久居留證明時，孩子可能不需要家庭簽證；父母有歐盟定居計劃身份的，孩子可能可以申請歐盟定居計劃；孩子在英國而父母無法把孩子加入申請的，可能可以按私人生活申請。",
+"supports": [
+{
+"sourceKey": "gov-uk-family-visa",
+"locator": "Apply as a child",
+"excerpt": null,
+"note": "原文：\"You may not need a family visa if at least one of your parents has indefinite leave to remain or proof of permanent residence.\"；\"If your parent has settled or pre-settled status under the EU Settlement Scheme you may be able to apply to the free EU Settlement Scheme.\"；\"If your parent cannot include you in their form and you’re in the UK, you may be eligible to apply for Private Life in the UK.\""
+}
+]
+},
+{
+"key": "fiance-switch",
+"statement": "持未婚夫/妻簽證的人結婚或登記民事伴侶後，須申請延期在英國的居留；獲批後才有工作和學習的權利。結婚未在簽證期內完成的，規則要求說明充分理由並提供會在 6 個月內完成的證據。",
+"supports": [
+{
+"sourceKey": "gov-uk-family-visa",
+"locator": "Apply as a partner or spouse; After you apply",
+"excerpt": null,
+"note": "原文：\"After you marry or become civil partners, you’ll need to apply to extend your stay in the UK. If your application is approved, you’ll have the right to work or study.\""
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRP.1.11",
+"excerpt": null,
+"note": "原文：\"If the applicant is in the UK with leave as a fiancé(e) or proposed civil partner and the marriage or civil partnership did not take place during that period of leave, there must be good reason why and evidence that it will take place within the next 6 months.\""
+}
+]
+}
+]
+},
+"en": {
+"slug": "partner-visa-dependent-children",
+"category": "family-visa",
+"title": "Children coming to the UK with a partner visa: start with how the child is related to you both",
+"summary": "What to check when a child applies with a parent on the partner route: basic requirements, how the child is related to the UK partner (three situations), how Home Office guidance describes \"sole responsibility\" and \"serious and compelling considerations\", when the other parent is still involved or whether they consent, adoption and guardianship, income and accommodation, fiancé(e)s and children already in the UK. Checked on 15 November 2026.",
+"content": "# Children coming to the UK with a partner visa: start with how the child is related to you both\n\n> **Checked on: 15 November 2026.** This guide is based only on the UK Immigration Rules in force on that day and published Home Office guidance. The Immigration Rules change often; **the rules on the day you apply are what count**.\n>\n> **Meeting any one requirement mentioned here does not mean a visa will be granted.** A child's application must meet all the requirements at the same time and must not fall for refusal under Part Suitability; applications that do not meet the requirements will be refused. [See the official source](#guide-evidence-all-requirements-apply)\n>\n> This guide is general information. **It is not legal advice and has not been checked by a lawyer.** Children coming with you often involves family law and personal details, especially when the other parent is still involved in the child's upbringing, or where adoption or guardianship is involved; consult an immigration adviser or lawyer registered with the Immigration Advice Authority (IAA).\n\n> This guide only covers children on the partner route in **Appendix FM** of the UK Immigration Rules: the child's father or mother holds (or is applying for) a partner visa, and the child applies with them. Where a parent is already settled and the child may not need a family visa, or where the parent is on a work or student visa, different rules apply and are outside the scope of this guide (see section 9). This guide also does not deal with nationality, naturalisation or passports.\n\n## 1. Start with three things\n\nWhether a child can apply with you is **not automatic**. You can look at it in this order:\n\n1. **The child**: their age, whether they are married, and whether they already live independently.\n2. **Who the child is coming with**: the child's father or mother (below, \"the parent the child is coming with\") holds or is applying for a partner visa. [See the official source](#guide-evidence-route-is-parent-route)\n3. **The child's relationship with the partner in the UK**: this decides which situation the child has to meet (see section 3).\n\nThe requirements for children on the partner route are set out in Appendix FM itself; Appendix Children, which is used by dependants on work and student visas, does not apply. [See the official source](#guide-evidence-appendix-children-not-fm)\n\n## 2. Basic requirements every child must meet\n\n- At the date of application the child is **under 18**; is not married or in a civil partnership; has not formed their own family unit; is not leading an independent life; and has a passport or other document proving their identity and nationality. [See the official source](#guide-evidence-basic-requirements)\n- There must be **suitable arrangements for the child's care and accommodation** in the UK, complying with relevant UK law. [See the official source](#guide-evidence-care-arrangements)\n- In an entry visa application, if the Home Office considers the child's parent or the parent's partner **poses a risk to the child**, the application must be refused. [See the official source](#guide-evidence-safeguarding-refusal)\n- Income and accommodation must also meet the requirements (see section 8).\n\n## 3. The key point: how the child is related to the partner in the UK\n\nAs well as the basic requirements, the child must meet **one of the following three situations**: [See the official source](#guide-evidence-three-limbs)\n\n- **Situation 1: the partner in the UK is also the child's parent**. For example, the child is the child of you both.\n- **Situation 2: the parent the child is coming with has \"sole responsibility\" for the child**, meaning this parent has had, and still has, responsibility for the important decisions in the child's upbringing (see section 4). This is common where the child is from the applicant's previous relationship and the partner in the UK is not the child's parent.\n- **Situation 3: there are serious and compelling family or other considerations** that make refusing the child entry undesirable, and suitable arrangements have been made for the child's care.\n\nA few points:\n\n- \"Parent\" in the rules means **a biological parent, a legal parent** (for example the spouse or civil partner of the birth mother at the time of the child's birth), and **an adoptive parent who meets the conditions**. **Step-parents are not in this definition**, so if the partner in the UK is the child's stepfather or stepmother, Situation 1 does not apply; look at Situation 2 or Situation 3. [See the official source](#guide-evidence-parent-definition)\n- These three situations **make no distinction according to whether the child was born within a marriage**; the same three situations apply whether you are married, civil partners, unmarried partners or fiancé(e)s. [See the official source](#guide-evidence-no-birth-status-distinction)\n- **The wording differs inside and outside the UK**: if the child is already in the UK and applying for permission to stay, Situation 2 can be met not only by \"sole responsibility\" but also where the child **normally lives with the parent they are coming with and not with the other parent**. An entry visa application from outside the UK **does not** have this option; only sole responsibility (or Situation 1 or 3) applies. [See the official source](#guide-evidence-in-country-normally-lives-with)\n- This in-country option is only one way of meeting Situation 2: the child **must still meet all the other requirements, such as age, care arrangements, income and accommodation**, and the parent they are coming with must already have been, or at the same time be, granted partner permission. Living with the child does not on its own mean the application will be granted. The rules do not explain how \"normally lives with\" is decided; the Home Office Family life guidance explains what evidence can show it in its **parent route** section (for example letters from a school or doctor), but that passage was not written for children on the partner route. [See the official source](#guide-evidence-in-country-normally-lives-with)\n\n## 4. What \"sole responsibility\" means\n\nThe Immigration Rules **do not define** \"sole responsibility\". The Home Office children guidance (Annex FM 3.2) is what caseworkers refer to when handling children's applications, and the current Family life guidance points to it when it deals with children's applications under Appendix FM. [See the official source](#guide-evidence-children-guidance-pointer) The children guidance was originally written for paragraphs of the old Part 8 rules that use the same wording; what follows only describes what it says, and the Home Office decides on all the evidence.\n\n- **What the guidance says**: sole responsibility means that, in practice, responsibility for bringing up the child **rests chiefly with this one parent**. The parent must show that they (usually over a substantial period) have had and still have **the ultimate responsibility for the major decisions** about the child's upbringing, provide **most of the child's financial and emotional support**, and have had and still have care and control of the child. [See the official source](#guide-evidence-sole-responsibility-guidance)\n- **When you live apart**: day-to-day care has to be entrusted to others. The guidance expects the relatives looking after the child to be relatives of the parent claiming sole responsibility, not of the other parent; that parent must still show they have kept ultimate responsibility for the child's upbringing and provide most of the financial and emotional support. [See the official source](#guide-evidence-sole-responsibility-separated)\n- **What may be looked at**: the factors the guidance lists include how long you have been apart, who cared for the child before the parent moved abroad, who has looked after the child day to day since then, who pays for the child's care and in what proportion, who takes important decisions such as where the child lives, which school they attend and religion, how much contact has been kept up with the child, and what part the other parent and their relatives play in the child's care. These factors are not exhaustive. [See the official source](#guide-evidence-sole-responsibility-factors)\n- **Custody orders**: the guidance says a UK residence order (or an existing custody order) giving responsibility for the child to a parent who is **settled in the UK or being admitted for settlement** should normally be accepted as evidence of sole responsibility; a custody order from abroad may only be recognised after it is registered with a UK court. A parent on a partner visa is **not yet settled**, so this passage does not directly apply; with or without a custody order, prepare other evidence showing who actually takes responsibility for the child. [See the official source](#guide-evidence-custody-order-guidance)\n- **Do not confuse it with the parent route**: the parent route uses a different term, \"sole parental responsibility\". The Family life guidance explains that term in its parent route section, and it cannot simply be used to judge a child coming with a partner visa holder. [See the official source](#guide-evidence-parent-route-term-differs)\n\n## 5. The other biological parent is still involved in the child's upbringing\n\nIf the other biological parent is still involved in the child's upbringing, note that when sole responsibility is assessed, the guidance lists the part the other parent and their relatives play in the child's care as a factor. [See the official source](#guide-evidence-sole-responsibility-factors) In that case, Situation 3 (serious and compelling considerations) may need to be considered; if the child does not meet the requirements, the Home Office must also consider exceptional circumstances. [See the official source](#guide-evidence-children-guidance-pointer)\n\n**Whether the other parent consents**: the Immigration Rules do not make the other parent's consent a separate requirement for a child coming with a partner visa holder. However, when the Home Office assesses exceptional circumstances, its guidance lists as a factor \"whether it has been shown that the parent coming with the child has sole parental responsibility, or that the child's other parent has consented to the child's relocation to the UK and that this is in the child's best interests\". [See the official source](#guide-evidence-other-parent-consent-factor) Whether taking the child out of their country needs the other parent's consent also depends on local law, which this guide does not cover. In these situations, first consult an immigration adviser or lawyer registered with the IAA.\n\n## 6. What \"serious and compelling considerations\" means\n\nThe rules do not explain this phrase either. The Home Office children guidance says the purpose of this provision is to let a child come to the UK only where the child **could not be adequately cared for by their parents or relatives in their own country**, not because of the wishes or for the benefit of relatives in the UK. [See the official source](#guide-evidence-serious-compelling-purpose)\n\nThe guidance also says that where the parent the child is coming with is **not yet settled** (which is the case for a partner visa holder), the relevant circumstances **relate solely to the child**, and must be exceptional compared with the ordinary circumstances of other children in the child's country; for example, simply being able to attend a state school in the UK is not enough. [See the official source](#guide-evidence-serious-compelling-child-focus)\n\nIn all decisions affecting children, the Home Office must treat **the child's best interests as a primary, but not the only, consideration**. [See the official source](#guide-evidence-best-interests-primary) Whether this situation applies is decided by the Home Office case by case.\n\n## 7. Adoption, guardianship and other complex relationships\n\n- **Adoption**: an adoptive parent only counts as a \"parent\" under the rules in two cases: while habitually resident outside the UK, they adopted in line with a decision of the competent authority or court of **a country whose adoption orders the UK recognises**; or the child has been granted permission under Appendix Adoption or Part 8, and, where needed, the adoption has been formally completed in the UK. Other adoptions are outside the scope of this guide. [See the official source](#guide-evidence-adoption-definition)\n- **Guardianship or care by other relatives**: this route requires the person holding (or applying for) the partner visa **to be the child's parent**. A person who is only the child's guardian or another relative does not fall within this route. [See the official source](#guide-evidence-guardian-not-parent)\n\nIn these situations, consult an immigration adviser or lawyer registered with the IAA first.\n\n## 8. Income and accommodation\n\n- A child's application must also meet the income requirement: the general threshold is **£29,000** (this can also be topped up with savings, or assessed as \"adequate maintenance\" where the partner in the UK receives specified benefits). If the parent the child is coming with meets the conditions for the partner route transitional threshold, the transitional threshold applies, and the child is counted. [See the official source](#guide-evidence-child-financial)\n- The employment income of the partner in the UK can count; the employment income of the parent the child is coming with only counts **if they are in the UK and not working illegally**. [See the official source](#guide-evidence-child-income-sources)\n- You must also show adequate accommodation for the whole family; other family members who live in the same household but are not in the application must be taken into account. [See the official source](#guide-evidence-child-accommodation)\n\nFor how income and savings are worked out in detail, see \"The income requirement for partner visas: how the £29,000 is worked out\".\n\n## 9. Fiancé(e)s, children already in the UK, and situations this guide does not cover\n\n- **With a fiancé(e) visa**: \"partner\" in the rules includes a fiancé(e), so a child can also apply with a parent holding a fiancé(e) visa; the child's visa **ends at the same time** as the parent's. [See the official source](#guide-evidence-fiance-child)\n- **After the marriage or civil partnership**: once the parent on the fiancé(e) visa marries or forms a civil partnership in the UK, they must **apply to extend** their stay as a partner, and only get the right to work or study once that is approved. [See the official source](#guide-evidence-fiance-switch) If the child is to stay in the UK, apply for permission to stay in the way described in the next point, \"The child is already in the UK\".\n- **The child is already in the UK**: when applying for permission to stay, the parent the child is with must already have been, or at the same time be, granted partner permission; the age requirement is under 18 on the date of application, or under 18 when first granted permission on this route. [See the official source](#guide-evidence-in-country-route)\n- **Not covered by this guide**: where a parent already has indefinite leave to remain or is settled, the child **may not need a family visa** and should check whether they can apply to settle; where a parent has settled or pre-settled status under the EU Settlement Scheme, the child may be able to apply to the EU Settlement Scheme; where the child is in the UK and the parent cannot include them in their application, the child may be able to apply on the basis of private life. [See the official source](#guide-evidence-settled-parent-pointer) A child who may already be a British citizen is also outside the scope of this guide. In these situations, start with the GOV.UK guidance and, where needed, consult an immigration adviser or lawyer registered with the IAA.\n\n## 10. How long is granted, and turning 18\n\n- The visa or permission granted to the child **expires at the same time** as the visa of the parent they are coming with, and the same no recourse to public funds condition applies. [See the official source](#guide-evidence-grant-in-line)\n- If the child turns 18 after an entry visa application has been made but before it is decided, Home Office guidance says it is still treated as if the child were under 18. [See the official source](#guide-evidence-turning-18-entry)\n\n## 11. What if the requirements are not met?\n\nIf the child does not meet the income or relationship requirements, the Home Office must consider exceptional circumstances, and must treat **the best interests of any affected child as a primary consideration**. [See the official source](#guide-evidence-exceptional-best-interests) Exceptional circumstances are decided case by case and should not be treated as a backup plan; consult an immigration adviser or lawyer registered with the IAA first.\n\n## Official sources\n\n- UK Visas and Immigration — Immigration Rules Appendix FM: family members — https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-family-members\n- UK Visas and Immigration — Immigration Rules Appendix Children — https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-children\n- UK Visas and Immigration — Immigration Rules Part Suitability — https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-suitability\n- UK Visas and Immigration — Immigration Rules: Introduction (paragraph 6 definitions) — https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction\n- Home Office — Annex FM 3.2: children guidance (accessible version) — https://www.gov.uk/government/publications/chapter-8-appendix-fm-family-members/annex-fm-32-children-guidance-accessible-version\n- Home Office — Family life (as a partner or parent) and exceptional circumstances (Version 30.0) — https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible\n- GOV.UK — Family visas: apply, extend or switch (Apply as a child; Apply as a partner or spouse; After you apply) — https://www.gov.uk/uk-family-visa/child\n\nThe sources above were accessed on 15 November 2026.\n",
+"publishedAt": "2026-11-15T20:44:59Z",
+"updatedAt": "2026-11-15T20:44:59Z",
+"sources": [
+{
+"key": "appendix-fm",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Appendix FM: family members",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-family-members",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "appendix-children",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Appendix Children",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-children",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "part-suitability",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Part Suitability",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-suitability",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "rules-introduction",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules: Introduction（paragraph 6 definitions）",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "annex-fm-3-2",
+"organisation": "Home Office（GOV.UK）",
+"title": "Annex FM 3.2: children guidance（accessible version）",
+"url": "https://www.gov.uk/government/publications/chapter-8-appendix-fm-family-members/annex-fm-32-children-guidance-accessible-version",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "family-life-guidance",
+"organisation": "Home Office",
+"title": "Family life (as a partner or parent) and exceptional circumstances (Version 30.0)",
+"url": "https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "gov-uk-family-visa",
+"organisation": "GOV.UK",
+"title": "Family visas: apply, extend or switch",
+"url": "https://www.gov.uk/uk-family-visa/child",
+"accessedAt": "2026-11-15T19:20:00Z"
+}
+],
+"evidence": [
+{
+"key": "all-requirements-apply",
+"statement": "A child's entry visa must meet all the conditions of EC-C.1.1 (including not falling for refusal under Suitability and meeting all the requirements of E-ECC); applications that do not meet the requirements will be refused.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "EC-C.1.1; D-ECC.1.2",
+"excerpt": null,
+"note": "EC-C.1.1: (a) outside the UK; (b) a valid application; (c) not refused under Section S-EC; (d) \"must meet all of the requirements of Section E-ECC\". D-ECC.1.2: where the requirements are not met, \"the application will be refused\"."
+}
+]
+},
+{
+"key": "route-is-parent-route",
+"statement": "This route is for a child applying with one parent who holds (or is being granted) an Appendix FM partner visa in the UK; an entry visa is applied for from outside the UK, and permission to stay from inside the UK.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "EC-C.1.1(a); E-ECC.1.6; R-LTRC.1.1(a)",
+"excerpt": null,
+"note": "E-ECC.1.6: \"One of the applicant’s parents must be in the UK with limited leave to enter or remain, or be being granted, or have been granted, entry clearance, as a partner or a parent under this Appendix or have protection status in the UK\". EC-C.1.1(a) requires being outside the UK; R-LTRC.1.1(a) requires being inside the UK. This guide only covers the case where one parent is on a partner visa."
+}
+]
+},
+{
+"key": "appendix-children-not-fm",
+"statement": "Appendix FM is not in the list of routes that Appendix Children applies to; the requirements for children on the partner route are set out in Appendix FM itself.",
+"supports": [
+{
+"sourceKey": "appendix-children",
+"locator": "Applicant applying as a dependent child (list of routes)",
+"excerpt": null,
+"note": "The list includes dozens of routes such as Skilled Worker, Student and Global Talent, but not Appendix FM."
+}
+]
+},
+{
+"key": "basic-requirements",
+"statement": "At the date of application the child must be under 18, not married or in a civil partnership, not have formed an independent family unit, and not be leading an independent life; and must provide a passport or other document proving their identity and nationality.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.A1.1; E-ECC.1.2–1.5",
+"excerpt": null,
+"note": "E-ECC.A1.1: \"passport or other document which satisfactorily establishes their identity and nationality\"; 1.2 \"under the age of 18 at the date of application\"; 1.3 must not be married or in a civil partnership; 1.4 \"not have formed an independent family unit\"; 1.5 \"not be leading an independent life\"."
+}
+]
+},
+{
+"key": "care-arrangements",
+"statement": "There must be suitable arrangements for the child's care and accommodation in the UK, complying with relevant UK law.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.7; E-LTRC.1.7",
+"excerpt": null,
+"note": "Original: \"suitable arrangements for the child’s care and accommodation in the UK which must comply with relevant UK law\"."
+}
+]
+},
+{
+"key": "safeguarding-refusal",
+"statement": "An Appendix FM entry visa application must be refused if the decision maker considers the applicant's parent or the parent's partner poses a risk to the applicant.",
+"supports": [
+{
+"sourceKey": "part-suitability",
+"locator": "SUI 6.1 (Appendix FM: Safeguarding Ground)",
+"excerpt": null,
+"note": "Original: \"An application for entry clearance under Appendix FM must be refused if the decision maker considers the applicant’s parent or parent’s partner poses a risk to the applicant.\""
+}
+]
+},
+{
+"key": "three-limbs",
+"statement": "As well as the basic requirements, one of three situations must apply: the partner in the UK is also the child's parent; the parent the child is coming with has had, and still has, sole responsibility for the child's upbringing; or there are serious and compelling family or other considerations that make refusing the child entry undesirable, and suitable arrangements have been made for the child's care.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6(a)–(c)",
+"excerpt": null,
+"note": "(a) \"the applicant’s parent’s partner under Appendix FM is also a parent of the applicant\"; (b) \"the applicant’s parent has had and continues to have sole responsibility for the child’s upbringing\"; (c) \"there are serious and compelling family or other considerations which make exclusion of the child undesirable and suitable arrangements have been made for the child’s care\"."
+}
+]
+},
+{
+"key": "parent-definition",
+"statement": "\"Parent\" in the rules means a biological parent, a legal parent (for example the spouse or civil partner of the birth mother at the time of the child's birth, or the holder of a parental order) and an adoptive parent who meets the conditions; step-parents are not in this definition.",
+"supports": [
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\"",
+"excerpt": null,
+"note": "Defined as (a) biological parent; (b) legal parent (including the birth mother, the spouse or civil partner of the birth mother at the time of the child’s birth, and a parental order holder); (c) adoptive parent (see the adoption record). There is no step-parent in the definition."
+}
+]
+},
+{
+"key": "no-birth-status-distinction",
+"statement": "The three situations in E-ECC.1.6 look at parenthood, sole responsibility or serious and compelling considerations, and make no distinction according to whether the child was born within a marriage; the definition of partner includes spouses, civil partners, fiancé(e)s and unmarried partners.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6; GEN.1.2",
+"excerpt": null,
+"note": "The original text of E-ECC.1.6 does not mention the parents' marital status or when the child was born; GEN.1.2 defines \"partner\" as including spouse, civil partner, fiancé(e) or proposed civil partner, and unmarried partner."
+}
+]
+},
+{
+"key": "in-country-normally-lives-with",
+"statement": "When applying for permission to stay in the UK, Situation 2 has an extra option: the child normally lives with this parent and not with their other parent.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRC.1.6(b)",
+"excerpt": null,
+"note": "Original wording: \"has had and continues to have sole responsibility for the child’s upbringing or the applicant normally lives with this parent and not their other parent\". E-ECC.1.6(b) for entry clearance does not have this option."
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRC.1.1; R-LTRC.1.1(c)(ii)–(iii)",
+"excerpt": null,
+"note": "This is only one option within E-LTRC.1.6: E-LTRC.1.1 requires \"all of the requirements of paragraphs E-LTRC.1.2. to 2.7. must be met\", and R-LTRC.1.1(c) also requires a parent to have been, or at the same time be, granted the relevant permission. \"normally lives with\" is not defined in Appendix FM."
+},
+{
+"sourceKey": "family-life-guidance",
+"locator": "9.2 Eligibility that must be met by a parent…; Normally lives with",
+"excerpt": null,
+"note": "The Family life guidance explains \"normally lives with\" in its parent route section, for example: \"There is no specified evidence that the applicant has to provide in order to demonstrate whom a child normally lives with\"; there is no equivalent explanation for the child route."
+}
+]
+},
+{
+"key": "sole-responsibility-factors",
+"statement": "The Home Office children guidance lists factors that may be considered when deciding sole responsibility (not an exhaustive list): how long the parent and child have been apart, the care arrangements before the parent moved abroad, who has looked after the child day to day since then, who pays for the child and in what proportion, who takes important decisions such as where the child lives, which school and religion, how much contact has been kept up with the child, and the part the other parent and their relatives play in the child's care.",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.3 Where it is not clear which parent has established \"sole responsibility\"",
+"excerpt": null,
+"note": "The guidance lists 7 factors, introduced with \"These may include\"; they include \"who takes the important decisions about the child’s upbringing, such as where and with whom the child lives, the choice of school, religious practice\" and \"what part in the child’s care and upbringing is played by the parent not in the United Kingdom and his relatives\"."
+}
+]
+},
+{
+"key": "children-guidance-pointer",
+"statement": "When the current Family life guidance deals with children's applications under Appendix FM, it points to the Annex FM 3.2 children guidance; if a child does not meet the income or relationship requirements, exceptional circumstances must then be considered (GEN.3.1, GEN.3.2).",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "8. Children whose sponsor has protection status in the UK",
+"excerpt": null,
+"note": "Original wording: \"For further guidance on children see: Annex FM 3.2: children guidance.\"; \"you must go onto consider whether they meet the exceptional circumstances requirements set out at GEN.3.1. and GEN.3.2.\"."
+}
+]
+},
+{
+"key": "serious-compelling-child-focus",
+"statement": "The Home Office children guidance says that where the sponsoring parent is not yet settled, the relevant circumstances relate only to the child, and must be exceptional compared with the ordinary circumstances of other children in the child's country; simply being able to attend a state school in the UK is not enough.",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "1.2 Where the sponsor is not a parent; 1.3 Where the sponsor is a parent",
+"excerpt": null,
+"note": "1.3: where the parent is not settled, \"the relevant circumstances relate solely to the child (as detailed in 1.2. above)\"; 1.2: \"These circumstances should be exceptional in comparison with the ordinary circumstances of other children in his home country\"; \"It would not, for instance, be sufficient to show he would be better off here by being able to attend a state school\"."
+}
+]
+},
+{
+"key": "adoption-definition",
+"statement": "An adoptive parent only counts as a \"parent\" under the rules in two cases: while habitually resident outside the UK, they adopted in line with a decision of the competent authority or court of a country whose adoption orders the UK recognises; or the child has been granted permission under Appendix Adoption or Part 8, and, where needed, the adoption has been formally completed in the UK.",
+"supports": [
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\" (c)",
+"excerpt": null,
+"note": "(c)(i) \"when habitually resident outside the UK, adopted a child in accordance with a decision taken by the competent administrative authority or court in a country whose adoption orders are recognised by the UK\"; (c)(ii) \"whose adopted child has been granted permission under Appendix Adoption, or Part 8… and, if applicable, the adoption has been formally completed in the UK\"."
+}
+]
+},
+{
+"key": "guardian-not-parent",
+"statement": "This route requires the person holding (or applying for) the partner visa to be the child's parent; a person who is only the child's guardian or another relative does not fall within the situations in E-ECC.1.6.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6",
+"excerpt": null,
+"note": "The original begins \"One of the applicant’s parents must be…\"; \"parent\" is defined in paragraph 6.2 and does not include guardian."
+},
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\"",
+"excerpt": null,
+"note": "The definition only includes biological, legal and qualifying adoptive parents."
+}
+]
+},
+{
+"key": "fiance-child",
+"statement": "Partner includes fiancé(e)s, so a child can also apply with a parent who holds a fiancé(e) visa; the child's visa expires at the same time as the parent's visa.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "GEN.1.2(iii); E-ECC.1.6; D-ECC.1.1",
+"excerpt": null,
+"note": "GEN.1.2(iii) lists fiancé(e) or proposed civil partner as a partner; E-ECC.1.6 requires one parent to be here \"as a partner… under this Appendix\"; D-ECC.1.1 \"will expire at the same time as the leave granted to the applicant’s parent under Appendix FM\"."
+}
+]
+},
+{
+"key": "grant-in-line",
+"statement": "The entry visa or permission granted to the child expires at the same time as the visa of the parent the child is coming with, and the same no recourse to public funds condition applies.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "D-ECC.1.1; D-LTRC.1.1(a)",
+"excerpt": null,
+"note": "D-ECC.1.1: \"a duration which will expire at the same time as the leave granted to the applicant’s parent\", \"subject to the same conditions in respect of recourse to public funds as that parent\"; D-LTRC.1.1(a) makes the same provision for permission to stay in the UK."
+}
+]
+},
+{
+"key": "in-country-route",
+"statement": "When a child applies for permission to stay inside the UK, one of their parents must already have been, or at the same time be, granted Appendix FM partner permission; the age requirement is under 18 at the date of application, or under 18 when first granted on this route.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "R-LTRC.1.1(a), (c)(iii); E-LTRC.1.2",
+"excerpt": null,
+"note": "R-LTRC.1.1(c)(iii): one parent \"has been or is at the same time being granted leave to remain under paragraph D-LTRP.1.1.\" and so on; E-LTRC.1.2: \"under the age of 18 at the date of application or when first granted leave as a child under this route\"."
+}
+]
+},
+{
+"key": "child-financial",
+"statement": "A child's application must also meet the income requirement: the general threshold is £29,000 (savings can also be used, or \"adequate maintenance\" applies where the partner in the UK receives specified benefits); if the parent meets the conditions for the partner route transitional threshold, the transitional threshold applies and the child is counted.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.1; E-ECC.2.3; E-ECC.2.5–2.6; E-LTRC.2.1; E-LTRC.2.5",
+"excerpt": null,
+"note": "E-ECC.2.1(a): \"a specified gross annual income of at least £29,000\", (b) the savings formula, (c) the benefits situation in E-ECC.2.3; E-ECC.2.5: where the parent \"meets the requirements of E-LTRP.3.5\", £18,600 plus the child amounts applies, and \"child\" includes the applicant; E-ECC.2.6 sets the £29,000 cap."
+}
+]
+},
+{
+"key": "child-income-sources",
+"statement": "When calculating income for a child's application, the employment income of the partner in the UK can count; the employment income of the parent the child is coming with only counts if they are in the UK and not working illegally.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.2(a)–(b)",
+"excerpt": null,
+"note": "(a) \"income of… the applicant’s parent’s partner from specified employment or self-employment\"; (b) \"income of the applicant’s parent from specified employment or self employment if they are in the UK unless they are working illegally\"."
+}
+]
+},
+{
+"key": "child-accommodation",
+"statement": "A child's application must also show adequate accommodation for the whole family; other family members who live in the same household but are not in the application must be taken into account.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.4; E-LTRC.2.4",
+"excerpt": null,
+"note": "The original includes \"other family members who are not included in the application but who live in the same household\"; it must not be overcrowded or breach public health regulations."
+}
+]
+},
+{
+"key": "exceptional-best-interests",
+"statement": "If the requirements are not met, the Home Office must consider exceptional circumstances; in doing so, it must treat the best interests of any affected child as a primary consideration.",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "GEN.3.3(1)–(2)",
+"excerpt": null,
+"note": "Original: \"the decision-maker must take into account, as a primary consideration, the best interests of any relevant child\"; a relevant child is a person under 18 at the date of application who would be affected by a refusal."
+}
+]
+},
+{
+"key": "turning-18-entry",
+"statement": "Home Office guidance states that if a child turns 18 after an entry visa application is made but before it is decided, it is still treated as if the child were under 18.",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "2.1 Entry Clearance",
+"excerpt": null,
+"note": "Original: if the child \"reaches the age of 18 after such an application has been lodged, but before it has been decided… the application is to be decided in the same way as if the child was still under 18\"."
+}
+]
+},
+{
+"key": "sole-responsibility-guidance",
+"statement": "The Home Office children guidance describes sole responsibility as: responsibility for bringing up the child in practice rests chiefly with this one parent; the parent must show they have had and still have the ultimate responsibility for the major decisions about the child's upbringing, provide most of the financial and emotional support, and keep care and control of the child.",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4. Sole responsibility; 4.1 Establishing that a parent has had \"sole responsibility\"",
+"excerpt": null,
+"note": "Original wording: \"rests chiefly with one parent\"; \"the ultimate responsibility for the major decisions relating to the child’s upbringing, and provides the child with the majority of the financial and emotional support he requires\"; \"has had and continues to have care and control of the child\". The section heading says it covers paragraphs 297(i)(e), 298(i)(c) & 301(i)(b) (the old Part 8)."
+}
+]
+},
+{
+"key": "sole-responsibility-separated",
+"statement": "When parent and child live apart, day-to-day care has to be entrusted to others; the guidance expects the relatives caring for the child to be the relatives of the parent claiming sole responsibility, and that parent must still show they keep ultimate responsibility for the child's upbringing and provide most of the financial and emotional support.",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.2 Where the child and the parent claiming sole responsibility are separated",
+"excerpt": null,
+"note": "Original wording: \"the physical day to day care of the child must be entrusted to others\"; \"they should be the relatives of the parent claiming “sole responsibility” rather than those of the other parent\"."
+}
+]
+},
+{
+"key": "custody-order-guidance",
+"statement": "The guidance says that a residence order (or an existing custody order) giving responsibility for the child to a parent who is settled in the UK or being admitted for settlement should normally be accepted as evidence of sole responsibility; some overseas custody orders may only be recognised after registration with a UK court. A parent on a partner visa is not yet settled, so this passage does not directly apply.",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.4 Legal Custody",
+"excerpt": null,
+"note": "Original wording: \"should normally be accepted as evidence that the “sole responsibility” requirement of the Rules is met provided that it gives responsibility for the child to the parent who is settled here or being admitted for settlement\"; overseas custody orders: \"provided they have been registered with the courts here\"."
+}
+]
+},
+{
+"key": "parent-route-term-differs",
+"statement": "The parent route uses a different term, sole parental responsibility; the Family life guidance explains it in the parent route's \"Relationship with the child\" section, and it is not the sole responsibility requirement for a child coming with a partner visa holder.",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "9.2 Eligibility that must be met by a parent…; Relationship with the child; Sole parental responsibility",
+"excerpt": null,
+"note": "The parent route rule requires \"the applicant must have sole parental responsibility for the child or the child normally lives with the applicant and not their other parent\"; the child route's E-ECC.1.6(b) says \"sole responsibility for the child’s upbringing\"."
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6(b)",
+"excerpt": null,
+"note": "Original wording: \"the applicant’s parent has had and continues to have sole responsibility for the child’s upbringing\"."
+}
+]
+},
+{
+"key": "other-parent-consent-factor",
+"statement": "The Immigration Rules do not make the other parent's consent a separate requirement for a child coming with a partner visa holder; when the Home Office assesses exceptional circumstances, one factor it considers is whether sole responsibility has been shown, or whether the child's other parent has consented to the child moving to the UK and this is in the child's best interests.",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "11. Exceptional circumstances; 11.6 The best interests of a relevant child",
+"excerpt": null,
+"note": "Original wording: \"whether it has been shown that the applicant or their partner has sole parental responsibility for the child, or that the child’s other parent has consented to the child’s relocation to the UK and that this is in the child’s best interests\"."
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.2–E-ECC.1.7; E-LTRC.1.2–E-LTRC.1.7",
+"excerpt": null,
+"note": "The relationship requirements of the child route contain no requirement for the other parent's consent."
+}
+]
+},
+{
+"key": "serious-compelling-purpose",
+"statement": "The Home Office children guidance says the purpose of this provision is to let a child come to the UK only where the child could not be adequately cared for by their parents or relatives in their own country, not because of the wishes or for the benefit of relatives in the UK.",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "1. Serious and compelling family or other considerations",
+"excerpt": null,
+"note": "Original wording: \"only where that child could not be adequately cared for by his parents or relatives in his own country\"; \"It has never been the intention of the Rules that a child should be admitted here due to the wish of or for the benefit of other relatives in this country.\""
+}
+]
+},
+{
+"key": "best-interests-primary",
+"statement": "In decisions affecting children, the child's best interests are a primary, but not the only, consideration.",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "3.2 Applications in respect of children",
+"excerpt": null,
+"note": "Original wording: \"the best interests of a child will be a primary consideration, although not the only consideration, when making decisions affecting children\"."
+}
+]
+},
+{
+"key": "settled-parent-pointer",
+"statement": "GOV.UK says: where at least one parent has indefinite leave to remain or proof of permanent residence, the child may not need a family visa; where a parent has EU Settlement Scheme status, the child may be able to apply to the EU Settlement Scheme; where the child is in the UK and the parent cannot include them in their application, the child may be able to apply on the basis of private life.",
+"supports": [
+{
+"sourceKey": "gov-uk-family-visa",
+"locator": "Apply as a child",
+"excerpt": null,
+"note": "Original wording: \"You may not need a family visa if at least one of your parents has indefinite leave to remain or proof of permanent residence.\"; \"If your parent has settled or pre-settled status under the EU Settlement Scheme you may be able to apply to the free EU Settlement Scheme.\"; \"If your parent cannot include you in their form and you’re in the UK, you may be eligible to apply for Private Life in the UK.\""
+}
+]
+},
+{
+"key": "fiance-switch",
+"statement": "A fiancé(e) visa holder must apply to extend their stay after marrying or forming a civil partnership, and only gets the right to work or study once that is approved. If the marriage did not take place during the visa, the rules require a good reason and evidence that it will take place within the next 6 months.",
+"supports": [
+{
+"sourceKey": "gov-uk-family-visa",
+"locator": "Apply as a partner or spouse; After you apply",
+"excerpt": null,
+"note": "Original wording: \"After you marry or become civil partners, you’ll need to apply to extend your stay in the UK. If your application is approved, you’ll have the right to work or study.\""
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRP.1.11",
+"excerpt": null,
+"note": "Original wording: \"If the applicant is in the UK with leave as a fiancé(e) or proposed civil partner and the marriage or civil partnership did not take place during that period of leave, there must be good reason why and evidence that it will take place within the next 6 months.\""
+}
+]
+}
+]
+},
+"ur": {
+"slug": "partner-visa-dependent-children",
+"category": "family-visa",
+"title": "بچوں کا پارٹنر ویزا کے ساتھ برطانیہ آنا: پہلے دیکھیں کہ بچے کا آپ دونوں سے کیا رشتہ ہے",
+"summary": "پارٹنر کے راستے پر والد یا والدہ کے ساتھ بچے کی درخواست میں کیا دیکھنا ہے: بنیادی شرائط، بچے کا برطانیہ والے پارٹنر سے رشتہ (تین صورتیں)، Home Office کی رہنمائی \"واحد ذمہ داری\" اور \"سنگین اور مجبور کن وجوہات\" کو کیسے بیان کرتی ہے، جب دوسرے والد یا والدہ اب بھی پرورش میں شامل ہوں یا ان کی رضامندی کا سوال ہو، گود لینا اور سرپرستی، آمدنی اور رہائش، منگیتر اور پہلے سے برطانیہ میں موجود بچے۔ جانچ کی تاریخ 15 نومبر 2026۔",
+"content": "# بچوں کا پارٹنر ویزا کے ساتھ برطانیہ آنا: پہلے دیکھیں کہ بچے کا آپ دونوں سے کیا رشتہ ہے\n\n> **جانچ کی تاریخ: 15 نومبر 2026۔** یہ تحریر صرف اس دن نافذ برطانوی امیگریشن قواعد اور Home Office کی شائع شدہ رہنمائی کی بنیاد پر لکھی گئی ہے۔ امیگریشن قواعد اکثر بدلتے رہتے ہیں؛ **آپ کی درخواست کے دن کے قواعد ہی معتبر ہیں**۔\n>\n> **یہاں ذکر کی گئی کسی ایک شرط کو پورا کرنے کا مطلب یہ نہیں کہ ویزا ضرور ملے گا۔** بچے کی درخواست کو تمام شرائط ایک ساتھ پوری کرنی ہوتی ہیں، اور Part Suitability کی انکار کی وجوہات میں بھی نہیں آنا چاہیے؛ شرائط پوری نہ کرنے والی درخواست مسترد کر دی جاتی ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-all-requirements-apply)\n>\n> یہ عمومی معلومات ہے، **قانونی مشورہ نہیں، اور کسی وکیل نے اس کا جائزہ نہیں لیا**۔ بچوں کے ساتھ آنے کے معاملات میں اکثر خاندانی قانون اور ذاتی تفصیلات شامل ہوتی ہیں، خاص طور پر جب دوسرے والد یا والدہ اب بھی پرورش میں شامل ہوں، یا گود لینا یا سرپرستی کا معاملہ ہو؛ Immigration Advice Authority (IAA) میں رجسٹرڈ امیگریشن مشیر یا وکیل سے مشورہ کریں۔\n\n> یہ تحریر صرف برطانوی امیگریشن قواعد کے **Appendix FM** کے پارٹنر راستے پر بچوں کے بارے میں ہے: بچے کے والد یا والدہ کے پاس پارٹنر ویزا ہے (یا وہ اس کی درخواست دے رہے ہیں) اور بچہ ان کے ساتھ درخواست دیتا ہے۔ جب والد یا والدہ میں سے کوئی پہلے سے مستقل طور پر آباد ہو اور بچے کو شاید فیملی ویزا کی ضرورت ہی نہ ہو، یا والد یا والدہ ورک یا اسٹوڈنٹ ویزا پر ہوں، تو قواعد مختلف ہیں اور یہ اس تحریر کے دائرے سے باہر ہے (سیکشن 9 دیکھیں)۔ یہ تحریر قومیت، شہریت یا پاسپورٹ کے معاملات پر بھی بات نہیں کرتی۔\n\n## 1. پہلے تین باتیں دیکھیں\n\nبچہ ساتھ درخواست دے سکتا ہے یا نہیں، یہ **خود بخود نہیں ہوتا**۔ اسے اس ترتیب سے دیکھ سکتے ہیں:\n\n1. **خود بچہ**: عمر، شادی شدہ ہے یا نہیں، اور کیا وہ پہلے سے آزادانہ زندگی گزار رہا ہے۔\n2. **بچہ کس کے ساتھ آ رہا ہے**: بچے کے والد یا والدہ (نیچے انہیں \"ساتھ آنے والے والد یا والدہ\" کہا گیا ہے) کے پاس پارٹنر ویزا ہے یا وہ اس کی درخواست دے رہے ہیں۔ [سرکاری حوالہ دیکھیں](#guide-evidence-route-is-parent-route)\n3. **بچے کا برطانیہ والے پارٹنر سے رشتہ**: اسی سے طے ہوتا ہے کہ بچے کو کون سی صورت پوری کرنی ہے (سیکشن 3 دیکھیں)۔\n\nپارٹنر کے راستے پر بچوں کی شرائط خود Appendix FM میں لکھی ہیں؛ ورک اور اسٹوڈنٹ ویزا کے زیرِ کفالت افراد کے لیے استعمال ہونے والا Appendix Children یہاں لاگو نہیں ہوتا۔ [سرکاری حوالہ دیکھیں](#guide-evidence-appendix-children-not-fm)\n\n## 2. ہر بچے کے لیے بنیادی شرائط\n\n- درخواست کی تاریخ پر **18 سال سے کم عمر** ہو؛ شادی یا سول پارٹنرشپ میں نہ ہو؛ اپنا الگ خاندان نہ بنایا ہو؛ آزادانہ زندگی نہ گزار رہا ہو؛ اور شناخت اور شہریت ثابت کرنے والا پاسپورٹ یا دوسرا دستاویز ہو۔ [سرکاری حوالہ دیکھیں](#guide-evidence-basic-requirements)\n- برطانیہ میں بچے کی **دیکھ بھال اور رہائش کے مناسب انتظامات** ہوں، جو برطانیہ کے متعلقہ قوانین کے مطابق ہوں۔ [سرکاری حوالہ دیکھیں](#guide-evidence-care-arrangements)\n- انٹری ویزا کی درخواست میں، اگر Home Office سمجھے کہ بچے کے والد یا والدہ، یا ان کا پارٹنر، **بچے کے لیے خطرہ ہے**، تو درخواست لازماً مسترد کی جاتی ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-safeguarding-refusal)\n- آمدنی اور رہائش بھی شرائط کے مطابق ہونی چاہیے (سیکشن 8 دیکھیں)۔\n\n## 3. اصل بات: بچے کا برطانیہ والے پارٹنر سے کیا رشتہ ہے\n\nبنیادی شرائط کے علاوہ، بچے کو نیچے دی گئی **تین صورتوں میں سے ایک** پوری کرنی ہوتی ہے: [سرکاری حوالہ دیکھیں](#guide-evidence-three-limbs)\n\n- **صورت 1: برطانیہ والا پارٹنر بھی بچے کا والد یا والدہ ہے**۔ مثلاً بچہ آپ دونوں کا ہے۔\n- **صورت 2: ساتھ آنے والے والد یا والدہ کی بچے پر \"واحد ذمہ داری\" ہے**، یعنی یہی والد یا والدہ ہمیشہ سے اور اب بھی بچے کی پرورش کے اہم فیصلوں کے ذمہ دار ہیں (سیکشن 4 دیکھیں)۔ یہ عام طور پر تب ہوتا ہے جب بچہ درخواست دہندہ کے پچھلے رشتے سے ہو اور برطانیہ والا پارٹنر بچے کا والد یا والدہ نہ ہو۔\n- **صورت 3: سنگین اور مجبور کن خاندانی یا دوسری وجوہات ہوں**، جن کی وجہ سے بچے کو داخلے سے روکنا نامناسب ہو، اور بچے کی دیکھ بھال کا مناسب انتظام ہو چکا ہو۔\n\nچند وضاحتیں:\n\n- قواعد میں \"والد یا والدہ\" سے مراد ہے **حقیقی والدین، قانونی والدین** (مثلاً بچے کی پیدائش کے وقت جنم دینے والی ماں کا شریکِ حیات یا سول پارٹنر)، اور **شرائط پوری کرنے والے گود لینے والے والدین**۔ **سوتیلے والدین اس تعریف میں شامل نہیں**، اس لیے اگر برطانیہ والا پارٹنر بچے کا سوتیلا والد یا سوتیلی ماں ہے، تو صورت 1 لاگو نہیں ہوتی، صورت 2 یا صورت 3 دیکھیں۔ [سرکاری حوالہ دیکھیں](#guide-evidence-parent-definition)\n- یہ تین صورتیں **اس بنیاد پر فرق نہیں کرتیں کہ بچہ شادی کے اندر پیدا ہوا یا نہیں**؛ آپ شادی شدہ ہوں، سول پارٹنر ہوں، غیر شادی شدہ پارٹنر ہوں یا منگیتر، یہی تین صورتیں لاگو ہوتی ہیں۔ [سرکاری حوالہ دیکھیں](#guide-evidence-no-birth-status-distinction)\n- **ملک کے اندر اور باہر کے الفاظ مختلف ہیں**: اگر بچہ پہلے سے برطانیہ میں ہے اور رہائش کی درخواست دے رہا ہے، تو صورت 2 میں \"واحد ذمہ داری\" کے علاوہ یہ بھی ہو سکتا ہے کہ بچہ **عام طور پر ساتھ آنے والے والد یا والدہ کے ساتھ رہتا ہے، دوسرے کے ساتھ نہیں**۔ برطانیہ سے باہر سے انٹری ویزا کی درخواست میں یہ آپشن **نہیں**، صرف واحد ذمہ داری (یا صورت 1، صورت 3) دیکھی جاتی ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-in-country-normally-lives-with)\n- یہ ملک کے اندر والا آپشن صورت 2 پوری کرنے کا صرف ایک طریقہ ہے: بچے کو **عمر، دیکھ بھال کے انتظامات، آمدنی اور رہائش جیسی باقی تمام شرائط پھر بھی پوری کرنی ہیں**، اور ساتھ آنے والے والد یا والدہ کو پارٹنر کی رہائش پہلے مل چکی ہو یا ساتھ ہی مل رہی ہو۔ بچے کے ساتھ رہنا اپنے آپ میں یہ مطلب نہیں رکھتا کہ درخواست ضرور منظور ہوگی۔ قواعد یہ نہیں بتاتے کہ \"عام طور پر ساتھ رہنا\" کیسے طے ہوتا ہے؛ Home Office کی Family life رہنمائی اپنے **والدین والے راستے** کے حصے میں بتاتی ہے کہ اسے کن کاغذات سے ثابت کیا جا سکتا ہے (مثلاً اسکول یا ڈاکٹر کے خطوط)، لیکن وہ حصہ پارٹنر ویزا کے ساتھ آنے والے بچوں کے لیے نہیں لکھا گیا۔ [سرکاری حوالہ دیکھیں](#guide-evidence-in-country-normally-lives-with)\n\n## 4. \"واحد ذمہ داری\" کا کیا مطلب ہے\n\nامیگریشن قواعد میں \"واحد ذمہ داری\" (sole responsibility) کی **کوئی تعریف نہیں**۔ Home Office کی بچوں سے متعلق رہنمائی (Annex FM 3.2) وہ دستاویز ہے جس سے عملہ بچوں کی درخواستوں پر کام کرتے وقت رجوع کرتا ہے، اور موجودہ Family life رہنمائی بھی Appendix FM کے تحت بچوں کی درخواستوں کے بارے میں اسی کا حوالہ دیتی ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-children-guidance-pointer) یہ رہنمائی دراصل پرانے Part 8 قواعد کے انہی الفاظ والے پیراگراف کے لیے لکھی گئی تھی؛ نیچے صرف یہ بتایا گیا ہے کہ اس میں کیا لکھا ہے، اور حتمی فیصلہ Home Office تمام ثبوتوں کی بنیاد پر کرتا ہے۔\n\n- **رہنمائی کیا کہتی ہے**: واحد ذمہ داری کا مطلب ہے کہ عملی طور پر بچے کی پرورش کی ذمہ داری **بنیادی طور پر اسی ایک والد یا والدہ پر ہے**۔ انہیں ثابت کرنا ہوگا کہ وہ (عام طور پر کافی عرصے سے) بچے کی پرورش کے **اہم فیصلوں کی حتمی ذمہ داری** رکھتے آئے ہیں اور اب بھی رکھتے ہیں، بچے کی **زیادہ تر مالی اور جذباتی مدد** کرتے ہیں، اور بچے کی دیکھ بھال اور نگرانی ان کے پاس رہی ہے اور اب بھی ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-sole-responsibility-guidance)\n- **جب آپ الگ رہتے ہوں**: روزمرہ دیکھ بھال دوسروں کے سپرد کرنی پڑتی ہے۔ رہنمائی توقع رکھتی ہے کہ بچے کی دیکھ بھال کرنے والے رشتہ دار اسی والد یا والدہ کے ہوں جو واحد ذمہ داری کا دعویٰ کر رہے ہیں، دوسرے والد یا والدہ کے نہیں؛ انہیں پھر بھی ثابت کرنا ہوگا کہ بچے کی پرورش کی حتمی ذمہ داری ان کے پاس ہے اور زیادہ تر مالی اور جذباتی مدد وہی کرتے ہیں۔ [سرکاری حوالہ دیکھیں](#guide-evidence-sole-responsibility-separated)\n- **کن باتوں کو دیکھا جا سکتا ہے**: رہنمائی میں درج عوامل میں شامل ہیں: آپ کتنے عرصے سے الگ ہیں، بیرونِ ملک جانے سے پہلے بچے کی دیکھ بھال کون کرتا تھا، اس کے بعد روزمرہ دیکھ بھال کس کے سپرد رہی، بچے کے اخراجات کون اور کس تناسب سے اٹھاتا ہے، بچہ کہاں رہے، کس اسکول میں پڑھے، مذہب جیسے اہم فیصلے کون کرتا ہے، بچے سے رابطہ کس حد تک برقرار رہا، اور دوسرے والد یا والدہ اور ان کے رشتہ داروں کا بچے کی دیکھ بھال میں کیا کردار ہے۔ یہ فہرست مکمل نہیں۔ [سرکاری حوالہ دیکھیں](#guide-evidence-sole-responsibility-factors)\n- **تحویل کا حکم (custody order)**: رہنمائی کہتی ہے کہ برطانیہ کا residence order (یا پہلے سے موجود custody order) جو بچے کی ذمہ داری ایسے والد یا والدہ کو دے جو **برطانیہ میں مستقل آباد ہوں یا آبادکاری کے لیے داخل کیے جا رہے ہوں**، عام طور پر واحد ذمہ داری کے ثبوت کے طور پر قبول کیا جانا چاہیے؛ بیرونِ ملک کا custody order برطانیہ کی عدالت میں رجسٹر ہونے کے بعد ہی تسلیم ہو سکتا ہے۔ پارٹنر ویزا والے والد یا والدہ **ابھی مستقل آباد نہیں**، اس لیے یہ حصہ براہِ راست لاگو نہیں ہوتا؛ custody order ہو یا نہ ہو، ایسے دوسرے کاغذات تیار رکھیں جو دکھائیں کہ درحقیقت بچے کی ذمہ داری کون اٹھاتا ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-custody-order-guidance)\n- **اسے والدین والے راستے سے نہ ملائیں**: والدین والا راستہ ایک مختلف اصطلاح \"sole parental responsibility\" استعمال کرتا ہے۔ Family life رہنمائی اس کی وضاحت والدین والے راستے کے حصے میں کرتی ہے، اور اسے پارٹنر ویزا والے کے ساتھ آنے والے بچے کے معاملے پر سیدھا لاگو نہیں کیا جا سکتا۔ [سرکاری حوالہ دیکھیں](#guide-evidence-parent-route-term-differs)\n\n## 5. دوسرے حقیقی والد یا والدہ اب بھی پرورش میں شامل ہیں\n\nاگر دوسرے حقیقی والد یا والدہ اب بھی بچے کی پرورش میں شامل ہیں تو یاد رکھیں: واحد ذمہ داری کا جائزہ لیتے وقت رہنمائی دوسرے والد یا والدہ اور ان کے رشتہ داروں کے کردار کو ایک عامل کے طور پر شمار کرتی ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-sole-responsibility-factors) ایسی صورت میں صورت 3 (سنگین اور مجبور کن وجوہات) پر غور کرنا پڑ سکتا ہے؛ اگر بچہ شرائط پوری نہ کرے تو Home Office کو غیر معمولی حالات پر بھی غور کرنا ہوتا ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-children-guidance-pointer)\n\n**کیا دوسرے والد یا والدہ رضامند ہیں**: امیگریشن قواعد میں پارٹنر ویزا والے کے ساتھ آنے والے بچے کے لیے دوسرے والد یا والدہ کی رضامندی کوئی الگ شرط نہیں۔ البتہ جب Home Office غیر معمولی حالات کا جائزہ لیتا ہے تو اس کی رہنمائی یہ عامل شامل کرتی ہے: \"کیا یہ ثابت ہوا ہے کہ ساتھ آنے والے والد یا والدہ کی واحد والدینی ذمہ داری ہے، یا بچے کے دوسرے والد یا والدہ بچے کے برطانیہ منتقل ہونے پر رضامند ہیں اور یہ بچے کے بہترین مفاد میں ہے\"۔ [سرکاری حوالہ دیکھیں](#guide-evidence-other-parent-consent-factor) بچے کو اس کے ملک سے باہر لے جانے کے لیے دوسرے والد یا والدہ کی رضامندی ضروری ہے یا نہیں، یہ مقامی قانون پر بھی منحصر ہے، جس پر یہ تحریر بات نہیں کرتی۔ ایسی صورتوں میں پہلے IAA میں رجسٹرڈ امیگریشن مشیر یا وکیل سے مشورہ کریں۔\n\n## 6. \"سنگین اور مجبور کن وجوہات\" کا کیا مطلب ہے\n\nقواعد اس اصطلاح کی بھی وضاحت نہیں کرتے۔ Home Office کی بچوں سے متعلق رہنمائی کہتی ہے کہ اس شق کا مقصد یہ ہے کہ بچے کو برطانیہ آنے کی اجازت صرف تب دی جائے جب **اس کے اپنے ملک میں والدین یا رشتہ دار اس کی مناسب دیکھ بھال نہ کر سکیں**، نہ کہ برطانیہ میں رشتہ داروں کی خواہش یا فائدے کے لیے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-serious-compelling-purpose)\n\nرہنمائی یہ بھی کہتی ہے کہ جب ساتھ آنے والے والد یا والدہ **ابھی مستقل آباد نہیں** (پارٹنر ویزا والوں کی یہی صورت ہے) تو متعلقہ حالات **صرف بچے سے متعلق** ہوتے ہیں، اور انہیں بچے کے ملک کے دوسرے بچوں کے عام حالات کے مقابلے میں غیر معمولی ہونا چاہیے؛ مثلاً صرف یہ کہ بچہ برطانیہ میں سرکاری اسکول میں پڑھ سکے گا، کافی نہیں۔ [سرکاری حوالہ دیکھیں](#guide-evidence-serious-compelling-child-focus)\n\nبچوں سے متعلق تمام فیصلوں میں Home Office کو **بچے کے بہترین مفاد کو بنیادی (لیکن واحد نہیں) غور طلب بات** سمجھنا ہوتا ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-best-interests-primary) یہ صورت لاگو ہوتی ہے یا نہیں، اس کا فیصلہ Home Office ہر کیس میں الگ کرتا ہے۔\n\n## 7. گود لینا، سرپرستی اور دوسرے پیچیدہ رشتے\n\n- **گود لینا**: گود لینے والے والدین صرف دو صورتوں میں قواعد کے \"والد یا والدہ\" میں آتے ہیں: برطانیہ سے باہر عادتاً رہتے ہوئے، **ایسے ملک کے** متعلقہ ادارے یا عدالت کے فیصلے کے مطابق گود لیا ہو **جس کے گود لینے کے احکامات برطانیہ تسلیم کرتا ہے**؛ یا بچے کو Appendix Adoption یا Part 8 کے تحت اجازت ملی ہو، اور ضرورت ہو تو برطانیہ میں گود لینے کا عمل باقاعدہ مکمل ہو چکا ہو۔ گود لینے کی دوسری صورتیں اس تحریر کے دائرے میں نہیں۔ [سرکاری حوالہ دیکھیں](#guide-evidence-adoption-definition)\n- **سرپرستی یا دوسرے رشتہ داروں کی دیکھ بھال**: اس راستے میں پارٹنر ویزا رکھنے والے (یا اس کی درخواست دینے والے) کا **بچے کا والد یا والدہ ہونا** ضروری ہے۔ جو صرف بچے کا سرپرست یا کوئی اور رشتہ دار ہو، وہ اس راستے کی صورتوں میں نہیں آتا۔ [سرکاری حوالہ دیکھیں](#guide-evidence-guardian-not-parent)\n\nان صورتوں میں پہلے IAA میں رجسٹرڈ امیگریشن مشیر یا وکیل سے مشورہ کریں۔\n\n## 8. آمدنی اور رہائش\n\n- بچے کی درخواست میں بھی آمدنی کی شرط پوری کرنی ہوتی ہے: عام معیار **£29,000** ہے (کمی بچت سے بھی پوری کی جا سکتی ہے، یا برطانیہ والا پارٹنر مقررہ فوائد لیتا ہو تو \"مناسب گزارے\" کے حساب سے دیکھا جاتا ہے)۔ ساتھ آنے والے والد یا والدہ پارٹنر کے راستے کے عبوری معیار کی شرائط پوری کرتے ہوں تو عبوری معیار لاگو ہوتا ہے، اور بچہ بھی گنتی میں شامل ہوتا ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-child-financial)\n- برطانیہ والے پارٹنر کی ملازمت کی آمدنی شمار ہو سکتی ہے؛ ساتھ آنے والے والد یا والدہ کی ملازمت کی آمدنی **صرف تب شمار ہوتی ہے جب وہ برطانیہ میں ہوں اور غیر قانونی طور پر کام نہ کر رہے ہوں**۔ [سرکاری حوالہ دیکھیں](#guide-evidence-child-income-sources)\n- پورے خاندان کے لیے کافی رہائش بھی ثابت کرنی ہے، ساتھ رہنے والے مگر درخواست میں شامل نہ ہونے والے گھر والوں کو بھی شمار کرنا ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-child-accommodation)\n\nآمدنی اور بچت کے تفصیلی حساب کے لیے \"پارٹنر ویزا کی آمدنی کی شرط: £29,000 کا حساب دراصل کیسے ہوتا ہے\" دیکھیں۔\n\n## 9. منگیتر، پہلے سے برطانیہ میں موجود بچے، اور وہ صورتیں جن پر یہ تحریر بات نہیں کرتی\n\n- **منگیتر ویزا کے ساتھ**: قواعد میں \"پارٹنر\" میں منگیتر بھی شامل ہے، اس لیے بچہ منگیتر ویزا رکھنے والے والد یا والدہ کے ساتھ بھی درخواست دے سکتا ہے؛ بچے کا ویزا والد یا والدہ کے ویزا کے **ساتھ ہی ختم ہوتا ہے**۔ [سرکاری حوالہ دیکھیں](#guide-evidence-fiance-child)\n- **شادی یا سول پارٹنرشپ کے بعد**: منگیتر ویزا والے والد یا والدہ برطانیہ میں شادی یا سول پارٹنرشپ کے بعد پارٹنر کے طور پر اپنی رہائش میں **توسیع کی درخواست** دیتے ہیں، اور منظوری کے بعد ہی انہیں کام یا تعلیم کا حق ملتا ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-fiance-switch) اگر بچے کو برطانیہ میں رہنا ہے تو اگلے نکتے \"بچہ پہلے سے برطانیہ میں ہے\" کے مطابق رہائش کی درخواست دیں۔\n- **بچہ پہلے سے برطانیہ میں ہے**: رہائش کی درخواست میں، ساتھ آنے والے والد یا والدہ کو پارٹنر کی رہائش پہلے مل چکی ہو یا ساتھ ہی مل رہی ہو؛ عمر کی شرط یہ ہے کہ درخواست کی تاریخ پر 18 سال سے کم ہو، یا اس راستے پر پہلی منظوری کے وقت 18 سال سے کم ہو۔ [سرکاری حوالہ دیکھیں](#guide-evidence-in-country-route)\n- **اس تحریر میں شامل نہیں**: اگر والد یا والدہ میں سے کسی کے پاس پہلے سے مستقل رہائش (ILR) ہو یا وہ مستقل آباد ہوں تو بچے کو **شاید فیملی ویزا کی ضرورت نہ ہو** اور اسے دیکھنا چاہیے کہ کیا وہ آبادکاری کی درخواست دے سکتا ہے؛ اگر والد یا والدہ کے پاس EU Settlement Scheme کے تحت settled یا pre-settled اسٹیٹس ہو تو بچہ EU Settlement Scheme میں درخواست دے سکتا ہے؛ اگر بچہ برطانیہ میں ہو اور والد یا والدہ اسے اپنی درخواست میں شامل نہ کر سکیں تو بچہ نجی زندگی کی بنیاد پر درخواست دے سکتا ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-settled-parent-pointer) جو بچہ شاید پہلے سے برطانوی شہری ہو، وہ بھی اس تحریر کے دائرے سے باہر ہے۔ ان صورتوں میں پہلے GOV.UK کی وضاحت دیکھیں اور ضرورت ہو تو IAA میں رجسٹرڈ امیگریشن مشیر یا وکیل سے مشورہ کریں۔\n\n## 10. کتنی مدت ملتی ہے، اور 18 سال کا ہونا\n\n- بچے کو ملنے والا ویزا یا رہائش، ساتھ آنے والے والد یا والدہ کے ویزا کے **ساتھ ہی ختم ہوتی ہے**، اور سرکاری فنڈز نہ لینے کی وہی شرط لاگو ہوتی ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-grant-in-line)\n- اگر بچہ انٹری ویزا کی درخواست جمع ہونے کے بعد اور فیصلے سے پہلے 18 سال کا ہو جائے، تو Home Office کی رہنمائی کے مطابق اسے پھر بھی 18 سال سے کم سمجھا جاتا ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-turning-18-entry)\n\n## 11. شرائط پوری نہ ہوں تو کیا کریں\n\nبچہ آمدنی یا رشتے کی شرائط پوری نہ کرے تو Home Office کو غیر معمولی حالات پر غور کرنا ہوتا ہے، اور متاثرہ بچے کے **بہترین مفاد کو بنیادی غور طلب عنصر** بنانا ہوتا ہے۔ [سرکاری حوالہ دیکھیں](#guide-evidence-exceptional-best-interests) غیر معمولی حالات کا فیصلہ ہر کیس میں الگ ہوتا ہے، اسے متبادل منصوبہ نہ سمجھیں؛ پہلے IAA میں رجسٹرڈ امیگریشن مشیر یا وکیل سے مشورہ کریں۔\n\n## سرکاری ذرائع\n\n- UK Visas and Immigration — Immigration Rules Appendix FM: family members — https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-family-members\n- UK Visas and Immigration — Immigration Rules Appendix Children — https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-children\n- UK Visas and Immigration — Immigration Rules Part Suitability — https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-suitability\n- UK Visas and Immigration — Immigration Rules: Introduction (paragraph 6 definitions) — https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction\n- Home Office — Annex FM 3.2: children guidance (accessible version) — https://www.gov.uk/government/publications/chapter-8-appendix-fm-family-members/annex-fm-32-children-guidance-accessible-version\n- Home Office — Family life (as a partner or parent) and exceptional circumstances (Version 30.0) — https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible\n- GOV.UK — Family visas: apply, extend or switch (Apply as a child; Apply as a partner or spouse; After you apply) — https://www.gov.uk/uk-family-visa/child\n\nاوپر دیے گئے ذرائع تک 15 نومبر 2026 کو رسائی کی گئی۔\n",
+"publishedAt": "2026-11-15T20:44:59Z",
+"updatedAt": "2026-11-15T20:44:59Z",
+"sources": [
+{
+"key": "appendix-fm",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Appendix FM: family members",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-family-members",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "appendix-children",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Appendix Children",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-children",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "part-suitability",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Part Suitability",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-suitability",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "rules-introduction",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules: Introduction（paragraph 6 definitions）",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "annex-fm-3-2",
+"organisation": "Home Office（GOV.UK）",
+"title": "Annex FM 3.2: children guidance（accessible version）",
+"url": "https://www.gov.uk/government/publications/chapter-8-appendix-fm-family-members/annex-fm-32-children-guidance-accessible-version",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "family-life-guidance",
+"organisation": "Home Office",
+"title": "Family life (as a partner or parent) and exceptional circumstances (Version 30.0)",
+"url": "https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "gov-uk-family-visa",
+"organisation": "GOV.UK",
+"title": "Family visas: apply, extend or switch",
+"url": "https://www.gov.uk/uk-family-visa/child",
+"accessedAt": "2026-11-15T19:20:00Z"
+}
+],
+"evidence": [
+{
+"key": "all-requirements-apply",
+"statement": "بچے کے انٹری ویزا کو EC-C.1.1 کی تمام شرائط پوری کرنی ہوتی ہیں (بشمول Suitability کی انکار کی وجوہات میں نہ آنا اور E-ECC کی تمام شرائط پوری کرنا)؛ شرائط پوری نہ کرنے والی درخواست مسترد کر دی جاتی ہے۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "EC-C.1.1; D-ECC.1.2",
+"excerpt": null,
+"note": "EC-C.1.1: (a) برطانیہ سے باہر؛ (b) درست درخواست؛ (c) Section S-EC کے تحت انکار نہ ہو؛ (d) \"must meet all of the requirements of Section E-ECC\"۔ D-ECC.1.2: شرائط پوری نہ ہوں تو \"the application will be refused\"۔"
+}
+]
+},
+{
+"key": "route-is-parent-route",
+"statement": "یہ راستہ اس بچے کے لیے ہے جو برطانیہ میں Appendix FM کا پارٹنر ویزا رکھنے والے (یا پانے والے) والد یا والدہ کے ساتھ درخواست دے؛ برطانیہ سے باہر سے انٹری ویزا، اور برطانیہ کے اندر سے رہائش کی درخواست دی جاتی ہے۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "EC-C.1.1(a); E-ECC.1.6; R-LTRC.1.1(a)",
+"excerpt": null,
+"note": "E-ECC.1.6: \"One of the applicant’s parents must be in the UK with limited leave to enter or remain, or be being granted, or have been granted, entry clearance, as a partner or a parent under this Appendix or have protection status in the UK\"۔ EC-C.1.1(a) برطانیہ سے باہر ہونے کا تقاضا کرتی ہے؛ R-LTRC.1.1(a) برطانیہ کے اندر۔ یہ تحریر صرف اس صورت کے بارے میں ہے جب والدین میں سے ایک پارٹنر ویزا پر ہو۔"
+}
+]
+},
+{
+"key": "appendix-children-not-fm",
+"statement": "Appendix Children جن راستوں پر لاگو ہوتا ہے ان کی فہرست میں Appendix FM نہیں؛ پارٹنر کے راستے پر بچوں کی شرائط خود Appendix FM میں ہیں۔",
+"supports": [
+{
+"sourceKey": "appendix-children",
+"locator": "Applicant applying as a dependent child (list of routes)",
+"excerpt": null,
+"note": "فہرست میں Skilled Worker، Student، Global Talent جیسے درجنوں راستے ہیں، Appendix FM نہیں۔"
+}
+]
+},
+{
+"key": "basic-requirements",
+"statement": "درخواست کی تاریخ پر بچہ 18 سال سے کم عمر ہو، شادی یا سول پارٹنرشپ میں نہ ہو، الگ خاندانی اکائی نہ بنائی ہو، اور آزادانہ زندگی نہ گزار رہا ہو؛ اور شناخت اور شہریت ثابت کرنے والا پاسپورٹ یا دوسرا دستاویز دے۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.A1.1; E-ECC.1.2–1.5",
+"excerpt": null,
+"note": "E-ECC.A1.1: \"passport or other document which satisfactorily establishes their identity and nationality\"؛ 1.2 \"under the age of 18 at the date of application\"؛ 1.3 شادی شدہ یا سول پارٹنر نہ ہو؛ 1.4 \"not have formed an independent family unit\"؛ 1.5 \"not be leading an independent life\"۔"
+}
+]
+},
+{
+"key": "care-arrangements",
+"statement": "برطانیہ میں بچے کی دیکھ بھال اور رہائش کے مناسب انتظامات ہوں، جو برطانیہ کے متعلقہ قوانین کے مطابق ہوں۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.7; E-LTRC.1.7",
+"excerpt": null,
+"note": "اصل متن: \"suitable arrangements for the child’s care and accommodation in the UK which must comply with relevant UK law\"۔"
+}
+]
+},
+{
+"key": "safeguarding-refusal",
+"statement": "Appendix FM کی انٹری ویزا درخواست میں، اگر فیصلہ کرنے والا سمجھے کہ درخواست دہندہ کے والد یا والدہ یا ان کا پارٹنر درخواست دہندہ کے لیے خطرہ ہے، تو درخواست لازماً مسترد کی جاتی ہے۔",
+"supports": [
+{
+"sourceKey": "part-suitability",
+"locator": "SUI 6.1 (Appendix FM: Safeguarding Ground)",
+"excerpt": null,
+"note": "اصل متن: \"An application for entry clearance under Appendix FM must be refused if the decision maker considers the applicant’s parent or parent’s partner poses a risk to the applicant.\""
+}
+]
+},
+{
+"key": "three-limbs",
+"statement": "بنیادی شرائط کے علاوہ تین میں سے ایک صورت ہونی چاہیے: برطانیہ والا پارٹنر بھی بچے کا والد یا والدہ ہو؛ ساتھ آنے والے والد یا والدہ ہمیشہ سے اور اب بھی بچے کی پرورش کی واحد ذمہ داری رکھتے ہوں؛ یا سنگین اور مجبور کن خاندانی یا دوسری وجوہات ہوں جن کی وجہ سے بچے کو داخلے سے روکنا نامناسب ہو، اور بچے کی دیکھ بھال کا مناسب انتظام ہو چکا ہو۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6(a)–(c)",
+"excerpt": null,
+"note": "(a) \"the applicant’s parent’s partner under Appendix FM is also a parent of the applicant\"؛ (b) \"the applicant’s parent has had and continues to have sole responsibility for the child’s upbringing\"؛ (c) \"there are serious and compelling family or other considerations which make exclusion of the child undesirable and suitable arrangements have been made for the child’s care\"۔"
+}
+]
+},
+{
+"key": "parent-definition",
+"statement": "قواعد میں \"والد یا والدہ\" سے مراد حقیقی والدین، قانونی والدین (مثلاً بچے کی پیدائش کے وقت جنم دینے والی ماں کا شریکِ حیات یا سول پارٹنر، یا parental order رکھنے والا) اور شرائط پوری کرنے والے گود لینے والے والدین ہیں؛ سوتیلے والدین اس تعریف میں نہیں۔",
+"supports": [
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\"",
+"excerpt": null,
+"note": "تعریف: (a) biological parent؛ (b) legal parent (بشمول birth mother، spouse or civil partner of the birth mother at the time of the child’s birth، parental order holder)؛ (c) adoptive parent (adoption کا ریکارڈ دیکھیں)۔ تعریف میں step-parent نہیں۔"
+}
+]
+},
+{
+"key": "no-birth-status-distinction",
+"statement": "E-ECC.1.6 کی تین صورتیں والدیت، واحد ذمہ داری یا سنگین اور مجبور کن وجوہات کو دیکھتی ہیں، اس بنیاد پر فرق نہیں کرتیں کہ بچہ شادی کے اندر پیدا ہوا یا نہیں؛ پارٹنر کی تعریف میں شریکِ حیات، سول پارٹنر، منگیتر اور غیر شادی شدہ پارٹنر شامل ہیں۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6; GEN.1.2",
+"excerpt": null,
+"note": "E-ECC.1.6 کے اصل متن میں والدین کی ازدواجی حیثیت یا بچے کی پیدائش کے وقت کا ذکر نہیں؛ GEN.1.2 کے مطابق \"partner\" میں spouse، civil partner، fiancé(e) or proposed civil partner، unmarried partner شامل ہیں۔"
+}
+]
+},
+{
+"key": "in-country-normally-lives-with",
+"statement": "برطانیہ میں رہائش کی درخواست میں صورت 2 کے ساتھ ایک اضافی امکان ہے: بچہ عام طور پر اسی والد یا والدہ کے ساتھ رہتا ہے، دوسرے والد یا والدہ کے ساتھ نہیں۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRC.1.6(b)",
+"excerpt": null,
+"note": "اصل الفاظ: \"has had and continues to have sole responsibility for the child’s upbringing or the applicant normally lives with this parent and not their other parent\"۔ داخلے کے ویزا کی شق E-ECC.1.6(b) میں یہ امکان نہیں ہے۔"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRC.1.1; R-LTRC.1.1(c)(ii)–(iii)",
+"excerpt": null,
+"note": "یہ E-LTRC.1.6 کا صرف ایک امکان ہے: E-LTRC.1.1 کا تقاضا ہے \"all of the requirements of paragraphs E-LTRC.1.2. to 2.7. must be met\"، اور R-LTRC.1.1(c) یہ بھی تقاضا کرتا ہے کہ والد یا والدہ کو متعلقہ اجازت پہلے مل چکی ہو یا ساتھ ہی مل رہی ہو۔ Appendix FM میں \"normally lives with\" کی تعریف نہیں دی گئی۔"
+},
+{
+"sourceKey": "family-life-guidance",
+"locator": "9.2 Eligibility that must be met by a parent…; Normally lives with",
+"excerpt": null,
+"note": "Family life رہنمائی \"normally lives with\" کی وضاحت والدین والے راستے کے حصے میں کرتی ہے، مثلاً: \"There is no specified evidence that the applicant has to provide in order to demonstrate whom a child normally lives with\"؛ بچوں والے راستے کے لیے ایسی کوئی وضاحت نہیں۔"
+}
+]
+},
+{
+"key": "sole-responsibility-factors",
+"statement": "Home Office کی بچوں سے متعلق رہنمائی واحد ذمہ داری کا فیصلہ کرتے وقت قابلِ غور عوامل درج کرتی ہے (فہرست مکمل نہیں): والد یا والدہ اور بچہ کتنے عرصے سے الگ ہیں، والد یا والدہ کے بیرونِ ملک جانے سے پہلے دیکھ بھال کا انتظام، اس کے بعد روزمرہ دیکھ بھال کون کرتا رہا، بچے کے اخراجات کون اور کس تناسب سے اٹھاتا ہے، بچہ کہاں رہے، کون سا اسکول اور مذہب جیسے اہم فیصلے کون کرتا ہے، بچے سے کتنا رابطہ برقرار رہا، اور دوسرے والد یا والدہ اور ان کے رشتہ داروں کا بچے کی دیکھ بھال میں کردار۔",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.3 Where it is not clear which parent has established \"sole responsibility\"",
+"excerpt": null,
+"note": "رہنمائی 7 عوامل درج کرتی ہے جن کا آغاز \"These may include\" سے ہوتا ہے؛ ان میں \"who takes the important decisions about the child’s upbringing, such as where and with whom the child lives, the choice of school, religious practice\" اور \"what part in the child’s care and upbringing is played by the parent not in the United Kingdom and his relatives\" شامل ہیں۔"
+}
+]
+},
+{
+"key": "children-guidance-pointer",
+"statement": "موجودہ Family life رہنمائی جب Appendix FM کے تحت بچوں کی درخواستوں کی بات کرتی ہے تو Annex FM 3.2 کی بچوں سے متعلق رہنمائی کا حوالہ دیتی ہے؛ اگر بچہ آمدنی یا رشتے کی شرائط پوری نہ کرے تو پھر غیر معمولی حالات پر غور کرنا ہوتا ہے (GEN.3.1، GEN.3.2)۔",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "8. Children whose sponsor has protection status in the UK",
+"excerpt": null,
+"note": "اصل الفاظ: \"For further guidance on children see: Annex FM 3.2: children guidance.\"؛ \"you must go onto consider whether they meet the exceptional circumstances requirements set out at GEN.3.1. and GEN.3.2.\"۔"
+}
+]
+},
+{
+"key": "serious-compelling-child-focus",
+"statement": "Home Office کی بچوں سے متعلق رہنمائی کہتی ہے کہ جب کفیل والد یا والدہ ابھی مستقل آباد نہ ہوں تو متعلقہ حالات صرف بچے سے متعلق ہوتے ہیں، اور انہیں بچے کے ملک کے دوسرے بچوں کے عام حالات کے مقابلے میں غیر معمولی ہونا چاہیے؛ صرف برطانیہ میں سرکاری اسکول میں پڑھ سکنا کافی نہیں۔",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "1.2 Where the sponsor is not a parent; 1.3 Where the sponsor is a parent",
+"excerpt": null,
+"note": "1.3: جب والد یا والدہ مستقل آباد نہ ہوں، \"the relevant circumstances relate solely to the child (as detailed in 1.2. above)\"؛ 1.2: \"These circumstances should be exceptional in comparison with the ordinary circumstances of other children in his home country\"؛ \"It would not, for instance, be sufficient to show he would be better off here by being able to attend a state school\"۔"
+}
+]
+},
+{
+"key": "adoption-definition",
+"statement": "گود لینے والے والدین صرف دو صورتوں میں قواعد کے \"والد یا والدہ\" میں آتے ہیں: برطانیہ سے باہر عادتاً رہتے ہوئے، ایسے ملک کے متعلقہ ادارے یا عدالت کے فیصلے کے مطابق گود لیا ہو جس کے گود لینے کے احکامات برطانیہ تسلیم کرتا ہے؛ یا بچے کو Appendix Adoption یا Part 8 کے تحت اجازت ملی ہو، اور ضرورت ہو تو برطانیہ میں گود لینے کا عمل باقاعدہ مکمل ہو چکا ہو۔",
+"supports": [
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\" (c)",
+"excerpt": null,
+"note": "(c)(i) \"when habitually resident outside the UK, adopted a child in accordance with a decision taken by the competent administrative authority or court in a country whose adoption orders are recognised by the UK\"؛ (c)(ii) \"whose adopted child has been granted permission under Appendix Adoption, or Part 8… and, if applicable, the adoption has been formally completed in the UK\"۔"
+}
+]
+},
+{
+"key": "guardian-not-parent",
+"statement": "اس راستے میں پارٹنر ویزا رکھنے والے (یا اس کی درخواست دینے والے) کا بچے کا والد یا والدہ ہونا ضروری ہے؛ جو صرف بچے کا سرپرست یا کوئی اور رشتہ دار ہو، وہ E-ECC.1.6 کی صورتوں میں نہیں آتا۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6",
+"excerpt": null,
+"note": "اصل متن \"One of the applicant’s parents must be…\" سے شروع ہوتا ہے؛ \"parent\" کی تعریف paragraph 6.2 میں ہے، جس میں guardian شامل نہیں۔"
+},
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\"",
+"excerpt": null,
+"note": "تعریف میں صرف biological، legal اور شرائط پوری کرنے والے adoptive parent شامل ہیں۔"
+}
+]
+},
+{
+"key": "fiance-child",
+"statement": "پارٹنر میں منگیتر بھی شامل ہے، اس لیے بچہ منگیتر ویزا رکھنے والے والد یا والدہ کے ساتھ بھی درخواست دے سکتا ہے؛ بچے کا ویزا والد یا والدہ کے ویزا کے ساتھ ہی ختم ہوتا ہے۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "GEN.1.2(iii); E-ECC.1.6; D-ECC.1.1",
+"excerpt": null,
+"note": "GEN.1.2(iii) میں fiancé(e) or proposed civil partner کو partner لکھا ہے؛ E-ECC.1.6 کا تقاضا ہے کہ والدین میں سے ایک \"as a partner… under this Appendix\" ہو؛ D-ECC.1.1 \"will expire at the same time as the leave granted to the applicant’s parent under Appendix FM\"۔"
+}
+]
+},
+{
+"key": "grant-in-line",
+"statement": "بچے کو ملنے والا انٹری ویزا یا رہائش، ساتھ آنے والے والد یا والدہ کے ویزا کے ساتھ ہی ختم ہوتی ہے، اور سرکاری فنڈز نہ لینے کی وہی شرط لاگو ہوتی ہے۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "D-ECC.1.1; D-LTRC.1.1(a)",
+"excerpt": null,
+"note": "D-ECC.1.1: \"a duration which will expire at the same time as the leave granted to the applicant’s parent\"، \"subject to the same conditions in respect of recourse to public funds as that parent\"؛ D-LTRC.1.1(a) ملک کے اندر رہائش کے لیے یہی کہتی ہے۔"
+}
+]
+},
+{
+"key": "in-country-route",
+"statement": "بچہ برطانیہ کے اندر رہائش کی درخواست دے تو اس کے والدین میں سے ایک کو Appendix FM کی پارٹنر رہائش پہلے مل چکی ہو یا ساتھ ہی مل رہی ہو؛ عمر کی شرط یہ ہے کہ درخواست کی تاریخ پر 18 سال سے کم ہو، یا اس راستے پر پہلی منظوری کے وقت 18 سال سے کم ہو۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "R-LTRC.1.1(a), (c)(iii); E-LTRC.1.2",
+"excerpt": null,
+"note": "R-LTRC.1.1(c)(iii): والدین میں سے ایک \"has been or is at the same time being granted leave to remain under paragraph D-LTRP.1.1.\" وغیرہ؛ E-LTRC.1.2: \"under the age of 18 at the date of application or when first granted leave as a child under this route\"۔"
+}
+]
+},
+{
+"key": "child-financial",
+"statement": "بچے کی درخواست میں بھی آمدنی کی شرط پوری کرنی ہوتی ہے: عام معیار £29,000 ہے (بچت بھی استعمال ہو سکتی ہے، یا برطانیہ والا پارٹنر مقررہ فوائد لیتا ہو تو \"مناسب گزارہ\" دیکھا جاتا ہے)؛ والد یا والدہ پارٹنر کے راستے کے عبوری معیار کی شرائط پوری کرتے ہوں تو عبوری معیار لاگو ہوتا ہے، اور بچہ بھی گنتی میں شامل ہوتا ہے۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.1; E-ECC.2.3; E-ECC.2.5–2.6; E-LTRC.2.1; E-LTRC.2.5",
+"excerpt": null,
+"note": "E-ECC.2.1(a): \"a specified gross annual income of at least £29,000\"، (b) بچت کا فارمولا، (c) E-ECC.2.3 فوائد کی صورت؛ E-ECC.2.5: والد یا والدہ \"meets the requirements of E-LTRP.3.5\" ہوں تو £18,600 جمع بچوں کی رقم، اور \"child\" میں درخواست دہندہ شامل ہے؛ E-ECC.2.6 حد £29,000۔"
+}
+]
+},
+{
+"key": "child-income-sources",
+"statement": "بچے کی درخواست کی آمدنی کے حساب میں برطانیہ والے پارٹنر کی ملازمت کی آمدنی شمار ہو سکتی ہے؛ ساتھ آنے والے والد یا والدہ کی ملازمت کی آمدنی صرف تب شمار ہوتی ہے جب وہ برطانیہ میں ہوں اور غیر قانونی طور پر کام نہ کر رہے ہوں۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.2(a)–(b)",
+"excerpt": null,
+"note": "(a) \"income of… the applicant’s parent’s partner from specified employment or self-employment\"؛ (b) \"income of the applicant’s parent from specified employment or self employment if they are in the UK unless they are working illegally\"۔"
+}
+]
+},
+{
+"key": "child-accommodation",
+"statement": "بچے کی درخواست میں پورے خاندان کے لیے کافی رہائش بھی ثابت کرنی ہوتی ہے، ساتھ رہنے والے مگر درخواست میں شامل نہ ہونے والے گھر والوں کو بھی شمار کرنا ہوتا ہے۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.4; E-LTRC.2.4",
+"excerpt": null,
+"note": "اصل متن میں \"other family members who are not included in the application but who live in the same household\" شامل ہے؛ overcrowded نہ ہو اور public health regulations کی خلاف ورزی نہ ہو۔"
+}
+]
+},
+{
+"key": "exceptional-best-interests",
+"statement": "شرائط پوری نہ ہوں تو Home Office کو غیر معمولی حالات پر غور کرنا ہوتا ہے؛ اس دوران متاثرہ بچے کے بہترین مفاد کو بنیادی غور طلب عنصر بنانا لازمی ہے۔",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "GEN.3.3(1)–(2)",
+"excerpt": null,
+"note": "اصل متن: \"the decision-maker must take into account, as a primary consideration, the best interests of any relevant child\"؛ relevant child سے مراد وہ شخص ہے جو درخواست کی تاریخ پر 18 سال سے کم ہو اور انکار سے متاثر ہو۔"
+}
+]
+},
+{
+"key": "turning-18-entry",
+"statement": "Home Office کی رہنمائی کے مطابق: اگر بچہ انٹری ویزا کی درخواست جمع ہونے کے بعد اور فیصلے سے پہلے 18 سال کا ہو جائے، تو اسے پھر بھی 18 سال سے کم سمجھا جاتا ہے۔",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "2.1 Entry Clearance",
+"excerpt": null,
+"note": "اصل متن: بچہ \"reaches the age of 18 after such an application has been lodged, but before it has been decided… the application is to be decided in the same way as if the child was still under 18\"۔"
+}
+]
+},
+{
+"key": "sole-responsibility-guidance",
+"statement": "Home Office کی بچوں سے متعلق رہنمائی واحد ذمہ داری کو یوں بیان کرتی ہے: عملی طور پر بچے کی پرورش کی ذمہ داری بنیادی طور پر اسی ایک والد یا والدہ پر ہے؛ انہیں ثابت کرنا ہوگا کہ بچے کی پرورش کے اہم فیصلوں کی حتمی ذمہ داری ان کے پاس رہی ہے اور اب بھی ہے، وہ زیادہ تر مالی اور جذباتی مدد کرتے ہیں، اور بچے کی دیکھ بھال اور نگرانی ان کے پاس ہے۔",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4. Sole responsibility; 4.1 Establishing that a parent has had \"sole responsibility\"",
+"excerpt": null,
+"note": "اصل الفاظ: \"rests chiefly with one parent\"؛ \"the ultimate responsibility for the major decisions relating to the child’s upbringing, and provides the child with the majority of the financial and emotional support he requires\"؛ \"has had and continues to have care and control of the child\"۔ اس حصے کا عنوان بتاتا ہے کہ یہ paragraphs 297(i)(e), 298(i)(c) & 301(i)(b) (پرانا Part 8) کے لیے ہے۔"
+}
+]
+},
+{
+"key": "sole-responsibility-separated",
+"statement": "جب والد یا والدہ اور بچہ الگ رہتے ہوں تو روزمرہ دیکھ بھال دوسروں کے سپرد کرنی پڑتی ہے؛ رہنمائی توقع رکھتی ہے کہ دیکھ بھال کرنے والے رشتہ دار واحد ذمہ داری کا دعویٰ کرنے والے والد یا والدہ کے ہوں، اور انہیں پھر بھی ثابت کرنا ہوگا کہ پرورش کی حتمی ذمہ داری ان کے پاس ہے اور زیادہ تر مالی اور جذباتی مدد وہی کرتے ہیں۔",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.2 Where the child and the parent claiming sole responsibility are separated",
+"excerpt": null,
+"note": "اصل الفاظ: \"the physical day to day care of the child must be entrusted to others\"؛ \"they should be the relatives of the parent claiming “sole responsibility” rather than those of the other parent\"۔"
+}
+]
+},
+{
+"key": "custody-order-guidance",
+"statement": "رہنمائی کہتی ہے کہ residence order (یا پہلے سے موجود custody order) جو بچے کی ذمہ داری ایسے والد یا والدہ کو دے جو برطانیہ میں مستقل آباد ہوں یا آبادکاری کے لیے داخل کیے جا رہے ہوں، عام طور پر واحد ذمہ داری کے ثبوت کے طور پر قبول کیا جانا چاہیے؛ بیرونِ ملک کے بعض custody orders برطانیہ کی عدالت میں رجسٹریشن کے بعد ہی تسلیم ہو سکتے ہیں۔ پارٹنر ویزا والے والد یا والدہ ابھی مستقل آباد نہیں، اس لیے یہ حصہ براہِ راست لاگو نہیں ہوتا۔",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.4 Legal Custody",
+"excerpt": null,
+"note": "اصل الفاظ: \"should normally be accepted as evidence that the “sole responsibility” requirement of the Rules is met provided that it gives responsibility for the child to the parent who is settled here or being admitted for settlement\"؛ بیرونِ ملک کے custody orders: \"provided they have been registered with the courts here\"۔"
+}
+]
+},
+{
+"key": "parent-route-term-differs",
+"statement": "والدین والا راستہ ایک مختلف اصطلاح sole parental responsibility استعمال کرتا ہے؛ Family life رہنمائی اس کی وضاحت والدین والے راستے کے \"Relationship with the child\" حصے میں کرتی ہے، اور یہ پارٹنر ویزا والے کے ساتھ آنے والے بچے کے لیے واحد ذمہ داری کی شرط نہیں۔",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "9.2 Eligibility that must be met by a parent…; Relationship with the child; Sole parental responsibility",
+"excerpt": null,
+"note": "والدین والے راستے کا قاعدہ تقاضا کرتا ہے \"the applicant must have sole parental responsibility for the child or the child normally lives with the applicant and not their other parent\"؛ بچوں والے راستے کی شق E-ECC.1.6(b) میں ہے \"sole responsibility for the child’s upbringing\"۔"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6(b)",
+"excerpt": null,
+"note": "اصل الفاظ: \"the applicant’s parent has had and continues to have sole responsibility for the child’s upbringing\"۔"
+}
+]
+},
+{
+"key": "other-parent-consent-factor",
+"statement": "امیگریشن قواعد پارٹنر ویزا والے کے ساتھ آنے والے بچے کے لیے دوسرے والد یا والدہ کی رضامندی کو الگ شرط نہیں بناتے؛ جب Home Office غیر معمولی حالات کا جائزہ لیتا ہے تو ایک عامل یہ ہے کہ کیا واحد ذمہ داری ثابت ہوئی، یا کیا بچے کے دوسرے والد یا والدہ بچے کے برطانیہ منتقل ہونے پر رضامند ہیں اور یہ بچے کے بہترین مفاد میں ہے۔",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "11. Exceptional circumstances; 11.6 The best interests of a relevant child",
+"excerpt": null,
+"note": "اصل الفاظ: \"whether it has been shown that the applicant or their partner has sole parental responsibility for the child, or that the child’s other parent has consented to the child’s relocation to the UK and that this is in the child’s best interests\"۔"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.2–E-ECC.1.7; E-LTRC.1.2–E-LTRC.1.7",
+"excerpt": null,
+"note": "بچوں والے راستے کی رشتے کی شرائط میں دوسرے والد یا والدہ کی رضامندی کی کوئی شرط نہیں۔"
+}
+]
+},
+{
+"key": "serious-compelling-purpose",
+"statement": "Home Office کی بچوں سے متعلق رہنمائی کہتی ہے کہ اس شق کا مقصد یہ ہے کہ بچے کو برطانیہ آنے کی اجازت صرف تب دی جائے جب اس کے اپنے ملک میں والدین یا رشتہ دار اس کی مناسب دیکھ بھال نہ کر سکیں، نہ کہ برطانیہ میں رشتہ داروں کی خواہش یا فائدے کے لیے۔",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "1. Serious and compelling family or other considerations",
+"excerpt": null,
+"note": "اصل الفاظ: \"only where that child could not be adequately cared for by his parents or relatives in his own country\"؛ \"It has never been the intention of the Rules that a child should be admitted here due to the wish of or for the benefit of other relatives in this country.\""
+}
+]
+},
+{
+"key": "best-interests-primary",
+"statement": "بچوں سے متعلق فیصلوں میں بچے کا بہترین مفاد بنیادی، لیکن واحد نہیں، غور طلب بات ہے۔",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "3.2 Applications in respect of children",
+"excerpt": null,
+"note": "اصل الفاظ: \"the best interests of a child will be a primary consideration, although not the only consideration, when making decisions affecting children\"۔"
+}
+]
+},
+{
+"key": "settled-parent-pointer",
+"statement": "GOV.UK کہتا ہے: جب والد یا والدہ میں سے کم از کم کسی ایک کے پاس مستقل رہائش (ILR) یا مستقل رہائش کا ثبوت ہو تو بچے کو شاید فیملی ویزا کی ضرورت نہ ہو؛ جب والد یا والدہ کے پاس EU Settlement Scheme کا اسٹیٹس ہو تو بچہ EU Settlement Scheme میں درخواست دے سکتا ہے؛ جب بچہ برطانیہ میں ہو اور والد یا والدہ اسے اپنی درخواست میں شامل نہ کر سکیں تو بچہ نجی زندگی کی بنیاد پر درخواست دے سکتا ہے۔",
+"supports": [
+{
+"sourceKey": "gov-uk-family-visa",
+"locator": "Apply as a child",
+"excerpt": null,
+"note": "اصل الفاظ: \"You may not need a family visa if at least one of your parents has indefinite leave to remain or proof of permanent residence.\"؛ \"If your parent has settled or pre-settled status under the EU Settlement Scheme you may be able to apply to the free EU Settlement Scheme.\"؛ \"If your parent cannot include you in their form and you’re in the UK, you may be eligible to apply for Private Life in the UK.\""
+}
+]
+},
+{
+"key": "fiance-switch",
+"statement": "منگیتر ویزا رکھنے والے کو شادی یا سول پارٹنرشپ کے بعد اپنی رہائش میں توسیع کی درخواست دینی ہوتی ہے، اور منظوری کے بعد ہی کام یا تعلیم کا حق ملتا ہے۔ اگر ویزا کی مدت میں شادی نہ ہوئی ہو تو قواعد معقول وجہ اور اس بات کا ثبوت مانگتے ہیں کہ یہ اگلے 6 ماہ میں ہوگی۔",
+"supports": [
+{
+"sourceKey": "gov-uk-family-visa",
+"locator": "Apply as a partner or spouse; After you apply",
+"excerpt": null,
+"note": "اصل الفاظ: \"After you marry or become civil partners, you’ll need to apply to extend your stay in the UK. If your application is approved, you’ll have the right to work or study.\""
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRP.1.11",
+"excerpt": null,
+"note": "اصل الفاظ: \"If the applicant is in the UK with leave as a fiancé(e) or proposed civil partner and the marriage or civil partnership did not take place during that period of leave, there must be good reason why and evidence that it will take place within the next 6 months.\""
+}
+]
+}
+]
+},
+"hi": {
+"slug": "partner-visa-dependent-children",
+"category": "family-visa",
+"title": "बच्चों का पार्टनर वीज़ा के साथ ब्रिटेन आना: पहले देखें कि बच्चे का आप दोनों से क्या रिश्ता है",
+"summary": "पार्टनर रूट पर माता या पिता के साथ बच्चे के आवेदन में क्या देखना है: बुनियादी शर्तें, बच्चे का ब्रिटेन वाले पार्टनर से रिश्ता (तीन स्थितियाँ), Home Office के दिशानिर्देश \"एकमात्र ज़िम्मेदारी\" और \"गंभीर और ठोस कारणों\" को कैसे बताते हैं, जब दूसरे माता या पिता अब भी परवरिश में शामिल हों या उनकी सहमति का सवाल हो, गोद लेना और संरक्षकता, आय और रहने की जगह, मंगेतर और पहले से ब्रिटेन में मौजूद बच्चे। जाँच की तारीख़ 15 नवंबर 2026।",
+"content": "# बच्चों का पार्टनर वीज़ा के साथ ब्रिटेन आना: पहले देखें कि बच्चे का आप दोनों से क्या रिश्ता है\n\n> **जाँच की तारीख़: 15 नवंबर 2026।** यह लेख सिर्फ़ उस दिन लागू ब्रिटिश इमिग्रेशन नियमों और Home Office के प्रकाशित दिशानिर्देशों के आधार पर लिखा गया है। इमिग्रेशन नियम अक्सर बदलते रहते हैं; **आपके आवेदन के दिन के नियम ही मान्य हैं**।\n>\n> **यहाँ बताई गई किसी एक शर्त को पूरा करने का मतलब यह नहीं कि वीज़ा ज़रूर मिलेगा।** बच्चे के आवेदन को सभी शर्तें एक साथ पूरी करनी होती हैं, और Part Suitability के इनकार के कारणों में भी नहीं आना चाहिए; शर्तें पूरी न करने वाला आवेदन अस्वीकार कर दिया जाता है। [आधिकारिक आधार देखें](#guide-evidence-all-requirements-apply)\n>\n> यह सामान्य जानकारी है, **क़ानूनी सलाह नहीं, और किसी वकील ने इसकी समीक्षा नहीं की है**। बच्चों के साथ आने के मामलों में अक्सर पारिवारिक क़ानून और निजी ब्योरे शामिल होते हैं, ख़ासकर जब दूसरे माता या पिता अब भी परवरिश में शामिल हों, या गोद लेने या संरक्षकता का मामला हो; Immigration Advice Authority (IAA) में पंजीकृत इमिग्रेशन सलाहकार या वकील से सलाह लें।\n\n> यह लेख सिर्फ़ ब्रिटिश इमिग्रेशन नियमों के **Appendix FM** के पार्टनर रूट पर बच्चों के बारे में है: बच्चे के पिता या माता के पास पार्टनर वीज़ा है (या वे उसका आवेदन कर रहे हैं) और बच्चा उनके साथ आवेदन करता है। जब माता या पिता में से कोई पहले से स्थायी रूप से बसा हो और बच्चे को शायद फ़ैमिली वीज़ा की ज़रूरत ही न हो, या माता या पिता वर्क या स्टूडेंट वीज़ा पर हों, तो नियम अलग हैं और यह इस लेख के दायरे से बाहर है (खंड 9 देखें)। यह लेख राष्ट्रीयता, नागरिकता या पासपोर्ट के मामलों पर भी बात नहीं करता।\n\n## 1. पहले तीन बातें देखें\n\nबच्चा साथ आवेदन कर सकता है या नहीं, यह **अपने आप नहीं होता**। इसे इस क्रम में देख सकते हैं:\n\n1. **ख़ुद बच्चा**: उम्र, शादीशुदा है या नहीं, और क्या वह पहले से स्वतंत्र जीवन जी रहा है।\n2. **बच्चा किसके साथ आ रहा है**: बच्चे के पिता या माता (नीचे इन्हें \"साथ आने वाले माता या पिता\" कहा गया है) के पास पार्टनर वीज़ा है या वे उसका आवेदन कर रहे हैं। [आधिकारिक आधार देखें](#guide-evidence-route-is-parent-route)\n3. **बच्चे का ब्रिटेन वाले पार्टनर से रिश्ता**: इसी से तय होता है कि बच्चे को कौन-सी स्थिति पूरी करनी है (खंड 3 देखें)।\n\nपार्टनर के रास्ते पर बच्चों की शर्तें ख़ुद Appendix FM में लिखी हैं; वर्क और स्टूडेंट वीज़ा के आश्रितों के लिए इस्तेमाल होने वाला Appendix Children यहाँ लागू नहीं होता। [आधिकारिक आधार देखें](#guide-evidence-appendix-children-not-fm)\n\n## 2. हर बच्चे के लिए बुनियादी शर्तें\n\n- आवेदन की तारीख़ पर **18 साल से कम उम्र** हो; शादी या सिविल पार्टनरशिप में न हो; अपना अलग परिवार न बनाया हो; स्वतंत्र जीवन न जी रहा हो; और पहचान और नागरिकता साबित करने वाला पासपोर्ट या दूसरा दस्तावेज़ हो। [आधिकारिक आधार देखें](#guide-evidence-basic-requirements)\n- ब्रिटेन में बच्चे की **देखभाल और रहने के उचित इंतज़ाम** हों, जो ब्रिटेन के संबंधित क़ानूनों के मुताबिक़ हों। [आधिकारिक आधार देखें](#guide-evidence-care-arrangements)\n- एंट्री वीज़ा के आवेदन में, अगर Home Office मानता है कि बच्चे के माता या पिता, या उनका पार्टनर, **बच्चे के लिए ख़तरा है**, तो आवेदन ज़रूर अस्वीकार किया जाता है। [आधिकारिक आधार देखें](#guide-evidence-safeguarding-refusal)\n- आय और रहने की जगह भी शर्तों के मुताबिक़ होनी चाहिए (खंड 8 देखें)।\n\n## 3. मुख्य बात: बच्चे का ब्रिटेन वाले पार्टनर से क्या रिश्ता है\n\nबुनियादी शर्तों के अलावा, बच्चे को नीचे दी गई **तीन स्थितियों में से एक** पूरी करनी होती है: [आधिकारिक आधार देखें](#guide-evidence-three-limbs)\n\n- **स्थिति 1: ब्रिटेन वाला पार्टनर भी बच्चे का माता या पिता है**। जैसे बच्चा आप दोनों का है।\n- **स्थिति 2: साथ आने वाले माता या पिता की बच्चे पर \"एकमात्र ज़िम्मेदारी\" है**, यानी यही माता या पिता हमेशा से और अब भी बच्चे की परवरिश के अहम फ़ैसलों के ज़िम्मेदार हैं (खंड 4 देखें)। यह आम तौर पर तब होता है जब बच्चा आवेदक के पिछले रिश्ते से हो और ब्रिटेन वाला पार्टनर बच्चे का माता या पिता न हो।\n- **स्थिति 3: गंभीर और ठोस पारिवारिक या दूसरे कारण हों**, जिनकी वजह से बच्चे को प्रवेश से रोकना अनुचित हो, और बच्चे की देखभाल का उचित इंतज़ाम हो चुका हो।\n\nकुछ स्पष्टीकरण:\n\n- नियमों में \"माता या पिता\" का मतलब है **जैविक माता-पिता, क़ानूनी माता-पिता** (जैसे बच्चे के जन्म के समय जन्म देने वाली माँ का पति/पत्नी या सिविल पार्टनर), और **शर्तें पूरी करने वाले गोद लेने वाले माता-पिता**। **सौतेले माता-पिता इस परिभाषा में नहीं हैं**, इसलिए अगर ब्रिटेन वाला पार्टनर बच्चे का सौतेला पिता या सौतेली माँ है, तो स्थिति 1 लागू नहीं होती, स्थिति 2 या स्थिति 3 देखें। [आधिकारिक आधार देखें](#guide-evidence-parent-definition)\n- ये तीन स्थितियाँ **इस आधार पर फ़र्क़ नहीं करतीं कि बच्चा शादी के भीतर पैदा हुआ या नहीं**; आप शादीशुदा हों, सिविल पार्टनर हों, अविवाहित पार्टनर हों या मंगेतर, यही तीन स्थितियाँ लागू होती हैं। [आधिकारिक आधार देखें](#guide-evidence-no-birth-status-distinction)\n- **देश के अंदर और बाहर के शब्द अलग हैं**: अगर बच्चा पहले से ब्रिटेन में है और रहने की अनुमति का आवेदन कर रहा है, तो स्थिति 2 में \"एकमात्र ज़िम्मेदारी\" के अलावा यह भी हो सकता है कि बच्चा **आम तौर पर साथ आने वाले माता या पिता के साथ रहता है, दूसरे के साथ नहीं**। ब्रिटेन के बाहर से एंट्री वीज़ा के आवेदन में यह विकल्प **नहीं** है, सिर्फ़ एकमात्र ज़िम्मेदारी (या स्थिति 1, स्थिति 3) देखी जाती है। [आधिकारिक आधार देखें](#guide-evidence-in-country-normally-lives-with)\n- देश के अंदर वाला यह विकल्प स्थिति 2 पूरी करने का सिर्फ़ एक तरीका है: बच्चे को **उम्र, देखभाल के इंतज़ाम, आय और रहने की जगह जैसी बाक़ी सभी शर्तें फिर भी पूरी करनी हैं**, और साथ आने वाले माता या पिता को पार्टनर की अनुमति पहले मिल चुकी हो या साथ ही मिल रही हो। बच्चे के साथ रहना अपने आप में यह मतलब नहीं रखता कि आवेदन ज़रूर मंज़ूर होगा। नियम यह नहीं बताते कि \"आम तौर पर साथ रहना\" कैसे तय होता है; Home Office की Family life गाइडेंस अपने **पैरेंट रूट** वाले हिस्से में बताती है कि इसे किन दस्तावेज़ों से साबित किया जा सकता है (जैसे स्कूल या डॉक्टर के पत्र), लेकिन वह हिस्सा पार्टनर वीज़ा के साथ आने वाले बच्चों के लिए नहीं लिखा गया। [आधिकारिक आधार देखें](#guide-evidence-in-country-normally-lives-with)\n\n## 4. \"एकमात्र ज़िम्मेदारी\" का क्या मतलब है\n\nइमिग्रेशन नियमों में \"एकमात्र ज़िम्मेदारी\" (sole responsibility) की **कोई परिभाषा नहीं** है। Home Office की बच्चों से जुड़ी गाइडेंस (Annex FM 3.2) वह दस्तावेज़ है जिसे कर्मचारी बच्चों के आवेदनों पर काम करते समय देखते हैं, और मौजूदा Family life गाइडेंस भी Appendix FM के तहत बच्चों के आवेदनों के बारे में इसी का हवाला देती है। [आधिकारिक आधार देखें](#guide-evidence-children-guidance-pointer) यह गाइडेंस असल में पुराने Part 8 नियमों के उन्हीं शब्दों वाले पैराग्राफ़ों के लिए लिखी गई थी; नीचे सिर्फ़ यह बताया गया है कि इसमें क्या लिखा है, और अंतिम फ़ैसला Home Office सभी प्रमाणों के आधार पर करता है।\n\n- **गाइडेंस क्या कहती है**: एकमात्र ज़िम्मेदारी का मतलब है कि व्यवहार में बच्चे की परवरिश की ज़िम्मेदारी **मुख्य रूप से इसी एक माता या पिता पर है**। उन्हें दिखाना होगा कि वे (आम तौर पर काफ़ी समय से) बच्चे की परवरिश के **अहम फ़ैसलों की अंतिम ज़िम्मेदारी** रखते आए हैं और अब भी रखते हैं, बच्चे को **ज़्यादातर आर्थिक और भावनात्मक सहारा** देते हैं, और बच्चे की देखभाल और नियंत्रण उनके पास रहा है और अब भी है। [आधिकारिक आधार देखें](#guide-evidence-sole-responsibility-guidance)\n- **जब आप अलग रहते हों**: रोज़मर्रा की देखभाल दूसरों को सौंपनी पड़ती है। गाइडेंस उम्मीद करती है कि बच्चे की देखभाल करने वाले रिश्तेदार उसी माता या पिता के हों जो एकमात्र ज़िम्मेदारी का दावा कर रहे हैं, दूसरे माता या पिता के नहीं; उन्हें फिर भी दिखाना होगा कि बच्चे की परवरिश की अंतिम ज़िम्मेदारी उनके पास है और ज़्यादातर आर्थिक और भावनात्मक सहारा वही देते हैं। [आधिकारिक आधार देखें](#guide-evidence-sole-responsibility-separated)\n- **किन बातों को देखा जा सकता है**: गाइडेंस में दिए गए कारकों में शामिल हैं: आप कितने समय से अलग हैं, विदेश जाने से पहले बच्चे की देखभाल कौन करता था, उसके बाद रोज़मर्रा की देखभाल किसे सौंपी गई, बच्चे का ख़र्च कौन और किस अनुपात में उठाता है, बच्चा कहाँ रहे, किस स्कूल में पढ़े, धर्म जैसे अहम फ़ैसले कौन लेता है, बच्चे से संपर्क कितना बना रहा, और दूसरे माता या पिता और उनके रिश्तेदारों की बच्चे की देखभाल में क्या भूमिका है। यह सूची पूरी नहीं है। [आधिकारिक आधार देखें](#guide-evidence-sole-responsibility-factors)\n- **कस्टडी ऑर्डर**: गाइडेंस कहती है कि ब्रिटेन का residence order (या पहले से मौजूद custody order), जो बच्चे की ज़िम्मेदारी ऐसे माता या पिता को दे जो **ब्रिटेन में स्थायी रूप से बसे हों या बसने के लिए प्रवेश पा रहे हों**, आम तौर पर एकमात्र ज़िम्मेदारी के प्रमाण के रूप में स्वीकार किया जाना चाहिए; विदेश का custody order ब्रिटेन की अदालत में रजिस्टर होने के बाद ही मान्य हो सकता है। पार्टनर वीज़ा वाले माता या पिता **अभी स्थायी रूप से नहीं बसे हैं**, इसलिए यह हिस्सा सीधे लागू नहीं होता; custody order हो या न हो, ऐसे दूसरे दस्तावेज़ तैयार रखें जो दिखाएँ कि असल में बच्चे की ज़िम्मेदारी कौन उठाता है। [आधिकारिक आधार देखें](#guide-evidence-custody-order-guidance)\n- **इसे पैरेंट रूट से न मिलाएँ**: पैरेंट रूट एक अलग शब्द \"sole parental responsibility\" इस्तेमाल करता है। Family life गाइडेंस इसकी व्याख्या पैरेंट रूट वाले हिस्से में करती है, और इसे पार्टनर वीज़ा धारक के साथ आने वाले बच्चे के मामले पर सीधे लागू नहीं किया जा सकता। [आधिकारिक आधार देखें](#guide-evidence-parent-route-term-differs)\n\n## 5. दूसरे जैविक माता या पिता अब भी परवरिश में शामिल हैं\n\nअगर दूसरे जैविक माता या पिता अब भी बच्चे की परवरिश में शामिल हैं, तो ध्यान दें: एकमात्र ज़िम्मेदारी का आकलन करते समय गाइडेंस दूसरे माता या पिता और उनके रिश्तेदारों की भूमिका को एक कारक के रूप में गिनती है। [आधिकारिक आधार देखें](#guide-evidence-sole-responsibility-factors) ऐसे में स्थिति 3 (गंभीर और ठोस कारण) पर विचार करना पड़ सकता है; अगर बच्चा शर्तें पूरी न करे, तो Home Office को असाधारण परिस्थितियों पर भी विचार करना होता है। [आधिकारिक आधार देखें](#guide-evidence-children-guidance-pointer)\n\n**क्या दूसरे माता या पिता सहमत हैं**: इमिग्रेशन नियमों में पार्टनर वीज़ा धारक के साथ आने वाले बच्चे के लिए दूसरे माता या पिता की सहमति कोई अलग शर्त नहीं है। लेकिन जब Home Office असाधारण परिस्थितियों का आकलन करता है, तो उसकी गाइडेंस यह कारक शामिल करती है: \"क्या यह दिखाया गया है कि साथ आने वाले माता या पिता की एकमात्र माता-पिता वाली ज़िम्मेदारी है, या बच्चे के दूसरे माता या पिता बच्चे के ब्रिटेन जाने के लिए सहमत हैं और यह बच्चे के सर्वोत्तम हित में है\"। [आधिकारिक आधार देखें](#guide-evidence-other-parent-consent-factor) बच्चे को उसके देश से बाहर ले जाने के लिए दूसरे माता या पिता की सहमति ज़रूरी है या नहीं, यह स्थानीय क़ानून पर भी निर्भर करता है, जिस पर यह लेख बात नहीं करता। ऐसी स्थितियों में पहले IAA में पंजीकृत इमिग्रेशन सलाहकार या वकील से सलाह लें।\n\n## 6. \"गंभीर और ठोस कारणों\" का क्या मतलब है\n\nनियम इस शब्द की भी व्याख्या नहीं करते। Home Office की बच्चों से जुड़ी गाइडेंस कहती है कि इस प्रावधान का मक़सद यह है कि बच्चे को ब्रिटेन आने की अनुमति सिर्फ़ तब दी जाए जब **उसके अपने देश में माता-पिता या रिश्तेदार उसकी ठीक से देखभाल न कर सकें**, न कि ब्रिटेन के रिश्तेदारों की इच्छा या फ़ायदे के लिए। [आधिकारिक आधार देखें](#guide-evidence-serious-compelling-purpose)\n\nगाइडेंस यह भी कहती है कि जब साथ आने वाले माता या पिता **अभी स्थायी रूप से नहीं बसे हैं** (पार्टनर वीज़ा धारकों की यही स्थिति है), तो संबंधित परिस्थितियाँ **सिर्फ़ बच्चे से जुड़ी** होती हैं, और उन्हें बच्चे के देश के दूसरे बच्चों की सामान्य परिस्थितियों की तुलना में असाधारण होना चाहिए; जैसे सिर्फ़ यह कि बच्चा ब्रिटेन में सरकारी स्कूल में पढ़ सकेगा, काफ़ी नहीं है। [आधिकारिक आधार देखें](#guide-evidence-serious-compelling-child-focus)\n\nबच्चों से जुड़े सभी फ़ैसलों में Home Office को **बच्चे के सर्वोत्तम हित को प्राथमिक (लेकिन एकमात्र नहीं) विचार** मानना होता है। [आधिकारिक आधार देखें](#guide-evidence-best-interests-primary) यह स्थिति लागू होती है या नहीं, इसका फ़ैसला Home Office हर मामले में अलग करता है।\n\n## 7. गोद लेना, संरक्षकता और दूसरे जटिल रिश्ते\n\n- **गोद लेना**: गोद लेने वाले माता-पिता सिर्फ़ दो स्थितियों में नियमों के \"माता या पिता\" में आते हैं: ब्रिटेन के बाहर आदतन रहते हुए, **ऐसे देश के** सक्षम प्राधिकरण या अदालत के फ़ैसले के अनुसार गोद लिया हो **जिसके गोद लेने के आदेश ब्रिटेन मान्य करता है**; या बच्चे को Appendix Adoption या Part 8 के तहत अनुमति मिली हो, और ज़रूरत हो तो ब्रिटेन में गोद लेने की प्रक्रिया औपचारिक रूप से पूरी हो चुकी हो। गोद लेने की दूसरी स्थितियाँ इस लेख के दायरे में नहीं हैं। [आधिकारिक आधार देखें](#guide-evidence-adoption-definition)\n- **संरक्षकता या दूसरे रिश्तेदारों की देखभाल**: इस रास्ते में पार्टनर वीज़ा रखने वाले (या उसका आवेदन करने वाले) का **बच्चे का माता या पिता होना** ज़रूरी है। जो सिर्फ़ बच्चे का संरक्षक या कोई दूसरा रिश्तेदार हो, वह इस रास्ते की स्थितियों में नहीं आता। [आधिकारिक आधार देखें](#guide-evidence-guardian-not-parent)\n\nइन स्थितियों में पहले IAA में पंजीकृत इमिग्रेशन सलाहकार या वकील से सलाह लें।\n\n## 8. आय और रहने की जगह\n\n- बच्चे के आवेदन में भी आय की शर्त पूरी करनी होती है: सामान्य मानक **£29,000** है (कमी बचत से भी पूरी की जा सकती है, या ब्रिटेन वाला पार्टनर तय लाभ लेता हो तो \"पर्याप्त गुज़ारे\" के हिसाब से देखा जाता है)। साथ आने वाले माता या पिता पार्टनर के रास्ते के संक्रमणकालीन मानक की शर्तें पूरी करते हों तो संक्रमणकालीन मानक लागू होता है, और बच्चा भी गिनती में शामिल होता है। [आधिकारिक आधार देखें](#guide-evidence-child-financial)\n- ब्रिटेन वाले पार्टनर की नौकरी की आय गिनी जा सकती है; साथ आने वाले माता या पिता की नौकरी की आय **सिर्फ़ तब गिनी जाती है जब वे ब्रिटेन में हों और ग़ैर-क़ानूनी रूप से काम न कर रहे हों**। [आधिकारिक आधार देखें](#guide-evidence-child-income-sources)\n- पूरे परिवार के लिए पर्याप्त रहने की जगह भी साबित करनी है, साथ रहने वाले पर आवेदन में शामिल न होने वाले परिवार के लोगों को भी गिनना है। [आधिकारिक आधार देखें](#guide-evidence-child-accommodation)\n\nआय और बचत के विस्तृत हिसाब के लिए \"पार्टनर वीज़ा की आय की शर्त: £29,000 का हिसाब असल में कैसे होता है\" देखें।\n\n## 9. मंगेतर, पहले से ब्रिटेन में मौजूद बच्चे, और वे स्थितियाँ जिन पर यह लेख बात नहीं करता\n\n- **मंगेतर वीज़ा के साथ**: नियमों में \"पार्टनर\" में मंगेतर भी शामिल है, इसलिए बच्चा मंगेतर वीज़ा रखने वाले माता या पिता के साथ भी आवेदन कर सकता है; बच्चे का वीज़ा माता या पिता के वीज़ा के **साथ ही ख़त्म होता है**। [आधिकारिक आधार देखें](#guide-evidence-fiance-child)\n- **शादी या सिविल पार्टनरशिप के बाद**: मंगेतर वीज़ा वाले माता या पिता ब्रिटेन में शादी या सिविल पार्टनरशिप के बाद पार्टनर के रूप में अपनी अनुमति **बढ़ाने का आवेदन** करते हैं, और मंज़ूरी के बाद ही उन्हें काम या पढ़ाई का अधिकार मिलता है। [आधिकारिक आधार देखें](#guide-evidence-fiance-switch) अगर बच्चे को ब्रिटेन में रहना है, तो अगले बिंदु \"बच्चा पहले से ब्रिटेन में है\" के अनुसार रहने की अनुमति का आवेदन करें।\n- **बच्चा पहले से ब्रिटेन में है**: रहने की अनुमति के आवेदन में, साथ आने वाले माता या पिता को पार्टनर की अनुमति पहले मिल चुकी हो या साथ ही मिल रही हो; उम्र की शर्त यह है कि आवेदन की तारीख़ पर 18 साल से कम हो, या इस रास्ते पर पहली मंज़ूरी के समय 18 साल से कम हो। [आधिकारिक आधार देखें](#guide-evidence-in-country-route)\n- **इस लेख में शामिल नहीं**: अगर माता या पिता में से किसी के पास पहले से स्थायी निवास (ILR) हो या वे स्थायी रूप से बसे हों, तो बच्चे को **शायद फ़ैमिली वीज़ा की ज़रूरत न हो** और उसे देखना चाहिए कि क्या वह बसने का आवेदन कर सकता है; अगर माता या पिता के पास EU Settlement Scheme के तहत settled या pre-settled स्टेटस हो, तो बच्चा EU Settlement Scheme में आवेदन कर सकता है; अगर बच्चा ब्रिटेन में हो और माता या पिता उसे अपने आवेदन में शामिल न कर सकें, तो बच्चा निजी जीवन के आधार पर आवेदन कर सकता है। [आधिकारिक आधार देखें](#guide-evidence-settled-parent-pointer) जो बच्चा शायद पहले से ब्रिटिश नागरिक हो, वह भी इस लेख के दायरे से बाहर है। इन स्थितियों में पहले GOV.UK की जानकारी देखें और ज़रूरत हो तो IAA में पंजीकृत इमिग्रेशन सलाहकार या वकील से सलाह लें।\n\n## 10. कितनी अवधि मिलती है, और 18 साल का होना\n\n- बच्चे को मिलने वाला वीज़ा या अनुमति, साथ आने वाले माता या पिता के वीज़ा के **साथ ही ख़त्म होती है**, और सरकारी सहायता न लेने की वही शर्त लागू होती है। [आधिकारिक आधार देखें](#guide-evidence-grant-in-line)\n- अगर बच्चा एंट्री वीज़ा का आवेदन जमा होने के बाद और फ़ैसले से पहले 18 साल का हो जाए, तो Home Office के दिशानिर्देशों के अनुसार उसे फिर भी 18 साल से कम माना जाता है। [आधिकारिक आधार देखें](#guide-evidence-turning-18-entry)\n\n## 11. शर्तें पूरी न हों तो क्या करें\n\nबच्चा आय या रिश्ते की शर्तें पूरी न करे तो Home Office को असाधारण परिस्थितियों पर विचार करना होता है, और प्रभावित बच्चे के **सर्वोत्तम हित को प्राथमिक विचार** बनाना होता है। [आधिकारिक आधार देखें](#guide-evidence-exceptional-best-interests) असाधारण परिस्थितियों का फ़ैसला हर मामले में अलग होता है, इसे वैकल्पिक योजना न मानें; पहले IAA में पंजीकृत इमिग्रेशन सलाहकार या वकील से सलाह लें।\n\n## आधिकारिक स्रोत\n\n- UK Visas and Immigration — Immigration Rules Appendix FM: family members — https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-family-members\n- UK Visas and Immigration — Immigration Rules Appendix Children — https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-children\n- UK Visas and Immigration — Immigration Rules Part Suitability — https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-suitability\n- UK Visas and Immigration — Immigration Rules: Introduction (paragraph 6 definitions) — https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction\n- Home Office — Annex FM 3.2: children guidance (accessible version) — https://www.gov.uk/government/publications/chapter-8-appendix-fm-family-members/annex-fm-32-children-guidance-accessible-version\n- Home Office — Family life (as a partner or parent) and exceptional circumstances (Version 30.0) — https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible\n- GOV.UK — Family visas: apply, extend or switch (Apply as a child; Apply as a partner or spouse; After you apply) — https://www.gov.uk/uk-family-visa/child\n\nऊपर दिए गए स्रोत 15 नवंबर 2026 को देखे गए।\n",
+"publishedAt": "2026-11-15T20:44:59Z",
+"updatedAt": "2026-11-15T20:44:59Z",
+"sources": [
+{
+"key": "appendix-fm",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Appendix FM: family members",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-fm-family-members",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "appendix-children",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Appendix Children",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-children",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "part-suitability",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules Part Suitability",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-suitability",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "rules-introduction",
+"organisation": "UK Visas and Immigration（GOV.UK）",
+"title": "Immigration Rules: Introduction（paragraph 6 definitions）",
+"url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-introduction",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "annex-fm-3-2",
+"organisation": "Home Office（GOV.UK）",
+"title": "Annex FM 3.2: children guidance（accessible version）",
+"url": "https://www.gov.uk/government/publications/chapter-8-appendix-fm-family-members/annex-fm-32-children-guidance-accessible-version",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "family-life-guidance",
+"organisation": "Home Office",
+"title": "Family life (as a partner or parent) and exceptional circumstances (Version 30.0)",
+"url": "https://www.gov.uk/government/publications/family-life-as-a-partner-or-parent-private-life-and-exceptional-circumstance/family-life-as-a-partner-or-parent-and-exceptional-circumstances-accessible",
+"accessedAt": "2026-11-15T19:20:00Z"
+},
+{
+"key": "gov-uk-family-visa",
+"organisation": "GOV.UK",
+"title": "Family visas: apply, extend or switch",
+"url": "https://www.gov.uk/uk-family-visa/child",
+"accessedAt": "2026-11-15T19:20:00Z"
+}
+],
+"evidence": [
+{
+"key": "all-requirements-apply",
+"statement": "बच्चे के एंट्री वीज़ा को EC-C.1.1 की सभी शर्तें पूरी करनी होती हैं (Suitability के इनकार के कारणों में न आना और E-ECC की सभी शर्तें पूरी करना समेत); शर्तें पूरी न करने वाला आवेदन अस्वीकार कर दिया जाता है।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "EC-C.1.1; D-ECC.1.2",
+"excerpt": null,
+"note": "EC-C.1.1: (a) ब्रिटेन के बाहर; (b) वैध आवेदन; (c) Section S-EC के तहत इनकार न हो; (d) \"must meet all of the requirements of Section E-ECC\"। D-ECC.1.2: शर्तें पूरी न हों तो \"the application will be refused\"।"
+}
+]
+},
+{
+"key": "route-is-parent-route",
+"statement": "यह रास्ता उस बच्चे के लिए है जो ब्रिटेन में Appendix FM का पार्टनर वीज़ा रखने वाले (या पाने वाले) माता या पिता के साथ आवेदन करे; ब्रिटेन के बाहर से एंट्री वीज़ा, और ब्रिटेन के अंदर से रहने की अनुमति का आवेदन किया जाता है।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "EC-C.1.1(a); E-ECC.1.6; R-LTRC.1.1(a)",
+"excerpt": null,
+"note": "E-ECC.1.6: \"One of the applicant’s parents must be in the UK with limited leave to enter or remain, or be being granted, or have been granted, entry clearance, as a partner or a parent under this Appendix or have protection status in the UK\"। EC-C.1.1(a) ब्रिटेन के बाहर होना माँगती है; R-LTRC.1.1(a) ब्रिटेन के अंदर। यह लेख सिर्फ़ उस स्थिति के बारे में है जब माता या पिता में से एक पार्टनर वीज़ा पर हो।"
+}
+]
+},
+{
+"key": "appendix-children-not-fm",
+"statement": "Appendix Children जिन रास्तों पर लागू होता है उनकी सूची में Appendix FM नहीं है; पार्टनर के रास्ते पर बच्चों की शर्तें ख़ुद Appendix FM में हैं।",
+"supports": [
+{
+"sourceKey": "appendix-children",
+"locator": "Applicant applying as a dependent child (list of routes)",
+"excerpt": null,
+"note": "सूची में Skilled Worker, Student, Global Talent जैसे दर्जनों रास्ते हैं, Appendix FM नहीं।"
+}
+]
+},
+{
+"key": "basic-requirements",
+"statement": "आवेदन की तारीख़ पर बच्चा 18 साल से कम उम्र का हो, शादी या सिविल पार्टनरशिप में न हो, अलग पारिवारिक इकाई न बनाई हो, और स्वतंत्र जीवन न जी रहा हो; और पहचान और नागरिकता साबित करने वाला पासपोर्ट या दूसरा दस्तावेज़ दे।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.A1.1; E-ECC.1.2–1.5",
+"excerpt": null,
+"note": "E-ECC.A1.1: \"passport or other document which satisfactorily establishes their identity and nationality\"; 1.2 \"under the age of 18 at the date of application\"; 1.3 शादीशुदा या सिविल पार्टनर न हो; 1.4 \"not have formed an independent family unit\"; 1.5 \"not be leading an independent life\"।"
+}
+]
+},
+{
+"key": "care-arrangements",
+"statement": "ब्रिटेन में बच्चे की देखभाल और रहने के उचित इंतज़ाम हों, जो ब्रिटेन के संबंधित क़ानूनों के मुताबिक़ हों।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.7; E-LTRC.1.7",
+"excerpt": null,
+"note": "मूल पाठ: \"suitable arrangements for the child’s care and accommodation in the UK which must comply with relevant UK law\"।"
+}
+]
+},
+{
+"key": "safeguarding-refusal",
+"statement": "Appendix FM के एंट्री वीज़ा आवेदन में, अगर फ़ैसला करने वाला मानता है कि आवेदक के माता या पिता या उनका पार्टनर आवेदक के लिए ख़तरा है, तो आवेदन ज़रूर अस्वीकार किया जाता है।",
+"supports": [
+{
+"sourceKey": "part-suitability",
+"locator": "SUI 6.1 (Appendix FM: Safeguarding Ground)",
+"excerpt": null,
+"note": "मूल पाठ: \"An application for entry clearance under Appendix FM must be refused if the decision maker considers the applicant’s parent or parent’s partner poses a risk to the applicant.\""
+}
+]
+},
+{
+"key": "three-limbs",
+"statement": "बुनियादी शर्तों के अलावा तीन में से एक स्थिति होनी चाहिए: ब्रिटेन वाला पार्टनर भी बच्चे का माता या पिता हो; साथ आने वाले माता या पिता हमेशा से और अब भी बच्चे की परवरिश की एकमात्र ज़िम्मेदारी रखते हों; या गंभीर और ठोस पारिवारिक या दूसरे कारण हों जिनकी वजह से बच्चे को प्रवेश से रोकना अनुचित हो, और बच्चे की देखभाल का उचित इंतज़ाम हो चुका हो।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6(a)–(c)",
+"excerpt": null,
+"note": "(a) \"the applicant’s parent’s partner under Appendix FM is also a parent of the applicant\"; (b) \"the applicant’s parent has had and continues to have sole responsibility for the child’s upbringing\"; (c) \"there are serious and compelling family or other considerations which make exclusion of the child undesirable and suitable arrangements have been made for the child’s care\"।"
+}
+]
+},
+{
+"key": "parent-definition",
+"statement": "नियमों में \"माता या पिता\" का मतलब जैविक माता-पिता, क़ानूनी माता-पिता (जैसे बच्चे के जन्म के समय जन्म देने वाली माँ का पति/पत्नी या सिविल पार्टनर, या parental order रखने वाला) और शर्तें पूरी करने वाले गोद लेने वाले माता-पिता हैं; सौतेले माता-पिता इस परिभाषा में नहीं हैं।",
+"supports": [
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\"",
+"excerpt": null,
+"note": "परिभाषा: (a) biological parent; (b) legal parent (birth mother, spouse or civil partner of the birth mother at the time of the child’s birth, parental order holder समेत); (c) adoptive parent (adoption का रिकॉर्ड देखें)। परिभाषा में step-parent नहीं है।"
+}
+]
+},
+{
+"key": "no-birth-status-distinction",
+"statement": "E-ECC.1.6 की तीन स्थितियाँ पितृत्व/मातृत्व, एकमात्र ज़िम्मेदारी या गंभीर और ठोस कारणों को देखती हैं, इस आधार पर फ़र्क़ नहीं करतीं कि बच्चा शादी के भीतर पैदा हुआ या नहीं; पार्टनर की परिभाषा में पति/पत्नी, सिविल पार्टनर, मंगेतर और अविवाहित पार्टनर शामिल हैं।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6; GEN.1.2",
+"excerpt": null,
+"note": "E-ECC.1.6 के मूल पाठ में माता-पिता की वैवाहिक स्थिति या बच्चे के जन्म के समय का ज़िक्र नहीं; GEN.1.2 के अनुसार \"partner\" में spouse, civil partner, fiancé(e) or proposed civil partner, unmarried partner शामिल हैं।"
+}
+]
+},
+{
+"key": "in-country-normally-lives-with",
+"statement": "ब्रिटेन में रहने की अनुमति के आवेदन में स्थिति 2 के साथ एक अतिरिक्त विकल्प है: बच्चा आम तौर पर इसी माता या पिता के साथ रहता है, दूसरे माता या पिता के साथ नहीं।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRC.1.6(b)",
+"excerpt": null,
+"note": "मूल शब्द: \"has had and continues to have sole responsibility for the child’s upbringing or the applicant normally lives with this parent and not their other parent\"। प्रवेश वीज़ा वाले E-ECC.1.6(b) में यह विकल्प नहीं है।"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRC.1.1; R-LTRC.1.1(c)(ii)–(iii)",
+"excerpt": null,
+"note": "यह E-LTRC.1.6 का सिर्फ़ एक विकल्प है: E-LTRC.1.1 की शर्त है \"all of the requirements of paragraphs E-LTRC.1.2. to 2.7. must be met\", और R-LTRC.1.1(c) यह भी माँगता है कि माता या पिता को संबंधित अनुमति पहले मिल चुकी हो या साथ ही मिल रही हो। Appendix FM में \"normally lives with\" की परिभाषा नहीं दी गई है।"
+},
+{
+"sourceKey": "family-life-guidance",
+"locator": "9.2 Eligibility that must be met by a parent…; Normally lives with",
+"excerpt": null,
+"note": "Family life गाइडेंस \"normally lives with\" की व्याख्या पैरेंट रूट वाले हिस्से में करती है, जैसे: \"There is no specified evidence that the applicant has to provide in order to demonstrate whom a child normally lives with\"; बच्चों वाले रूट के लिए ऐसी कोई व्याख्या नहीं है।"
+}
+]
+},
+{
+"key": "sole-responsibility-factors",
+"statement": "Home Office की बच्चों से जुड़ी गाइडेंस एकमात्र ज़िम्मेदारी तय करते समय विचार किए जा सकने वाले कारक बताती है (सूची पूरी नहीं): माता या पिता और बच्चा कितने समय से अलग हैं, माता या पिता के विदेश जाने से पहले देखभाल की व्यवस्था, उसके बाद रोज़मर्रा की देखभाल किसने की, बच्चे का ख़र्च कौन और किस अनुपात में उठाता है, बच्चा कहाँ रहे, कौन सा स्कूल और धर्म जैसे अहम फ़ैसले कौन लेता है, बच्चे से कितना संपर्क बना रहा, और दूसरे माता या पिता और उनके रिश्तेदारों की बच्चे की देखभाल में भूमिका।",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.3 Where it is not clear which parent has established \"sole responsibility\"",
+"excerpt": null,
+"note": "गाइडेंस 7 कारक बताती है, जिनकी शुरुआत \"These may include\" से होती है; इनमें \"who takes the important decisions about the child’s upbringing, such as where and with whom the child lives, the choice of school, religious practice\" और \"what part in the child’s care and upbringing is played by the parent not in the United Kingdom and his relatives\" शामिल हैं।"
+}
+]
+},
+{
+"key": "children-guidance-pointer",
+"statement": "मौजूदा Family life गाइडेंस जब Appendix FM के तहत बच्चों के आवेदनों की बात करती है, तो Annex FM 3.2 की बच्चों से जुड़ी गाइडेंस का हवाला देती है; अगर बच्चा आय या रिश्ते की शर्तें पूरी न करे, तो फिर असाधारण परिस्थितियों पर विचार करना होता है (GEN.3.1, GEN.3.2)।",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "8. Children whose sponsor has protection status in the UK",
+"excerpt": null,
+"note": "मूल शब्द: \"For further guidance on children see: Annex FM 3.2: children guidance.\"; \"you must go onto consider whether they meet the exceptional circumstances requirements set out at GEN.3.1. and GEN.3.2.\"।"
+}
+]
+},
+{
+"key": "serious-compelling-child-focus",
+"statement": "Home Office की बच्चों से जुड़ी गाइडेंस कहती है कि जब प्रायोजक माता या पिता अभी स्थायी रूप से न बसे हों, तो संबंधित परिस्थितियाँ सिर्फ़ बच्चे से जुड़ी होती हैं, और उन्हें बच्चे के देश के दूसरे बच्चों की सामान्य परिस्थितियों की तुलना में असाधारण होना चाहिए; सिर्फ़ ब्रिटेन में सरकारी स्कूल में पढ़ पाना काफ़ी नहीं है।",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "1.2 Where the sponsor is not a parent; 1.3 Where the sponsor is a parent",
+"excerpt": null,
+"note": "1.3: जब माता या पिता स्थायी रूप से न बसे हों, \"the relevant circumstances relate solely to the child (as detailed in 1.2. above)\"; 1.2: \"These circumstances should be exceptional in comparison with the ordinary circumstances of other children in his home country\"; \"It would not, for instance, be sufficient to show he would be better off here by being able to attend a state school\"।"
+}
+]
+},
+{
+"key": "adoption-definition",
+"statement": "गोद लेने वाले माता-पिता सिर्फ़ दो स्थितियों में नियमों के \"माता या पिता\" में आते हैं: ब्रिटेन के बाहर आदतन रहते हुए, ऐसे देश के सक्षम प्राधिकरण या अदालत के फ़ैसले के अनुसार गोद लिया हो जिसके गोद लेने के आदेश ब्रिटेन मान्य करता है; या बच्चे को Appendix Adoption या Part 8 के तहत अनुमति मिली हो, और ज़रूरत हो तो ब्रिटेन में गोद लेने की प्रक्रिया औपचारिक रूप से पूरी हो चुकी हो।",
+"supports": [
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\" (c)",
+"excerpt": null,
+"note": "(c)(i) \"when habitually resident outside the UK, adopted a child in accordance with a decision taken by the competent administrative authority or court in a country whose adoption orders are recognised by the UK\"; (c)(ii) \"whose adopted child has been granted permission under Appendix Adoption, or Part 8… and, if applicable, the adoption has been formally completed in the UK\"।"
+}
+]
+},
+{
+"key": "guardian-not-parent",
+"statement": "इस रास्ते में पार्टनर वीज़ा रखने वाले (या उसका आवेदन करने वाले) का बच्चे का माता या पिता होना ज़रूरी है; जो सिर्फ़ बच्चे का संरक्षक या कोई दूसरा रिश्तेदार हो, वह E-ECC.1.6 की स्थितियों में नहीं आता।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6",
+"excerpt": null,
+"note": "मूल पाठ \"One of the applicant’s parents must be…\" से शुरू होता है; \"parent\" की परिभाषा paragraph 6.2 में है, जिसमें guardian शामिल नहीं।"
+},
+{
+"sourceKey": "rules-introduction",
+"locator": "paragraph 6.2: \"Parent\"",
+"excerpt": null,
+"note": "परिभाषा में सिर्फ़ biological, legal और शर्तें पूरी करने वाले adoptive parent शामिल हैं।"
+}
+]
+},
+{
+"key": "fiance-child",
+"statement": "पार्टनर में मंगेतर भी शामिल है, इसलिए बच्चा मंगेतर वीज़ा रखने वाले माता या पिता के साथ भी आवेदन कर सकता है; बच्चे का वीज़ा माता या पिता के वीज़ा के साथ ही ख़त्म होता है।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "GEN.1.2(iii); E-ECC.1.6; D-ECC.1.1",
+"excerpt": null,
+"note": "GEN.1.2(iii) में fiancé(e) or proposed civil partner को partner लिखा है; E-ECC.1.6 माँगती है कि माता या पिता में से एक \"as a partner… under this Appendix\" हो; D-ECC.1.1 \"will expire at the same time as the leave granted to the applicant’s parent under Appendix FM\"।"
+}
+]
+},
+{
+"key": "grant-in-line",
+"statement": "बच्चे को मिलने वाला एंट्री वीज़ा या अनुमति, साथ आने वाले माता या पिता के वीज़ा के साथ ही ख़त्म होती है, और सरकारी सहायता न लेने की वही शर्त लागू होती है।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "D-ECC.1.1; D-LTRC.1.1(a)",
+"excerpt": null,
+"note": "D-ECC.1.1: \"a duration which will expire at the same time as the leave granted to the applicant’s parent\", \"subject to the same conditions in respect of recourse to public funds as that parent\"; D-LTRC.1.1(a) देश के अंदर अनुमति के लिए यही कहती है।"
+}
+]
+},
+{
+"key": "in-country-route",
+"statement": "बच्चा ब्रिटेन के अंदर रहने की अनुमति का आवेदन करे तो उसके माता या पिता में से एक को Appendix FM की पार्टनर अनुमति पहले मिल चुकी हो या साथ ही मिल रही हो; उम्र की शर्त यह है कि आवेदन की तारीख़ पर 18 साल से कम हो, या इस रास्ते पर पहली मंज़ूरी के समय 18 साल से कम हो।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "R-LTRC.1.1(a), (c)(iii); E-LTRC.1.2",
+"excerpt": null,
+"note": "R-LTRC.1.1(c)(iii): माता या पिता में से एक \"has been or is at the same time being granted leave to remain under paragraph D-LTRP.1.1.\" आदि; E-LTRC.1.2: \"under the age of 18 at the date of application or when first granted leave as a child under this route\"।"
+}
+]
+},
+{
+"key": "child-financial",
+"statement": "बच्चे के आवेदन में भी आय की शर्त पूरी करनी होती है: सामान्य मानक £29,000 है (बचत भी इस्तेमाल हो सकती है, या ब्रिटेन वाला पार्टनर तय लाभ लेता हो तो \"पर्याप्त गुज़ारा\" देखा जाता है); माता या पिता पार्टनर के रास्ते के संक्रमणकालीन मानक की शर्तें पूरी करते हों तो संक्रमणकालीन मानक लागू होता है, और बच्चा भी गिनती में शामिल होता है।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.1; E-ECC.2.3; E-ECC.2.5–2.6; E-LTRC.2.1; E-LTRC.2.5",
+"excerpt": null,
+"note": "E-ECC.2.1(a): \"a specified gross annual income of at least £29,000\", (b) बचत का फ़ॉर्मूला, (c) E-ECC.2.3 लाभ की स्थिति; E-ECC.2.5: माता या पिता \"meets the requirements of E-LTRP.3.5\" हों तो £18,600 और बच्चों की रक़म, और \"child\" में आवेदक शामिल है; E-ECC.2.6 सीमा £29,000।"
+}
+]
+},
+{
+"key": "child-income-sources",
+"statement": "बच्चे के आवेदन की आय के हिसाब में ब्रिटेन वाले पार्टनर की नौकरी की आय गिनी जा सकती है; साथ आने वाले माता या पिता की नौकरी की आय सिर्फ़ तब गिनी जाती है जब वे ब्रिटेन में हों और ग़ैर-क़ानूनी रूप से काम न कर रहे हों।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.2(a)–(b)",
+"excerpt": null,
+"note": "(a) \"income of… the applicant’s parent’s partner from specified employment or self-employment\"; (b) \"income of the applicant’s parent from specified employment or self employment if they are in the UK unless they are working illegally\"।"
+}
+]
+},
+{
+"key": "child-accommodation",
+"statement": "बच्चे के आवेदन में पूरे परिवार के लिए पर्याप्त रहने की जगह भी साबित करनी होती है, साथ रहने वाले पर आवेदन में शामिल न होने वाले परिवार के लोगों को भी गिनना होता है।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.2.4; E-LTRC.2.4",
+"excerpt": null,
+"note": "मूल पाठ में \"other family members who are not included in the application but who live in the same household\" शामिल है; overcrowded न हो और public health regulations का उल्लंघन न हो।"
+}
+]
+},
+{
+"key": "exceptional-best-interests",
+"statement": "शर्तें पूरी न हों तो Home Office को असाधारण परिस्थितियों पर विचार करना होता है; इस दौरान प्रभावित बच्चे के सर्वोत्तम हित को प्राथमिक विचार बनाना ज़रूरी है।",
+"supports": [
+{
+"sourceKey": "appendix-fm",
+"locator": "GEN.3.3(1)–(2)",
+"excerpt": null,
+"note": "मूल पाठ: \"the decision-maker must take into account, as a primary consideration, the best interests of any relevant child\"; relevant child का मतलब वह व्यक्ति है जो आवेदन की तारीख़ पर 18 साल से कम हो और इनकार से प्रभावित हो।"
+}
+]
+},
+{
+"key": "turning-18-entry",
+"statement": "Home Office के दिशानिर्देशों के अनुसार: अगर बच्चा एंट्री वीज़ा का आवेदन जमा होने के बाद और फ़ैसले से पहले 18 साल का हो जाए, तो उसे फिर भी 18 साल से कम माना जाता है।",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "2.1 Entry Clearance",
+"excerpt": null,
+"note": "मूल पाठ: बच्चा \"reaches the age of 18 after such an application has been lodged, but before it has been decided… the application is to be decided in the same way as if the child was still under 18\"।"
+}
+]
+},
+{
+"key": "sole-responsibility-guidance",
+"statement": "Home Office की बच्चों से जुड़ी गाइडेंस एकमात्र ज़िम्मेदारी को यूँ बताती है: व्यवहार में बच्चे की परवरिश की ज़िम्मेदारी मुख्य रूप से इसी एक माता या पिता पर है; उन्हें दिखाना होगा कि बच्चे की परवरिश के अहम फ़ैसलों की अंतिम ज़िम्मेदारी उनके पास रही है और अब भी है, वे ज़्यादातर आर्थिक और भावनात्मक सहारा देते हैं, और बच्चे की देखभाल और नियंत्रण उनके पास है।",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4. Sole responsibility; 4.1 Establishing that a parent has had \"sole responsibility\"",
+"excerpt": null,
+"note": "मूल शब्द: \"rests chiefly with one parent\"; \"the ultimate responsibility for the major decisions relating to the child’s upbringing, and provides the child with the majority of the financial and emotional support he requires\"; \"has had and continues to have care and control of the child\"। इस हिस्से का शीर्षक बताता है कि यह paragraphs 297(i)(e), 298(i)(c) & 301(i)(b) (पुराना Part 8) के लिए है।"
+}
+]
+},
+{
+"key": "sole-responsibility-separated",
+"statement": "जब माता या पिता और बच्चा अलग रहते हों, तो रोज़मर्रा की देखभाल दूसरों को सौंपनी पड़ती है; गाइडेंस उम्मीद करती है कि देखभाल करने वाले रिश्तेदार एकमात्र ज़िम्मेदारी का दावा करने वाले माता या पिता के हों, और उन्हें फिर भी दिखाना होगा कि परवरिश की अंतिम ज़िम्मेदारी उनके पास है और ज़्यादातर आर्थिक और भावनात्मक सहारा वही देते हैं।",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.2 Where the child and the parent claiming sole responsibility are separated",
+"excerpt": null,
+"note": "मूल शब्द: \"the physical day to day care of the child must be entrusted to others\"; \"they should be the relatives of the parent claiming “sole responsibility” rather than those of the other parent\"।"
+}
+]
+},
+{
+"key": "custody-order-guidance",
+"statement": "गाइडेंस कहती है कि residence order (या पहले से मौजूद custody order), जो बच्चे की ज़िम्मेदारी ऐसे माता या पिता को दे जो ब्रिटेन में स्थायी रूप से बसे हों या बसने के लिए प्रवेश पा रहे हों, आम तौर पर एकमात्र ज़िम्मेदारी के प्रमाण के रूप में स्वीकार किया जाना चाहिए; विदेश के कुछ custody orders ब्रिटेन की अदालत में रजिस्ट्रेशन के बाद ही मान्य हो सकते हैं। पार्टनर वीज़ा वाले माता या पिता अभी स्थायी रूप से नहीं बसे हैं, इसलिए यह हिस्सा सीधे लागू नहीं होता।",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "4.4 Legal Custody",
+"excerpt": null,
+"note": "मूल शब्द: \"should normally be accepted as evidence that the “sole responsibility” requirement of the Rules is met provided that it gives responsibility for the child to the parent who is settled here or being admitted for settlement\"; विदेश के custody orders: \"provided they have been registered with the courts here\"।"
+}
+]
+},
+{
+"key": "parent-route-term-differs",
+"statement": "पैरेंट रूट एक अलग शब्द sole parental responsibility इस्तेमाल करता है; Family life गाइडेंस इसकी व्याख्या पैरेंट रूट के \"Relationship with the child\" हिस्से में करती है, और यह पार्टनर वीज़ा धारक के साथ आने वाले बच्चे के लिए एकमात्र ज़िम्मेदारी की शर्त नहीं है।",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "9.2 Eligibility that must be met by a parent…; Relationship with the child; Sole parental responsibility",
+"excerpt": null,
+"note": "पैरेंट रूट का नियम माँगता है \"the applicant must have sole parental responsibility for the child or the child normally lives with the applicant and not their other parent\"; बच्चों वाले रूट के E-ECC.1.6(b) में है \"sole responsibility for the child’s upbringing\"।"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.6(b)",
+"excerpt": null,
+"note": "मूल शब्द: \"the applicant’s parent has had and continues to have sole responsibility for the child’s upbringing\"।"
+}
+]
+},
+{
+"key": "other-parent-consent-factor",
+"statement": "इमिग्रेशन नियम पार्टनर वीज़ा धारक के साथ आने वाले बच्चे के लिए दूसरे माता या पिता की सहमति को अलग शर्त नहीं बनाते; जब Home Office असाधारण परिस्थितियों का आकलन करता है, तो एक कारक यह है कि क्या एकमात्र ज़िम्मेदारी दिखाई गई है, या क्या बच्चे के दूसरे माता या पिता बच्चे के ब्रिटेन जाने के लिए सहमत हैं और यह बच्चे के सर्वोत्तम हित में है।",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "11. Exceptional circumstances; 11.6 The best interests of a relevant child",
+"excerpt": null,
+"note": "मूल शब्द: \"whether it has been shown that the applicant or their partner has sole parental responsibility for the child, or that the child’s other parent has consented to the child’s relocation to the UK and that this is in the child’s best interests\"।"
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-ECC.1.2–E-ECC.1.7; E-LTRC.1.2–E-LTRC.1.7",
+"excerpt": null,
+"note": "बच्चों वाले रूट की रिश्ते की शर्तों में दूसरे माता या पिता की सहमति की कोई शर्त नहीं है।"
+}
+]
+},
+{
+"key": "serious-compelling-purpose",
+"statement": "Home Office की बच्चों से जुड़ी गाइडेंस कहती है कि इस प्रावधान का मक़सद यह है कि बच्चे को ब्रिटेन आने की अनुमति सिर्फ़ तब दी जाए जब उसके अपने देश में माता-पिता या रिश्तेदार उसकी ठीक से देखभाल न कर सकें, न कि ब्रिटेन के रिश्तेदारों की इच्छा या फ़ायदे के लिए।",
+"supports": [
+{
+"sourceKey": "annex-fm-3-2",
+"locator": "1. Serious and compelling family or other considerations",
+"excerpt": null,
+"note": "मूल शब्द: \"only where that child could not be adequately cared for by his parents or relatives in his own country\"; \"It has never been the intention of the Rules that a child should be admitted here due to the wish of or for the benefit of other relatives in this country.\""
+}
+]
+},
+{
+"key": "best-interests-primary",
+"statement": "बच्चों से जुड़े फ़ैसलों में बच्चे का सर्वोत्तम हित प्राथमिक, लेकिन एकमात्र नहीं, विचार है।",
+"supports": [
+{
+"sourceKey": "family-life-guidance",
+"locator": "3.2 Applications in respect of children",
+"excerpt": null,
+"note": "मूल शब्द: \"the best interests of a child will be a primary consideration, although not the only consideration, when making decisions affecting children\"।"
+}
+]
+},
+{
+"key": "settled-parent-pointer",
+"statement": "GOV.UK कहता है: जब माता या पिता में से कम से कम किसी एक के पास स्थायी निवास (ILR) या स्थायी निवास का प्रमाण हो, तो बच्चे को शायद फ़ैमिली वीज़ा की ज़रूरत न हो; जब माता या पिता के पास EU Settlement Scheme का स्टेटस हो, तो बच्चा EU Settlement Scheme में आवेदन कर सकता है; जब बच्चा ब्रिटेन में हो और माता या पिता उसे अपने आवेदन में शामिल न कर सकें, तो बच्चा निजी जीवन के आधार पर आवेदन कर सकता है।",
+"supports": [
+{
+"sourceKey": "gov-uk-family-visa",
+"locator": "Apply as a child",
+"excerpt": null,
+"note": "मूल शब्द: \"You may not need a family visa if at least one of your parents has indefinite leave to remain or proof of permanent residence.\"; \"If your parent has settled or pre-settled status under the EU Settlement Scheme you may be able to apply to the free EU Settlement Scheme.\"; \"If your parent cannot include you in their form and you’re in the UK, you may be eligible to apply for Private Life in the UK.\""
+}
+]
+},
+{
+"key": "fiance-switch",
+"statement": "मंगेतर वीज़ा धारक को शादी या सिविल पार्टनरशिप के बाद अपनी अनुमति बढ़ाने का आवेदन करना होता है, और मंज़ूरी के बाद ही काम या पढ़ाई का अधिकार मिलता है। अगर वीज़ा की अवधि में शादी नहीं हुई, तो नियम उचित कारण और इस बात का प्रमाण माँगते हैं कि यह अगले 6 महीनों में होगी।",
+"supports": [
+{
+"sourceKey": "gov-uk-family-visa",
+"locator": "Apply as a partner or spouse; After you apply",
+"excerpt": null,
+"note": "मूल शब्द: \"After you marry or become civil partners, you’ll need to apply to extend your stay in the UK. If your application is approved, you’ll have the right to work or study.\""
+},
+{
+"sourceKey": "appendix-fm",
+"locator": "E-LTRP.1.11",
+"excerpt": null,
+"note": "मूल शब्द: \"If the applicant is in the UK with leave as a fiancé(e) or proposed civil partner and the marriage or civil partnership did not take place during that period of leave, there must be good reason why and evidence that it will take place within the next 6 months.\""
+}
+]
+}
+]
+}
+}
+}

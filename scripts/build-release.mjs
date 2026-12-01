@@ -8,17 +8,18 @@
 // 4. Prerenders every published Guide and topic hub (scripts/seo/prerender.mjs,
 //    the same pipeline as `build:static`) and writes the redirect manifest.
 // 5. Writes dist/sitemap.xml and dist/release-pages.json from the prerendered pages (scripts/seo/sitemap.mjs).
-// 6. Validates the output against the inventory, its own sitemap and the backend sitemap.
+// 6. Validates the output and its own sitemap against the inventory (scripts/seo/release-sitemap.mjs).
+//    The public sitemap describes the live release, not this one; it is only compared for information.
 // Any failure exits nonzero; it never falls back to an SPA-only build.
 import { spawnSync } from "node:child_process";
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { aliasFor, expectedPages, loadInventory } from "./seo/inventory.mjs";
+import { expectedPages, loadInventory } from "./seo/inventory.mjs";
 import { resolveReleaseOrigin } from "./seo/origin.mjs";
 import { prerender } from "./seo/prerender.mjs";
-import { withRetryOn429 } from "./seo/retry.mjs";
 import { writeRedirects } from "./seo/redirects.mjs";
 import { checkEmbeddedReleasePages, embedReleasePages, RELEASE_PAGES_FILE, renderReleasePages, renderSitemap, SITEMAP_FILE, sitemapEntries } from "./seo/sitemap.mjs";
+import { checkCatalogue, checkReleaseSitemapFiles, compareWithPublic } from "./seo/release-sitemap.mjs";
 import { formatReport, validateSeoOutput } from "./seo/validate.mjs";
 
 const API = (process.env.API_BASE || "http://127.0.0.1:8188").replace(/\/$/, "");
@@ -39,24 +40,6 @@ function run(step, command, args) {
   console.log(`\n▶ ${step}`);
   const result = spawnSync(command, args, { stdio: "inherit" });
   if (result.status !== 0) throw new Error(`${step} failed (exit ${result.status})`);
-}
-
-/** The backend sitemap must list exactly the canonical pages (no short URLs). */
-async function checkSitemap(pages, origin) {
-  const errors = [];
-  const notes = [];
-  const response = await withRetryOn429(() => fetch(`${API}/sitemap.xml`));
-  if (!response.ok) return { errors: [`backend sitemap unavailable (HTTP ${response.status})`], notes };
-  const locs = [...(await response.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]));
-  const paths = new Set(locs.map((url) => url.pathname));
-  const want = new Set(pages.map((page) => page.path));
-  for (const path of want) if (!paths.has(path)) errors.push(`sitemap is missing ${path}`);
-  for (const path of paths) if (!want.has(path)) errors.push(`sitemap lists ${path}, which is not a published canonical page`);
-  for (const page of pages) if (aliasFor(page) && paths.has(aliasFor(page))) errors.push(`sitemap lists short URL ${aliasFor(page)}`);
-  const origins = new Set(locs.map((url) => url.origin));
-  if (origins.size && !(origins.size === 1 && origins.has(origin)))
-    notes.push(`backend sitemap uses ${[...origins].join(", ")}; set life-in-uk.public-base-url=${origin} on the deployed backend so the sitemap matches these canonicals`);
-  return { errors, notes, count: paths.size };
 }
 
 try {
@@ -80,24 +63,22 @@ try {
   console.log(`  ${written.length} HTML files, ${redirects.length} redirects, sitemap of ${entries.length} URLs (${entries.filter((entry) => entry.lastmod).length} with lastmod)`);
   console.log("▶ Validate");
   const { errors, report } = await validateSeoOutput({ distDir: DIST, inventory, origin, release: true });
-  // The backend sitemap lists published Guides, hubs, homes and topic pages; the Guides index and About are frontend-only.
-  const sitemap = await checkSitemap(expectedPages(inventory).filter((page) => page.kind !== "index" && page.kind !== "about"), origin);
+  const pages = expectedPages(inventory);
+  errors.push(...checkCatalogue(inventory));
+  // The release's own sitemap and page list describe exactly its canonical pages.
+  const sitemap = checkReleaseSitemapFiles({ distDir: DIST, pages, inventory, origin });
   errors.push(...sitemap.errors);
-  // The release's own sitemap lists exactly its canonical pages.
-  const listed = new Set(entries.map((entry) => entry.loc));
-  for (const page of expectedPages(inventory))
-    if (!listed.has(`${origin}${page.path}`)) errors.push(`${SITEMAP_FILE} is missing ${page.path}`);
-  if (listed.size !== expectedPages(inventory).length) errors.push(`${SITEMAP_FILE} lists ${listed.size} URLs for ${expectedPages(inventory).length} canonical pages`);
-  errors.push(...checkEmbeddedReleasePages(DIST, expectedPages(inventory).map((page) => page.path)));
+  errors.push(...checkEmbeddedReleasePages(DIST, pages.map((page) => page.path)));
   report.errors = errors.length;
   console.log(formatReport(report, errors));
-  if (sitemap.count !== undefined) console.log(`  Backend sitemap URLs: ${sitemap.count}`);
-  for (const note of sitemap.notes) console.log(`  ! Deployment prerequisite: ${note}`);
+  console.log(`  Sitemap URLs: ${sitemap.count} of ${pages.length} canonical pages`);
+  console.log("  Compared with what is live (information only, not validated against):");
+  for (const line of await compareWithPublic({ api: API, pages })) console.log(`    ${line}`);
   if (errors.length) {
     console.error("\nbuild:release FAILED: the output in dist/ is not deployable.");
     process.exitCode = 1;
   } else {
-    writeReleaseMarker({ origin, pages: expectedPages(inventory).length, redirects: redirects.length, sitemapNotes: sitemap.notes });
+    writeReleaseMarker({ origin, pages: pages.length, redirects: redirects.length });
     console.log("\nbuild:release OK: dist/ is a validated release artifact.");
   }
 } catch (error) {

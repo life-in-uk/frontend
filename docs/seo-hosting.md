@@ -9,7 +9,7 @@ PUBLIC_ORIGIN=https://lifeinuk.info API_BASE=<Guide API> npm run build:release
 It builds the app, prerenders every published Guide and topic hub, the five
 home pages and each Family Visa topic page whose content is verified, from the
 Guide API, writes `dist/seo-redirects.json`, validates everything against the
-published inventory and the backend sitemap, and exits nonzero on any problem.
+published inventory, its own sitemap included, and exits nonzero on any problem.
 `npm run build` (app only) and `npm run build:static` (local origin) are for
 development and must not be deployed.
 
