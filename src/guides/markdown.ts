@@ -14,7 +14,19 @@ export type Block =
   | { type: "paragraph"; children: Inline[] }
   | ListBlock
   | { type: "blockquote"; children: Block[] }
+  | TableBlock
   | { type: "rule" };
+
+/** A GFM table. Every row has as many cells as the header. */
+export type TableBlock = {
+  type: "table";
+  header: Inline[][];
+  align: TableAlign[];
+  rows: Inline[][][];
+};
+
+/** "left" and "right" in the delimiter row mean the start and end of the line, so they follow RTL. */
+export type TableAlign = "start" | "center" | "end" | undefined;
 
 export type ListBlock = {
   type: "list";
@@ -84,15 +96,17 @@ function parseBlocks(lines: string[]): Block[] {
       index = parsed.next;
       continue;
     }
+    const table = parseTable(lines, index);
+    if (table) {
+      blocks.push(table.table);
+      index = table.next;
+      continue;
+    }
     const paragraph: string[] = [];
     while (
       index < lines.length &&
-      lines[index].trim() !== "" &&
-      !HEADING.test(lines[index]) &&
-      !QUOTE.test(lines[index]) &&
-      !UNORDERED.test(lines[index]) &&
-      !ORDERED.test(lines[index]) &&
-      !RULE.test(lines[index])
+      !startsOtherBlock(lines[index]) &&
+      !tableAlign(lines, index)
     ) {
       paragraph.push(lines[index].trim());
       index++;
@@ -103,6 +117,72 @@ function parseBlocks(lines: string[]): Block[] {
     });
   }
   return blocks;
+}
+
+/** A blank line or the start of a block that ends a paragraph or a table. */
+function startsOtherBlock(line: string): boolean {
+  return (
+    line.trim() === "" ||
+    HEADING.test(line) ||
+    QUOTE.test(line) ||
+    UNORDERED.test(line) ||
+    ORDERED.test(line) ||
+    RULE.test(line)
+  );
+}
+
+/** A table row's cells: outer pipes are optional, and `\\|` is a literal pipe. */
+function tableCells(line: string): string[] {
+  const cells = [""];
+  const text = line.trim().replace(/^\|/, "");
+  for (let i = 0; i < text.length; i++) {
+    if (text[i] === "\\" && i + 1 < text.length) {
+      cells[cells.length - 1] += text[i + 1] === "|" ? "|" : text.slice(i, i + 2);
+      i++;
+    } else if (text[i] === "|") {
+      if (i < text.length - 1) cells.push(""); // the last pipe only closes the row
+    } else cells[cells.length - 1] += text[i];
+  }
+  return cells.map((cell) => cell.trim());
+}
+
+/**
+ * The column alignments if a table starts at `index`: a header row with a pipe, then a delimiter
+ * row with the same number of cells. Anything else, such as prose containing a pipe, is not a table.
+ */
+function tableAlign(lines: string[], index: number): TableAlign[] | null {
+  const delimiter = lines[index + 1];
+  if (!delimiter?.includes("|") || !lines[index].includes("|")) return null;
+  const marks = tableCells(delimiter);
+  if (!marks.every((mark) => /^:?-+:?$/.test(mark))) return null;
+  if (tableCells(lines[index]).length !== marks.length) return null;
+  return marks.map((mark) => {
+    const start = mark.startsWith(":");
+    if (mark.endsWith(":")) return start ? "center" : "end";
+    return start ? "start" : undefined;
+  });
+}
+
+function parseTable(lines: string[], start: number): { table: TableBlock; next: number } | null {
+  const align = tableAlign(lines, start);
+  if (!align) return null;
+  const row = (line: string) => {
+    const cells = tableCells(line);
+    return align.map((_, column) => parseInline(cells[column] ?? ""));
+  };
+  const rows: Inline[][][] = [];
+  let next = start + 2;
+  while (next < lines.length && !startsOtherBlock(lines[next])) rows.push(row(lines[next++]));
+  return { table: { type: "table", header: row(lines[start]), align, rows }, next };
+}
+
+/**
+ * How a table's cells are marked up, shared by the app and the prerendered page. A table whose
+ * first header cell is empty compares its columns, so its first cells are the row headers.
+ */
+export function tablePresentation(table: TableBlock): { label: string; rowHeaders: boolean } {
+  const names = table.header.map((cell) => inlineText(cell).trim());
+  return { label: names.filter(Boolean).join(" · "), rowHeaders: table.header.length > 1 && names[0] === "" };
 }
 
 type RawItem = { text: string; nested: string[] };

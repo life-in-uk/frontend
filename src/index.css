@@ -238,6 +238,43 @@ main:has(.page-loading) {
   min-height: 44px;
   overflow-wrap: anywhere;
 }
+/* Markdown tables, in the app and on the prerendered page: the table scrolls, never the page. */
+.guide-table {
+  overflow-x: auto;
+  margin-block: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--color-surface);
+}
+.guide-table:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+.guide-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}
+.guide-table :is(th, td) {
+  min-width: 7rem; /* on a 320px screen the third column shows in part, so it is clear there is more */
+  padding: 10px 14px;
+  text-align: start;
+  vertical-align: top;
+}
+.guide-table tr + tr > *,
+.guide-table tbody > tr:first-child > * {
+  border-top: 1px solid var(--color-border);
+}
+.guide-table th {
+  font-weight: 600;
+}
+.guide-table .align-center {
+  text-align: center;
+}
+.guide-table .align-end {
+  text-align: end;
+}
 .static-page .guide-notice {
   color: var(--color-muted);
 }

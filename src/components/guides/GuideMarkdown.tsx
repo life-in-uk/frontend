@@ -3,11 +3,12 @@ import type { ReactNode } from "react";
 import { Check, ExternalLink, FileCheck2 } from "lucide-react";
 import type { GuideEvidence, GuideSource } from "../../guides/api";
 import { isSafeExternalUrl } from "../../guides/api";
-import type { Block, Inline, ListBlock } from "../../guides/markdown";
+import type { Block, Inline, ListBlock, TableBlock } from "../../guides/markdown";
 import {
   EVIDENCE_PREFIX,
   evidenceKeys,
   inlineText,
+  tablePresentation,
 } from "../../guides/markdown";
 import type { GuideDomain } from "../../guides/domains";
 import { GUIDE_UI, guideRoutePath, type GuideLocale } from "../../guides/locales";
@@ -178,6 +179,34 @@ export function GuideMarkdown({
     );
   }
 
+  /** A table in its own focusable scroll area, so a narrow screen scrolls the table, not the page. */
+  function renderTable(table: TableBlock, key: number): ReactNode {
+    const { label, rowHeaders } = tablePresentation(table);
+    const opened: ReactNode[] = [];
+    const cell = (nodes: Inline[], column: number, header: boolean) => {
+      const { ids, panels } = idsFor(nodes);
+      opened.push(...panels);
+      const className = table.align[column] && `align-${table.align[column]}`;
+      const content = renderInline(nodes, ids);
+      if (header && nodes.length > 0) return <th key={column} scope="col" className={className}>{content}</th>;
+      if (!header && column === 0 && rowHeaders) return <th key={column} scope="row" className={className}>{content}</th>;
+      return <td key={column} className={className}>{content}</td>;
+    };
+    const header = table.header.map((nodes, column) => cell(nodes, column, true));
+    const rows = table.rows.map((row, index) => <tr key={index}>{row.map((nodes, column) => cell(nodes, column, false))}</tr>);
+    return (
+      <Fragment key={key}>
+        <div className="guide-table" role="region" aria-label={label || undefined} tabIndex={0}>
+          <table>
+            <thead><tr>{header}</tr></thead>
+            {rows.length > 0 && <tbody>{rows}</tbody>}
+          </table>
+        </div>
+        {opened}
+      </Fragment>
+    );
+  }
+
   function renderBlocks(list: Block[]): ReactNode[] {
     return list.map((block, index) => {
       switch (block.type) {
@@ -206,6 +235,8 @@ export function GuideMarkdown({
           return (
             <blockquote key={index}>{renderBlocks(block.children)}</blockquote>
           );
+        case "table":
+          return renderTable(block, index);
         case "rule":
           return <hr key={index} />;
       }
