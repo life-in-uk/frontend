@@ -46,6 +46,8 @@ export type SiteUi = {
     form: string;
     input: string;
     placeholder: string;
+    /** A short form of the placeholder, without the examples: shown when the whole one does not fit. */
+    placeholderShort: string;
     button: string;
     tryLabel: string;
     suggestions: readonly string[];
@@ -132,6 +134,7 @@ export const SITE_UI: Record<GuideLocale, SiteUi> = {
       form: "站内搜索",
       input: "搜索指南和常见问题",
       placeholder: "输入你关心的问题，例如：怎么注册 GP、银行开户",
+      placeholderShort: "输入你关心的问题",
       button: "搜索",
       tryLabel: "试试搜索：",
       suggestions: ["银行开户", "注册 GP", "牙疼", "处方药", "父母探亲"],
@@ -239,6 +242,7 @@ export const SITE_UI: Record<GuideLocale, SiteUi> = {
       form: "站內搜尋",
       input: "搜尋指南和常見問題",
       placeholder: "輸入你關心的問題，例如：怎麼註冊 GP、地址證明",
+      placeholderShort: "輸入你關心的問題",
       button: "搜尋",
       tryLabel: "試試搜尋：",
       suggestions: ["註冊 GP", "地址證明", "口譯"],
@@ -346,6 +350,7 @@ export const SITE_UI: Record<GuideLocale, SiteUi> = {
       form: "Site search",
       input: "Search guides and common questions",
       placeholder: "Type your question, e.g. register with a GP, NHS number",
+      placeholderShort: "Your question",
       button: "Search",
       tryLabel: "Try:",
       suggestions: ["GP", "NHS number", "proof of address"],
@@ -453,6 +458,7 @@ export const SITE_UI: Record<GuideLocale, SiteUi> = {
       form: "سائٹ میں تلاش",
       input: "رہنمائی اور عام سوالات تلاش کریں",
       placeholder: "اپنا سوال لکھیں، مثلاً: GP رجسٹریشن، NHS نمبر",
+      placeholderShort: "اپنا سوال لکھیں",
       button: "تلاش",
       tryLabel: "یہ تلاش کریں:",
       suggestions: ["GP", "رجسٹریشن", "NHS نمبر"],
@@ -560,6 +566,7 @@ export const SITE_UI: Record<GuideLocale, SiteUi> = {
       form: "साइट में खोजें",
       input: "मार्गदर्शिकाएँ और आम सवाल खोजें",
       placeholder: "अपना सवाल लिखें, जैसे: GP रजिस्ट्रेशन, NHS नंबर",
+      placeholderShort: "अपना सवाल लिखें",
       button: "खोजें",
       tryLabel: "यह खोजकर देखें:",
       suggestions: ["GP", "रजिस्ट्रेशन", "NHS नंबर"],

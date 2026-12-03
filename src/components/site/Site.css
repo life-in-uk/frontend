@@ -436,6 +436,10 @@
   color: #dfe8e1;
   text-decoration: none;
 }
+/* Short labels (اردو) still get a 24px-wide target (WCAG 2.5.8). */
+.site-footer-nav a {
+  min-inline-size: 24px;
+}
 .site-footer-upcoming {
   display: inline-flex;
   flex-wrap: wrap;
