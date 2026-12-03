@@ -32,6 +32,17 @@ import type { GuideLocale } from "./guides/locales";
 import { SITE_UI } from "./guides/siteUi";
 import "./App.css";
 
+/**
+ * The skip link moves keyboard focus into the page, not only the scroll position: <main> is not
+ * focusable, so without this focus stayed on <body> and some screen readers started from the top.
+ */
+function focusMain() {
+  const main = document.getElementById("main");
+  if (!main) return;
+  if (!main.hasAttribute("tabindex")) main.setAttribute("tabindex", "-1");
+  main.focus({ preventScroll: true });
+}
+
 function App() {
   const path = useSyncExternalStore(subscribeToLocation, currentPath);
   const route = pageRoute(matchRoute(path));
@@ -136,7 +147,7 @@ function App() {
 
   return (
     <>
-      <a className="skip-link" href="#main">
+      <a className="skip-link" href="#main" onClick={focusMain}>
         {SITE_UI[activeLocale].skipLink}
       </a>
       <SiteHeader current={section} locale={activeLocale} switchPath={headerSwitch} universityAvailable={universityAvailable} educationAvailable={educationAvailable} householdAvailable={householdAvailable} />

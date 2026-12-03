@@ -1,9 +1,9 @@
-import { useEffect, useId, useMemo, useRef, useState } from "react";
-import type { FormEvent, KeyboardEvent } from "react";
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
+import type { FormEvent, KeyboardEvent, RefObject } from "react";
 import { ArrowRight, Search } from "lucide-react";
 import { searchEntries } from "../../home/search";
 import type { SearchEntry } from "../../home/search";
-import { GUIDE_UI, guideRoutePath, type GuideLocale } from "../../guides/locales";
+import { GUIDE_UI, guideRoutePath, textDirection, type GuideLocale } from "../../guides/locales";
 import { SITE_UI } from "../../guides/siteUi";
 import { Link } from "../Link";
 
@@ -48,11 +48,37 @@ export function HomeHero({ index, locale = "zh-CN", untranslated = false }: Home
   );
 }
 
+/**
+ * The whole placeholder when it fits the input, otherwise its short form: on phones the examples
+ * were cut off mid-word ("Type your que…"); the suggestion buttons below show them anyway.
+ */
+function useFittingPlaceholder(input: RefObject<HTMLInputElement | null>, full: string, short: string): string {
+  const [fits, setFits] = useState(true);
+  useLayoutEffect(() => {
+    const element = input.current;
+    const context = typeof document === "undefined" ? null : document.createElement("canvas").getContext("2d");
+    if (!element || !context) return;
+    const check = () => {
+      const style = getComputedStyle(element);
+      context.font = `${style.fontStyle} ${style.fontWeight} ${style.fontSize} ${style.fontFamily}`;
+      const room = element.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+      setFits(room <= 0 || context.measureText(full).width <= room);
+    };
+    check();
+    const observer = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(check);
+    observer?.observe(element);
+    void document.fonts?.ready.then(check);
+    return () => observer?.disconnect();
+  }, [input, full]);
+  return fits ? full : short;
+}
+
 function HomeSearch({ index, locale = "zh-CN" }: HomeHeroProps) {
   const ui = SITE_UI[locale];
   const copy = ui.search;
   const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
+  const placeholder = useFittingPlaceholder(inputRef, copy.placeholder, copy.placeholderShort);
   const resultsId = useId();
   const trimmed = query.trim();
   const results = useMemo(
@@ -106,11 +132,13 @@ function HomeSearch({ index, locale = "zh-CN" }: HomeHeroProps) {
           ref={inputRef}
           id="home-search"
           type="search"
-          dir="auto"
+          // "auto" follows what is typed; an empty field (the placeholder) follows the page, or an
+          // Urdu placeholder was laid out left to right and cut off at the wrong end.
+          dir={query ? "auto" : textDirection(locale)}
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           onKeyDown={onKeyDown}
-          placeholder={copy.placeholder}
+          placeholder={placeholder}
           autoComplete="off"
           enterKeyHint="search"
           aria-describedby={trimmed ? resultsId : undefined}
