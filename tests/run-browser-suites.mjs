@@ -26,7 +26,7 @@ const ROOT = fileURLToPath(new URL("..", import.meta.url));
 
 export const SUITES = {
   // Synthetic data, fast and stable: the CI smoke subset.
-  smoke: ["uiux", "home", "guide-search", "site-header", "education", "household", "health", "money",
+  smoke: ["accessibility", "uiux", "home", "guide-search", "site-header", "education", "household", "health", "money",
     "family-visa", "family-visa-navigator", "bank-holidays", "rail", "rail-visual"],
   // Synthetic data too, but long-running live-status UIs (timers, polling); run locally or on demand.
   syntheticSlow: ["underground", "roads"],

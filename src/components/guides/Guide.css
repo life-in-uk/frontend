@@ -347,6 +347,7 @@
 .guide-toc a {
   display: inline-block;
   padding-block: 6px; /* a comfortable touch target in a dense list */
+  min-inline-size: 24px; /* short section names (ویلز, वेल्स) too (WCAG 2.5.8) */
   color: var(--color-brand);
   text-decoration: none;
 }
