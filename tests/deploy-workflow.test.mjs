@@ -152,3 +152,13 @@ test("a rollback keeps every rollback safety control; only the published-content
   assert.match(workflow, /^on:\n {2}workflow_dispatch:/m);
   assert.match(workflow, /environment:\n {6}name: production/);
 });
+
+test("CI's font install is bounded: per-command timeouts, retries and a step timeout", () => {
+  const ci = readFileSync(new URL("../.github/workflows/ci.yml", import.meta.url), "utf8").split("\n");
+  const start = ci.findIndex((line) => line.includes("- name: Fonts for the five locales"));
+  assert.ok(start > 0);
+  const step = ci.slice(start, ci.findIndex((line, index) => index > start && /^\s*- name: /.test(line)));
+  assert.ok(step.some((line) => /timeout-minutes: \d+/.test(line)), "step timeout");
+  assert.ok(step.filter((line) => /timeout \d+ sudo apt-get/.test(line)).length === 2, "each apt-get has a timeout");
+  assert.ok(step.some((line) => /for attempt in 1 2 3/.test(line)), "retries");
+});
