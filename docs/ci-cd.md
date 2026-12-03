@@ -29,6 +29,16 @@ Chrome with Noto fonts for all five scripts (`npm run test:browser:smoke`; see
 [Browser suites](#browser-suites)). It needs no backend and sends no
 production requests.
 
+**What reads production data.** Nothing in CI or the deploy workflow writes
+to production except the deploy job after owner approval.
+
+| Check | Data | Where |
+|---|---|---|
+| Lint, unit tests, browser smoke | fixtures and synthetic API answers; no network | CI |
+| `build:release`, published-content check of the build | public production Guide API (GETs) | CI, Deploy production build job |
+| Published-content re-check, `verify:site`, live content check | public production API and site (GETs) | Deploy production deploy job (fresh releases; `verify:site` also for rollbacks) |
+| `published` browser suites | read-only proxy to the production API, or a local backend | local only, never CI |
+
 A pull request that needs backend changes not yet in production fails the
 release build until the backend is deployed: deploy the backend first.
 The build retries HTTP 429 (production nginx allows 10 API requests/s per IP).

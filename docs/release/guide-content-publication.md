@@ -29,6 +29,13 @@ node scripts/seo/verify-published-content.mjs --api https://lifeinuk.info --site
 node scripts/seo/verify-published-content.mjs --api https://lifeinuk.info --site https://lifeinuk.info --slugs a,b
 ```
 
+It fails closed. An unreachable API, a request with no answer within 60 s,
+a malformed answer or a Guide that cannot be read is an error (exit 2). An
+API that lists no Guides, or fewer or more Guides than the build or site
+serves (its sitemap's Guide pages), is a failure (exit 1). A partial answer
+can never pass by checking fewer pages. `--slugs` turns the completeness
+comparison off, so a scoped run is for diagnosis only.
+
 Run it **only against a build made after the publication**. Between the
 publication and the frontend deployment the live site fails it by design;
 that result confirms the rebuild is needed and is not a defect. A rollback
@@ -64,6 +71,38 @@ sitemap is published.
    HTML without JavaScript, `<title>` and meta description, JSON-LD
    `dateModified`, canonical and hreflang, and sitemap `<lastmod>`. Record the
    deploy run ID as the new rollback reference.
+
+### If a check fails
+
+| Where | State of production | What to do |
+|---|---|---|
+| Fresh-build check (build job) | unchanged | Nothing was uploaded. Content changed while building, or the API answered incompletely: run the workflow again. A repeated failure is a defect: investigate before releasing. |
+| Pre-AWS re-check (deploy job) | unchanged | Content was published after the build (the run waited for approval): start a new run on the same commit and approve that one. |
+| Live check (after the sitemap) | the new release is live | First look at the listed pages. Only pages published after the pre-AWS check: run a new release. A few pages still old after the retries (edge caching): re-run `--site` after some minutes; if they persist, a new release (its invalidation) fixes them. Wrong or broken pages: roll back (below) and fix forward. The failed run's summary keeps its artifact run ID. |
+
+### After a rollback
+
+A rollback redeploys an older artifact exactly, so its prerendered Guide pages
+show the content of that build. If Guides were published since, those pages,
+their metadata, JSON-LD and sitemap dates are stale again: the API and the
+prerendered HTML disagree until the next fresh release. The deploy workflow
+skips the published-content checks for a rollback on purpose. It still applies
+the rollback's own safety checks unchanged: the run must be a successful
+**Deploy production** run on `main`, its artifact is re-checked
+(`check-release-output`, `deploy-site`), and `verify:site` runs after the
+deploy. After a rollback:
+
+1. Record the stale pages: `verify-published-content.mjs --site` lists every
+   page that no longer matches the API (expected failures, not a new defect).
+2. Fix the defect that caused the rollback on `main`.
+3. Run a fresh release as soon as possible (steps 3–5 above). Its checks must
+   pass.
+
+A rollback is for frontend defects. It does not undo an editorial
+publication: content is withdrawn or corrected through the backend workflow,
+followed by a fresh frontend release.
+
+### Timing
 
 If step 3 or 4 cannot follow soon after step 1, the API and the prerendered
 pages disagree for that time (crawlers keep the old text). Schedule the
