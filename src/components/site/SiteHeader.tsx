@@ -302,11 +302,13 @@ export function SiteHeader({ current, locale = "zh-CN", switchPath, universityAv
   return (
     <header ref={headerRef} className={`masthead${compact ? " masthead--compact" : ""}`}>
       <div ref={innerRef} className="masthead-inner">
-        <Link to={home} className="masthead-brand" aria-label={`Life in UK ${GUIDE_UI[locale].home}`}>
+        {/* Named by its visible text (wordmark and tagline), then "Home" (WCAG 2.5.3 label in name). */}
+        <Link to={home} className="masthead-brand">
           <strong className="masthead-wordmark" lang="en" dir="ltr">
             <Wordmark />
           </strong>
           <span className="brand-caption">{ui.tagline}</span>
+          <span className="sr-only"> {GUIDE_UI[locale].home}</span>
         </Link>
         {compact && actions}
         <nav
