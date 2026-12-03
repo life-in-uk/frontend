@@ -1,6 +1,8 @@
 # Frontend CI (docs/ci-cd.md). No AWS access and no secrets: safe for pull requests from forks.
 #
-# One job, because every step needs the previous one's output: lint and unit
+# Two jobs. "browser-smoke" runs the synthetic-data browser suites (tests/run-browser-suites.mjs)
+# with no backend and no production requests. "verify" is one job, because every step needs the
+# previous one's output: lint and unit
 # tests, the production release build (type-check, prerender, SEO validation
 # against the inventory), release-output checks, the
 # generated CloudFront function, and the whole hosting contract on the local
@@ -55,6 +57,9 @@ jobs:
       - name: Release build (type-check, prerender, SEO validation)
         run: npm run build:release
 
+      - name: Published content (every Guide page of this build against the Guide API it was built from)
+        run: node scripts/seo/verify-published-content.mjs --api "$API_BASE" --dist dist
+
       - name: Rendered SEO (Chrome on a site built from recorded API fixtures; no production requests)
         env:
           PLAYWRIGHT_CHANNEL: chrome
@@ -85,3 +90,34 @@ jobs:
           include-hidden-files: false
           if-no-files-found: ignore
           retention-days: 14
+
+  browser-smoke:
+    name: Browser smoke (synthetic API data, Chrome, five locales)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install (locked)
+        run: npm ci --no-audit --no-fund
+
+      # The suites measure layout in Chinese, Devanagari and Urdu: without these fonts the runner
+      # draws missing-glyph boxes and the widths no longer resemble a real device.
+      - name: Fonts for the five locales
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends fonts-noto-core fonts-noto-cjk > /dev/null
+
+      # No backend and no production requests: every suite answers its API calls in the browser,
+      # and the dev server's /api proxy points at a closed port (tests/run-browser-suites.mjs).
+      - name: Browser smoke suites
+        env:
+          PLAYWRIGHT_CHANNEL: chrome
+        run: node tests/run-browser-suites.mjs smoke

@@ -103,6 +103,12 @@ jobs:
           npm run build:release
           node scripts/ci/check-release-output.mjs --expect-api "$API_BASE"
 
+      # Every Guide page of this fresh build against what the Guide API publishes now (title,
+      # metadata, JSON-LD, article, sitemap lastmod): docs/release/guide-content-publication.md.
+      - name: Published content check (the fresh build)
+        if: inputs.rollback_run_id == ''
+        run: node scripts/seo/verify-published-content.mjs --api "$API_BASE" --dist dist
+
       # A preflight's build is kept under another name, so it can never be redeployed as a rollback.
       - name: Keep the release for deployment and later rollback
         if: inputs.rollback_run_id == ''
@@ -228,6 +234,13 @@ jobs:
           DISTRIBUTION: ${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}
           FUNCTION: ${{ vars.CLOUDFRONT_FUNCTION_NAME }}
 
+      # Content may have been published while this run waited for approval; a release built before
+      # it would put stale Guide pages live. Fresh releases only: a rollback redeploys an older
+      # artifact on purpose, and its scripts may predate this check.
+      - name: Published content re-check (before any AWS access)
+        if: inputs.rollback_run_id == ''
+        run: node scripts/seo/verify-published-content.mjs --api "$API_BASE" --dist dist
+
       # The claims the AWS trust policy evaluates, from this job's own OIDC token. Only the decoded
       # payload fields below are printed; the token itself (a credential) never is.
       - name: OIDC claims (preflight)
@@ -291,6 +304,19 @@ jobs:
           DISTRIBUTION: ${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}
         run: node tooling/scripts/edge/publish-sitemap.mjs --phase full --dist dist --bucket "$SITE_BUCKET" --distribution "$DISTRIBUTION" --execute
 
+      # The live pages, as CloudFront serves them, against the Guide API (after the full sitemap,
+      # so lastmod is checked too). Fresh releases only, as above.
+      - name: Published content on the live site
+        if: ${{ !inputs.preflight && inputs.rollback_run_id == '' }}
+        run: |
+          for attempt in 1 2 3; do
+            if node scripts/seo/verify-published-content.mjs --api "$API_BASE" --site "$PUBLIC_ORIGIN" > content.log 2>&1; then
+              tail -n 1 content.log; exit 0
+            fi
+            echo "attempt $attempt: $(grep -c '^FAIL ' content.log || true) page(s) differ"; [ "$attempt" = 3 ] || sleep 60
+          done
+          head -n 60 content.log; tail -n 1 content.log; exit 1
+
       - name: Report
         if: always()
         env:
@@ -308,4 +334,5 @@ jobs:
             echo "| Site | $PUBLIC_ORIGIN |"
             echo
             if [ -f verify.log ]; then echo '```'; grep -v '^… ' verify.log | tail -n 30; echo '```'; fi
+            if [ -f content.log ]; then echo '```'; tail -n 1 content.log; echo '```'; fi
           } >> "$GITHUB_STEP_SUMMARY"

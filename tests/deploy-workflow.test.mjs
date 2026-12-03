@@ -96,3 +96,45 @@ test("the early re-check fails the job when either release check fails, and pass
   assert.notEqual(run({ DEPLOY_STATUS: "1" }).status, 0, "deploy-site's release check fails the step through the tail pipe");
   assert.notEqual(run({ OUTPUT_STATUS: "1" }).status, 0, "the release output check fails the step");
 });
+
+/** A step's `if:` condition (the line after its name), or "" when it has none. */
+function stepCondition(name) {
+  const start = stepIndex(name);
+  const line = lines.slice(start + 1, start + 4).find((row) => /^\s*if: /.test(row));
+  return line ? line.trim().slice(4) : "";
+}
+
+const FRESH_CHECK = "Published content check (the fresh build)";
+const PRE_AWS_CHECK = "Published content re-check (before any AWS access)";
+const LIVE_CHECK = "Published content on the live site";
+
+test("published content is checked on the fresh build, again before AWS access, and on the live site after the full sitemap", () => {
+  const build = stepIndex("Release build from the production Guide API");
+  assert.ok(build < stepIndex(FRESH_CHECK) && stepIndex(FRESH_CHECK) < stepIndex("Keep the release for deployment"), "the fresh build is checked before it is kept");
+  assert.ok(stepIndex(RECHECK) < stepIndex(PRE_AWS_CHECK), "after the release re-check");
+  assert.ok(stepIndex(PRE_AWS_CHECK) < Math.min(stepIndex("OIDC claims"), stepIndex("aws-actions/configure-aws-credentials")), "before any AWS access");
+  assert.ok(stepIndex("Sitemap phase 2") < stepIndex(LIVE_CHECK) && stepIndex(LIVE_CHECK) < stepIndex("Report"), "the live site after the full sitemap");
+  for (const name of [FRESH_CHECK, PRE_AWS_CHECK]) {
+    assert.equal(stepCondition(name), "inputs.rollback_run_id == ''", `${name}: never on a rollback (an older artifact is stale by design)`);
+    const run = lines.slice(stepIndex(name) + 1, stepIndex(name) + 4).find((row) => /^\s*run: /.test(row)) ?? "";
+    assert.match(run, /verify-published-content\.mjs --api "\$API_BASE" --dist dist$/, `${name} checks the built dist`);
+  }
+  assert.equal(stepCondition(LIVE_CHECK), "${{ !inputs.preflight && inputs.rollback_run_id == '' }}", "live check: real fresh deployments only");
+  const live = runScript(LIVE_CHECK);
+  assert.match(live, /--site "\$PUBLIC_ORIGIN"/);
+  assert.doesNotMatch(live, /--slugs/, "the whole site: pages that link to a republished Guide by title change too");
+});
+
+test("the live content step retries for edge propagation and fails the job when pages stay stale", (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "deploy-content-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  writeFileSync(join(dir, "node"), '#!/usr/bin/env bash\necho "run" >> runs.txt\nif [ "$(wc -l < runs.txt)" -ge "${PASS_ON:-99}" ]; then echo "Published content check passed: 405"; exit 0; fi\necho "FAIL /en/x"; echo "Published content check FAILED: 1 of 405"; exit 1\n');
+  writeFileSync(join(dir, "sleep"), "#!/usr/bin/env bash\nexit 0\n");
+  chmodSync(join(dir, "node"), 0o755); chmodSync(join(dir, "sleep"), 0o755);
+  const run = (env) => { rmSync(join(dir, "runs.txt"), { force: true }); return bash(runScript(LIVE_CHECK), { cwd: dir, env: { PATH: `${dir}:${process.env.PATH}`, API_BASE: "https://lifeinuk.info", PUBLIC_ORIGIN: "https://lifeinuk.info", ...env } }); };
+  assert.equal(run({ PASS_ON: "2" }).status, 0, "passes once the edge serves the new pages");
+  const stale = run({});
+  assert.notEqual(stale.status, 0, "stays stale: the job fails");
+  assert.equal(readFileSync(join(dir, "runs.txt"), "utf8").trim().split("\n").length, 3, "three attempts");
+  assert.match(stale.stdout, /FAIL \/en\/x/);
+});
