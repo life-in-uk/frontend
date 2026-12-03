@@ -19,7 +19,15 @@ API, robots.txt allows crawling and names the sitemap), the generated
 CloudFront function, and `verify:site` against the local edge emulator
 (canonicals, hreflang pages, redirects with query strings, real 404s, owner
 paths blocked, caching headers, sitemap, robots). `actionlint` checks the
-workflow files. The release build is uploaded as an artifact for 14 days.
+workflow files. `scripts/seo/verify-published-content.mjs` checks every
+Guide page of the build against the API it was built from (title, metadata,
+JSON-LD, article, sitemap lastmod). The release build is uploaded as an
+artifact for 14 days.
+
+A second job, **Browser smoke**, runs the synthetic-data browser suites in
+Chrome with Noto fonts for all five scripts (`npm run test:browser:smoke`; see
+[Browser suites](#browser-suites)). It needs no backend and sends no
+production requests.
 
 A pull request that needs backend changes not yet in production fails the
 release build until the backend is deployed: deploy the backend first.
@@ -30,20 +38,30 @@ The build retries HTTP 429 (production nginx allows 10 API requests/s per IP).
 1. Merge to `main` with CI green.
 2. Actions → **Deploy production** → Run workflow (branch `main`); `ref` blank
    for current `main`, or a full commit SHA on `main`.
-3. The build job repeats lint/tests, builds from `https://lifeinuk.info/api`
-   and keeps the release as artifact `production-site` (90 days).
+3. The build job repeats lint/tests, builds from `https://lifeinuk.info/api`,
+   checks every Guide page of the fresh build against that API
+   (`verify-published-content.mjs --dist dist`) and keeps the release as
+   artifact `production-site` (90 days).
 4. Approve the **production** environment when asked. The deploy job re-checks
-   the release, assumes the deploy role, runs `deploy:site --execute`
+   the release, checks its Guide pages against the API again (content
+   published while the run waited for approval fails the run before any AWS
+   access: build again), assumes the deploy role, runs `deploy:site --execute`
    (assets → files → HTML, CloudFront `test-function` gate, publish, delete
    objects not in the release, invalidate `/*`) and then
    `verify:site --base https://lifeinuk.info --production` (retried for up to
    3 minutes while the edge updates).
-5. The run summary shows the commit and the run ID to use for a rollback.
+5. After the full sitemap is published, the deploy job checks the live Guide
+   pages against the API (`--site https://lifeinuk.info`, retried while the
+   edge updates).
+6. The run summary shows the commit and the run ID to use for a rollback.
 
 **After a content release** (backend `deploy/PUBLISHING.md`), run the same
 workflow on the current `main`: the build picks up the new Guides from
 production. Withdrawn pages disappear because the deploy removes objects
-that are not in the release.
+that are not in the release. Until then the prerendered pages (what crawlers
+and visitors without JavaScript see: title, description, JSON-LD, article,
+sitemap lastmod) still show the previous content. The full procedure is
+[`docs/release/guide-content-publication.md`](release/guide-content-publication.md).
 
 ## Rollback
 
@@ -55,10 +73,30 @@ must be a successful **Deploy production** run on `main` of this repository;
 any other run ID (CI, pull requests, other branches) is refused, because those
 could carry an artifact of the same name built from unreviewed code.
 
-A rollback restores the pages of that moment: Guides published later are
+A rollback skips the published-content checks: its artifact is older than the
+published content on purpose. A rollback restores the pages of that moment: Guides published later are
 missing until the next normal release. Artifacts are kept 90 days; for an
 older commit run a normal release with `ref` = that commit (rebuilt from
 current content).
+
+## Browser suites
+
+`tests/run-browser-suites.mjs` starts a dev server and runs `tests/*.browser.mjs`
+by data source. Every suite file must be listed in it (a unit test checks).
+
+| Group | Data | Command |
+|---|---|---|
+| `smoke` (CI) | synthetic: each suite answers its API calls in the browser; `/api` is proxied to a closed port | `npm run test:browser:smoke` |
+| `synthetic` | `smoke` plus the slower Underground and Roads suites | `node tests/run-browser-suites.mjs synthetic` |
+| `published` | real published Guides and live travel data through `/api` | `npm run test:browser:published` |
+
+The `published` suites need a local backend or the read-only production proxy
+(`npm run dev:api-proxy`; `--readonly-proxy` starts it for the run). Without
+one the runner stops at once and says so. The proxy sends cached, paced GETs
+only; never run it in CI. The first run over a slow connection can hit a
+suite's 30 s page wait while the proxy cache is cold: run it again.
+The preview, production-isolation, `seo-static` and `seo-api-failure` suites
+need their own servers or builds (see each file's header).
 
 ## Preflight (read-only)
 

@@ -27,9 +27,10 @@ async function getJson(api, path) {
 
 /**
  * { lists: { locale: GuideMetadata[] }, details: { locale: Map<slug, GuideDetail> } }
- * Only Guides in a known section are kept.
+ * Only Guides in a known section are kept. With `slugs`, every list is still loaded
+ * but details only for those Guides (a scoped check; not enough to prerender a site).
  */
-export async function loadInventory(apiBase) {
+export async function loadInventory(apiBase, { slugs } = {}) {
   const api = apiBase.replace(/\/$/, "");
   const lists = {};
   const details = {};
@@ -38,6 +39,7 @@ export async function loadInventory(apiBase) {
     lists[locale] = list.filter((guide) => domainIdFor(guide.category));
     details[locale] = new Map();
     for (const meta of lists[locale]) {
+      if (slugs && !slugs.has(meta.slug)) continue;
       const detail = locale === "zh-CN"
         ? await getJson(api, `/api/guides/${encodeURIComponent(meta.slug)}`)
         : (await getJson(api, `/api/guides/${encodeURIComponent(meta.slug)}/locales/${locale}`)).guide;
@@ -63,21 +65,7 @@ export function topicVerified(inventory, topic, locale) {
  * its content is verified.
  */
 export function expectedPages(inventory) {
-  const pages = [];
-  const guideLocales = new Map();
-  for (const locale of LOCALES)
-    for (const guide of inventory.lists[locale]) guideLocales.set(guide.slug, [...(guideLocales.get(guide.slug) ?? []), locale]);
-  for (const locale of LOCALES) {
-    for (const guide of inventory.lists[locale]) {
-      const domainId = domainIdFor(guide.category);
-      const locales = guideLocales.get(guide.slug);
-      pages.push({
-        kind: "guide", locale, domainId, slug: guide.slug, title: guide.title, summary: guide.summary,
-        path: localizedGuidePath(locale, domainId, guide.slug),
-        alternates: locales.map((alt) => ({ locale: alt, path: localizedGuidePath(alt, domainId, guide.slug) })),
-      });
-    }
-  }
+  const pages = guidePages(inventory);
   for (const domainId of STATIC_HUB_DOMAINS) {
     const category = GUIDE_DOMAINS[domainId].category;
     const locales = LOCALES.filter((locale) => inventory.lists[locale].some((guide) => guide.category === category));
@@ -103,6 +91,26 @@ export function expectedPages(inventory) {
     const locales = LOCALES.filter((locale) => topicVerified(inventory, topic, locale));
     const alternates = locales.map((locale) => ({ locale, path: familyVisaTopicPath(locale, topic) }));
     for (const alt of alternates) pages.push({ kind: "topic", topic, ...alt, alternates });
+  }
+  return pages;
+}
+
+/** One page per published Guide per published locale, with its hreflang alternates. */
+export function guidePages(inventory) {
+  const pages = [];
+  const guideLocales = new Map();
+  for (const locale of LOCALES)
+    for (const guide of inventory.lists[locale]) guideLocales.set(guide.slug, [...(guideLocales.get(guide.slug) ?? []), locale]);
+  for (const locale of LOCALES) {
+    for (const guide of inventory.lists[locale]) {
+      const domainId = domainIdFor(guide.category);
+      const locales = guideLocales.get(guide.slug);
+      pages.push({
+        kind: "guide", locale, domainId, slug: guide.slug, title: guide.title, summary: guide.summary,
+        path: localizedGuidePath(locale, domainId, guide.slug),
+        alternates: locales.map((alt) => ({ locale: alt, path: localizedGuidePath(alt, domainId, guide.slug) })),
+      });
+    }
   }
   return pages;
 }

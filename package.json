@@ -14,6 +14,8 @@
     "preview": "vite preview",
     "test": "node --test tests/*.test.mjs",
     "test:browser": "node tests/bank-holidays.browser.mjs",
+    "test:browser:smoke": "node tests/run-browser-suites.mjs smoke",
+    "test:browser:published": "node tests/run-browser-suites.mjs published --readonly-proxy",
     "test:underground:browser": "node tests/underground.browser.mjs",
     "test:roads:browser": "node tests/roads.browser.mjs",
     "test:health:browser": "node tests/health.browser.mjs",
