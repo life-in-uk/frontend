@@ -6,6 +6,10 @@
 //     dateModified), as one exact head block;
 //   - the whole <article>: H1, summary, update date, body and evidence;
 //   - the sitemap <lastmod>, which must equal the Guide's updatedAt.
+// It fails closed: an unreachable, stalled (60 s per request), malformed or incomplete API answer is
+// an error (exit 2), and the full check also requires the Guide pages in the sitemap (the pages with
+// a <lastmod>) to be exactly the published ones, so an empty or partial Guide list cannot pass by
+// checking fewer pages.
 //
 // Run it after a fresh frontend build (--dist) and after that build is deployed (--site). It is
 // meant to fail on an older artifact after new content is published: that artifact is stale by
@@ -18,7 +22,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { escapeHtml, renderHead, staticGuidePage } from "../../src/seo/staticPages.ts";
-import { guidePages, loadInventory } from "./inventory.mjs";
+import { API_TIMEOUT_MS, guidePages, loadInventory } from "./inventory.mjs";
 import { withRetryOn429 } from "./retry.mjs";
 
 /** Parses the command line; exported for tests. */
@@ -89,20 +93,20 @@ export function comparePage(html, expected, guide, lastmod) {
   return problems;
 }
 
-async function reader({ dist, site }) {
+async function reader({ dist, site, timeoutMs = API_TIMEOUT_MS }) {
   if (dist) return async (path) => {
     try { return await readFile(join(dist, path === "/sitemap.xml" ? "sitemap.xml" : join(path, "index.html")), "utf8"); }
     catch { return null; }
   };
   return async (path) => {
-    const response = await withRetryOn429(() => fetch(site + path, { headers: { "cache-control": "no-cache" }, redirect: "manual" }));
+    const response = await withRetryOn429(() => fetch(site + path, { headers: { "cache-control": "no-cache" }, redirect: "manual", signal: AbortSignal.timeout(timeoutMs) }));
     return response.status === 200 ? response.text() : null;
   };
 }
 
 /** Returns { checked, failures: [{ path, problems }] }. */
 export async function verifyPublishedContent(options) {
-  const inventory = await loadInventory(options.api, { slugs: options.slugs ?? undefined });
+  const inventory = await loadInventory(options.api, { slugs: options.slugs ?? undefined, timeoutMs: options.timeoutMs });
   const pages = guidePages(inventory).filter((page) => !options.slugs || options.slugs.has(page.slug));
   const read = await reader(options);
   const sitemap = await read("/sitemap.xml");
@@ -111,6 +115,17 @@ export async function verifyPublishedContent(options) {
   if (options.slugs) for (const slug of options.slugs)
     if (!pages.some((page) => page.slug === slug)) failures.push({ path: slug, problems: ["not a published Guide in the API"] });
   if (!sitemap) failures.push({ path: "/sitemap.xml", problems: ["missing"] });
+  if (pages.length === 0) failures.push({ path: options.api, problems: ["the Guide API lists no published Guide pages: nothing was compared"] });
+  // Completeness (whole-site check): the Guide pages the target serves (sitemap entries with a
+  // <lastmod>; only Guide pages have one) must be exactly the ones the API publishes.
+  if (!options.slugs && sitemap) {
+    const published = new Set(pages.map((page) => `${options.origin}${page.path}`));
+    const served = [...lastmods].filter(([, lastmod]) => lastmod).map(([loc]) => loc);
+    for (const loc of served) if (!published.has(loc))
+      failures.push({ path: new URL(loc).pathname, problems: ["in the sitemap but not published by the API (withdrawn, or the API answered incompletely)"] });
+    for (const loc of published) if (!lastmods.get(loc))
+      failures.push({ path: new URL(loc).pathname, problems: ["published by the API but not a Guide page in the sitemap"] });
+  }
   let next = 0;
   const work = async () => {
     while (next < pages.length) {
@@ -136,7 +151,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       console.log(`FAIL ${failure.path}\n  - ${failure.problems.join("\n  - ")}`);
     const target = options.dist ?? options.site;
     console.log(failures.length
-      ? `Published content check FAILED: ${failures.length} of ${checked} Guide pages in ${target} do not match ${options.api}`
+      ? `Published content check FAILED: ${new Set(failures.map((row) => row.path)).size} path(s) in ${target} do not match ${options.api} (${checked} published Guide pages compared)`
       : `Published content check passed: ${checked} Guide pages in ${target} match ${options.api} (title, metadata, JSON-LD, article, sitemap lastmod)`);
     process.exitCode = failures.length ? 1 : 0;
   } catch (error) {

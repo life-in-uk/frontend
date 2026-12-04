@@ -110,10 +110,18 @@ jobs:
 
       # The suites measure layout in Chinese, Devanagari and Urdu: without these fonts the runner
       # draws missing-glyph boxes and the widths no longer resemble a real device.
+      # Bounded: an apt mirror that stalls once held this step until the job timed out (20 min).
       - name: Fonts for the five locales
+        timeout-minutes: 12
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends fonts-noto-core fonts-noto-cjk > /dev/null
+          for attempt in 1 2 3; do
+            if timeout 180 sudo apt-get update -qq \
+              && timeout 240 sudo apt-get install -y -qq --no-install-recommends fonts-noto-core fonts-noto-cjk > /dev/null; then
+              exit 0
+            fi
+            echo "font install attempt $attempt failed or stalled"; sleep 10
+          done
+          exit 1
 
       # No backend and no production requests: every suite answers its API calls in the browser,
       # and the dev server's /api proxy points at a closed port (tests/run-browser-suites.mjs).

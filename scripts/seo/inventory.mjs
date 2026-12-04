@@ -14,12 +14,16 @@ export const HOME_PATHS = new Set(["/", "/zh-CN", "/zh-TW", "/en", "/ur", "/hi"]
 const domainByCategory = new Map(Object.values(GUIDE_DOMAINS).map((domain) => [domain.category, domain.id]));
 export const domainIdFor = (category) => domainByCategory.get(category);
 
-async function getJson(api, path) {
+/** Per request: a stalled API fails the build or check instead of holding it until the job times out. */
+export const API_TIMEOUT_MS = 60_000;
+
+async function getJson(api, path, timeoutMs = API_TIMEOUT_MS) {
   let response;
   try {
-    response = await withRetryOn429(() => fetch(api + path));
+    response = await withRetryOn429(() => fetch(api + path, { signal: AbortSignal.timeout(timeoutMs) }));
   } catch (error) {
-    throw new Error(`Guide API unreachable at ${api} (${error.cause?.code ?? error.message}); start the backend or set API_BASE`);
+    const reason = error.name === "TimeoutError" ? `no response within ${timeoutMs / 1000} s` : error.cause?.code ?? error.message;
+    throw new Error(`Guide API unreachable at ${api}${path} (${reason}); start the backend or set API_BASE`);
   }
   if (!response.ok) throw new Error(`Guide API ${path}: HTTP ${response.status}`);
   return response.json();
@@ -30,20 +34,21 @@ async function getJson(api, path) {
  * Only Guides in a known section are kept. With `slugs`, every list is still loaded
  * but details only for those Guides (a scoped check; not enough to prerender a site).
  */
-export async function loadInventory(apiBase, { slugs } = {}) {
+export async function loadInventory(apiBase, { slugs, timeoutMs } = {}) {
   const api = apiBase.replace(/\/$/, "");
   const lists = {};
   const details = {};
   for (const locale of LOCALES) {
-    const list = await getJson(api, locale === "zh-CN" ? "/api/guides" : `/api/guides/locales/${locale}`);
+    const list = await getJson(api, locale === "zh-CN" ? "/api/guides" : `/api/guides/locales/${locale}`, timeoutMs);
+    if (!Array.isArray(list)) throw new Error(`Guide API ${locale} list is not a list`);
     lists[locale] = list.filter((guide) => domainIdFor(guide.category));
     details[locale] = new Map();
     for (const meta of lists[locale]) {
       if (slugs && !slugs.has(meta.slug)) continue;
       const detail = locale === "zh-CN"
-        ? await getJson(api, `/api/guides/${encodeURIComponent(meta.slug)}`)
-        : (await getJson(api, `/api/guides/${encodeURIComponent(meta.slug)}/locales/${locale}`)).guide;
-      if (detail.slug !== meta.slug) throw new Error(`Guide API returned ${detail.slug} for ${meta.slug} (${locale})`);
+        ? await getJson(api, `/api/guides/${encodeURIComponent(meta.slug)}`, timeoutMs)
+        : (await getJson(api, `/api/guides/${encodeURIComponent(meta.slug)}/locales/${locale}`, timeoutMs))?.guide;
+      if (!detail || detail.slug !== meta.slug || typeof detail.content !== "string") throw new Error(`Guide API returned ${detail?.slug ?? "no Guide"} for ${meta.slug} (${locale})`);
       details[locale].set(meta.slug, detail);
     }
   }

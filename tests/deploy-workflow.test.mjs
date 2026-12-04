@@ -138,3 +138,27 @@ test("the live content step retries for edge propagation and fails the job when 
   assert.equal(readFileSync(join(dir, "runs.txt"), "utf8").trim().split("\n").length, 3, "three attempts");
   assert.match(stale.stdout, /FAIL \/en\/x/);
 });
+
+test("a rollback keeps every rollback safety control; only the published-content checks are skipped", () => {
+  assert.equal(stepCondition("Check the rollback run"), "inputs.rollback_run_id != ''", "the rollback run is vetted (same workflow, main, unexpired artifact)");
+  assert.equal(stepCondition("Fetch the rollback release"), "inputs.rollback_run_id != ''");
+  for (const name of [RECHECK, "Deploy (upload, function test + publish, stale objects, invalidation)", "Verify the public site", "Sitemap phase 2"])
+    assert.doesNotMatch(stepCondition(name), /rollback_run_id/, `${name} also runs for a rollback`);
+  const skipped = lines.filter((line) => /^\s*if: .*inputs\.rollback_run_id == ''/.test(line)).length;
+  const skippedSteps = [FRESH_CHECK, PRE_AWS_CHECK, LIVE_CHECK, "Select the release commit", "actions/setup-node", "Install, lint, test", "Release build from the production Guide API", "Keep the release for deployment"]
+    .filter((name) => stepCondition(name).includes("rollback_run_id == ''"));
+  assert.equal(skippedSteps.length, skipped, "only fresh-build steps and the published-content checks skip rollbacks");
+  // Owner approval and manual dispatch are unchanged.
+  assert.match(workflow, /^on:\n {2}workflow_dispatch:/m);
+  assert.match(workflow, /environment:\n {6}name: production/);
+});
+
+test("CI's font install is bounded: per-command timeouts, retries and a step timeout", () => {
+  const ci = readFileSync(new URL("../.github/workflows/ci.yml", import.meta.url), "utf8").split("\n");
+  const start = ci.findIndex((line) => line.includes("- name: Fonts for the five locales"));
+  assert.ok(start > 0);
+  const step = ci.slice(start, ci.findIndex((line, index) => index > start && /^\s*- name: /.test(line)));
+  assert.ok(step.some((line) => /timeout-minutes: \d+/.test(line)), "step timeout");
+  assert.ok(step.filter((line) => /timeout \d+ sudo apt-get/.test(line)).length === 2, "each apt-get has a timeout");
+  assert.ok(step.some((line) => /for attempt in 1 2 3/.test(line)), "retries");
+});

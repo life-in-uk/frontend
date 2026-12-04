@@ -124,3 +124,54 @@ test("command line and sitemap parsing", () => {
   const map = sitemapLastmods('<urlset><url><loc>https://lifeinuk.info/en/a?x=1&amp;y=2</loc><lastmod>2026-01-01T00:00:00Z</lastmod></url><url><loc>https://lifeinuk.info/en</loc></url></urlset>');
   assert.deepEqual([...map], [["https://lifeinuk.info/en/a?x=1&y=2", "2026-01-01T00:00:00Z"], ["https://lifeinuk.info/en", null]]);
 });
+
+test("fails closed: an empty or partial Guide list cannot pass by checking fewer pages", async (t) => {
+  const api = await fixtureApi();
+  const dist = await build(api.base);
+  t.after(async () => { await close(api.server); rmSync(dist, { recursive: true, force: true }); });
+
+  // The API omits one published English Guide (an incomplete answer): the build still serves it.
+  const english = api.responses["/api/guides/locales/en"];
+  const dropped = english.shift();
+  let result = await verifyPublishedContent({ api: api.base, dist, origin: ORIGIN });
+  assert.ok(result.failures.some((row) => row.path.endsWith(`/${dropped.slug}`) && /not published by the API/.test(row.problems.join())),
+    JSON.stringify(result.failures));
+  english.unshift(dropped);
+
+  // Every list empty: nothing to compare is a failure, not a pass.
+  for (const path of Object.keys(api.responses)) if (/^\/api\/guides(\/locales\/[^/]+)?$/.test(path)) api.responses[path] = [];
+  result = await verifyPublishedContent({ api: api.base, dist, origin: ORIGIN });
+  assert.equal(result.checked, 0);
+  assert.ok(result.failures.some((row) => /lists no published Guide pages/.test(row.problems.join())));
+  assert.ok(result.failures.some((row) => /not published by the API/.test(row.problems.join())), "and every served Guide page is reported");
+});
+
+test("fails closed: a Guide the API publishes but the build lacks, stalled and malformed answers", async (t) => {
+  const api = await fixtureApi();
+  const dist = await build(api.base);
+  t.after(async () => { await close(api.server); rmSync(dist, { recursive: true, force: true }); });
+  // Published after this build (in the list and as a detail).
+  const extra = { ...api.responses["/api/guides/locales/en"][0], slug: "renting-new-guide" };
+  api.responses["/api/guides/locales/en"].push(extra);
+  api.responses["/api/guides/renting-new-guide/locales/en"] = { locale: "en", guide: { ...api.responses[`/api/guides/${api.responses["/api/guides/locales/en"][0].slug}/locales/en`].guide, slug: "renting-new-guide" }, sourceRevisionId: null, contentHash: null };
+  const result = await verifyPublishedContent({ api: api.base, dist, origin: ORIGIN });
+  const missing = result.failures.find((row) => row.path.endsWith("/renting-new-guide") && row.problems.some((p) => /page missing/.test(p)));
+  assert.ok(missing && missing.problems.some((p) => /page missing/.test(p)), JSON.stringify(result.failures));
+
+  // A detail that never answers: an error after the timeout, never a pass.
+  const stalled = createServer((req, res) => {
+    const path = new URL(req.url, "http://x").pathname;
+    if (/^\/api\/guides\/[^/]+\/locales\/en$/.test(path)) return; // no response
+    res.writeHead(200, { "content-type": "application/json" });
+    res.end(JSON.stringify(recorded[path] ?? []));
+  });
+  const stalledBase = await listen(stalled);
+  t.after(() => { stalled.closeAllConnections(); return close(stalled); });
+  await assert.rejects(verifyPublishedContent({ api: stalledBase, dist, origin: ORIGIN, timeoutMs: 300 }), /no response within 0\.3 s/);
+
+  // A truncated or non-list answer is an error.
+  const broken = createServer((req, res) => { res.writeHead(200, { "content-type": "application/json" }); res.end(req.url === "/api/guides" ? '[{"slug":' : "{}"); });
+  const brokenBase = await listen(broken);
+  t.after(() => close(broken));
+  await assert.rejects(verifyPublishedContent({ api: brokenBase, dist, origin: ORIGIN }));
+});
