@@ -90,6 +90,11 @@ for (const entry of entries) {
   if (slug && locale === "en") ok(/general information/i.test(text), `${path} general-information disclaimer`);
   // ... and in every language: the Guide's own statement or its section's notice (guideNotice.ts).
   if (slug) ok(hasOwnDisclaimer(text, locale), `${path} general-information disclaimer (${locale})`);
+  if (slug) {
+    const editorial = root.match(/<p class="guide-editorial">([^\n]*?)<\/p>/)?.[1] ?? "";
+    ok(editorial.includes('<bdi dir="ltr">Life in UK Editorial</bdi>'), `${path} editorial responsibility`);
+    ok(editorial.includes(`href="/${locale}/about#corrections"`), `${path} links to the local corrections policy`);
+  }
   // Internal links go straight to a canonical page (or an app-only route), never through a 301.
   for (const [, href] of root.matchAll(/href="(\/[^"#?]*)/g)) {
     const target = href.replace(/(.)\/$/, "$1") || "/";

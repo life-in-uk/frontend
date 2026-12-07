@@ -16,14 +16,15 @@ export const ABOUT_CONTENT: Readonly<Record<GuideLocale, AboutCopy>> = {
         "id": "sources",
         "heading": "我们如何选择来源",
         "paragraphs": [
-          "我们优先查阅法律、官方指引、监管机构和公共服务部门发布的资料，例如 GOV.UK 和 NHS。涉及某家服务机构时，以该机构公布的条款为依据。我们说明规则适用于英国哪个地区，并区分现行规则与拟议变化。指南尽可能附上来源和核对日期。涉及期限、费用或资格时，行动前请再查一次官方原文。"
+          "我们优先查阅法律、官方指引、监管机构和公共服务部门发布的资料，例如 GOV.UK 和 NHS。涉及某家服务机构时，以该机构公布的条款为依据。我们说明规则适用于英国哪个地区，并区分现行规则与拟议变化。指南尽可能附上来源并记录各来源的查阅日期。涉及期限、费用或资格时，行动前请再查一次官方原文。"
         ]
       },
       {
         "id": "preparation",
         "heading": "我们如何准备指南",
         "paragraphs": [
-          "我们用人工智能辅助研究、撰写和翻译。重要说法与引用来源逐一比对，各语言版本也核对主要规则及数字是否一致，并对指南文件做自动检查。网站所有者负责批准发布。示例可以按读者的语言需要调整，适用规则及其限制在各版本中保持一致。"
+          "我们用人工智能辅助研究、撰写和翻译。重要说法与引用来源逐一比对，各语言版本也核对主要规则及数字是否一致，并对指南文件做自动检查。网站所有者负责批准发布。示例可以按读者的语言需要调整，适用规则及其限制在各版本中保持一致。",
+          "Life in UK Editorial 对指南内容负责。发布日期指该版本发布的日期，修改日期记录该版本最近一次更新的时间，来源查阅日期记录何时查阅该来源。如记录了事实核对日期，我们会说明核对的是哪条规则或哪段内容。"
         ]
       },
       {
@@ -53,14 +54,15 @@ export const ABOUT_CONTENT: Readonly<Record<GuideLocale, AboutCopy>> = {
         "id": "sources",
         "heading": "我們如何選擇資料來源",
         "paragraphs": [
-          "我們優先查閱法規、官方指引、主管機關及公共服務機構公布的資料，例如 GOV.UK 和 NHS。涉及個別業者的服務時，以業者公布的條款為依據。我們標明規定適用於英國哪個地區，並區別現行規定與擬議變動。指南盡量附上資料來源及查核日期。碰到期限、費用或資格問題，辦理前請再看一次官方資訊。"
+          "我們優先查閱法規、官方指引、主管機關及公共服務機構公布的資料，例如 GOV.UK 和 NHS。涉及個別業者的服務時，以業者公布的條款為依據。我們標明規定適用於英國哪個地區，並區別現行規定與擬議變動。指南盡量附上資料來源，並記錄各來源的查閱日期。碰到期限、費用或資格問題，辦理前請再看一次官方資訊。"
         ]
       },
       {
         "id": "preparation",
         "heading": "我們如何準備指南",
         "paragraphs": [
-          "我們以人工智慧輔助研究、撰稿及翻譯，並比對重要資訊與所引資料、查核各語言版本的主要規定和數字，以及執行指南檔案的自動檢查。內容由網站所有者批准發布。例子可依讀者的語言需求調整，各版本仍維持相同的適用規定與限制。"
+          "我們以人工智慧輔助研究、撰稿及翻譯，並比對重要資訊與所引資料、查核各語言版本的主要規定和數字，以及執行指南檔案的自動檢查。內容由網站所有者批准發布。例子可依讀者的語言需求調整，各版本仍維持相同的適用規定與限制。",
+          "Life in UK Editorial 對指南內容負責。發布日期是該版本發布的日期，修改日期記錄該版本最近一次更新的時間，來源查閱日期記錄何時查閱該來源。如有記錄事實查核日期，我們會說明查核涵蓋哪條規定或哪段內容。"
         ]
       },
       {
@@ -90,14 +92,15 @@ export const ABOUT_CONTENT: Readonly<Record<GuideLocale, AboutCopy>> = {
         "id": "sources",
         "heading": "How we choose sources",
         "paragraphs": [
-          "We start with legislation, official guidance, regulators and public services such as GOV.UK and the NHS. We use a provider's own published terms for claims about its services. We identify the part of the UK a rule applies to and separate current rules from proposals. Where possible, a Guide links to the source and shows when it was checked. Check the official source again if you are about to act on a deadline, fee or eligibility rule."
+          "We start with legislation, official guidance, regulators and public services such as GOV.UK and the NHS. We use a provider's own published terms for claims about its services. We identify the part of the UK a rule applies to and separate current rules from proposals. Where possible, a Guide links to its sources and records when each source was accessed. Check the official source again if you are about to act on a deadline, fee or eligibility rule."
         ]
       },
       {
         "id": "preparation",
         "heading": "How we prepare Guides",
         "paragraphs": [
-          "We use AI to assist research, drafting and translation. We compare material claims with the cited sources, check that key rules and numbers agree across languages, and use automated checks on the Guide files. The site owner approves publication. Examples can be adapted to readers' language needs. We keep the applicable rule and its limits consistent across versions."
+          "We use AI to assist research, drafting and translation. We compare material claims with the cited sources, check that key rules and numbers agree across languages, and use automated checks on the Guide files. The site owner approves publication. Examples can be adapted to readers' language needs. We keep the applicable rule and its limits consistent across versions.",
+          "Life in UK Editorial is responsible for the Guides. A publication date refers to the published version. A modification date records when that version was last updated. A source access date records when that source was consulted. When a factual check date is recorded, we identify the rule or passage it covers."
         ]
       },
       {
@@ -127,14 +130,15 @@ export const ABOUT_CONTENT: Readonly<Record<GuideLocale, AboutCopy>> = {
         "id": "sources",
         "heading": "ہم ذرائع کیسے چنتے ہیں؟",
         "paragraphs": [
-          "ہم پہلے قوانین، سرکاری ہدایات، نگران اداروں اور عوامی خدمات، مثلاً GOV.UK اور این ایچ ایس، کے مواد کو دیکھتے ہیں۔ کسی ادارے کی خدمت کے بارے میں اس کی اپنی شائع شدہ شرائط استعمال کرتے ہیں۔ ہم بتاتے ہیں کہ قاعدہ برطانیہ کے کس حصے پر لاگو ہوتا ہے اور موجودہ قواعد کو زیرِ غور تجاویز سے الگ رکھتے ہیں۔ جہاں ممکن ہو، رہنمائی میں ذریعہ اور اس کی جانچ کی تاریخ دیتے ہیں۔ اگر آخری تاریخ، فیس یا اہلیت پر کوئی فیصلہ کرنے والے ہیں تو پہلے سرکاری معلومات دوبارہ دیکھ لیں۔"
+          "ہم پہلے قوانین، سرکاری ہدایات، نگران اداروں اور عوامی خدمات، مثلاً GOV.UK اور این ایچ ایس، کے مواد کو دیکھتے ہیں۔ کسی ادارے کی خدمت کے بارے میں اس کی اپنی شائع شدہ شرائط استعمال کرتے ہیں۔ ہم بتاتے ہیں کہ قاعدہ برطانیہ کے کس حصے پر لاگو ہوتا ہے اور موجودہ قواعد کو زیرِ غور تجاویز سے الگ رکھتے ہیں۔ جہاں ممکن ہو، ہم رہنمائی میں ماخذ کا لنک اور اسے دیکھنے کی تاریخ درج کرتے ہیں۔ اگر آخری تاریخ، فیس یا اہلیت پر کوئی فیصلہ کرنے والے ہیں تو پہلے سرکاری معلومات دوبارہ دیکھ لیں۔"
         ]
       },
       {
         "id": "preparation",
         "heading": "ہم رہنمائی کیسے تیار کرتے ہیں؟",
         "paragraphs": [
-          "ہم تحقیق، مسودے اور ترجمے میں مصنوعی ذہانت کی مدد لیتے ہیں۔ اہم باتوں کو حوالے سے ملاتے ہیں، زبانوں میں اہم قواعد اور اعداد کی مطابقت دیکھتے ہیں اور فائلوں کی خودکار جانچ کرتے ہیں۔ اشاعت کی منظوری ویب سائٹ کا مالک دیتا ہے۔ مثال زبان کے مطابق بدل سکتی ہے؛ لاگو قاعدہ اور اس کی حدود وہی رہتی ہیں۔"
+          "ہم تحقیق، مسودے اور ترجمے میں مصنوعی ذہانت کی مدد لیتے ہیں۔ اہم باتوں کو حوالے سے ملاتے ہیں، زبانوں میں اہم قواعد اور اعداد کی مطابقت دیکھتے ہیں اور فائلوں کی خودکار جانچ کرتے ہیں۔ اشاعت کی منظوری ویب سائٹ کا مالک دیتا ہے۔ مثال زبان کے مطابق بدل سکتی ہے؛ لاگو قاعدہ اور اس کی حدود وہی رہتی ہیں۔",
+          "رہنمائی کے مواد کی ذمہ داری Life in UK Editorial کی ہے۔ تاریخِ اشاعت اس نسخے کی اشاعت کی تاریخ ہے۔ تاریخِ ترمیم بتاتی ہے کہ اس نسخے کو آخری بار کب بدلا گیا۔ ماخذ تک رسائی کی تاریخ بتاتی ہے کہ وہ ماخذ کب دیکھا گیا۔ جہاں حقائق کی جانچ کی تاریخ درج ہو، وہاں ہم بتاتے ہیں کہ کون سا قاعدہ یا عبارت جانچی گئی۔"
         ]
       },
       {
@@ -164,14 +168,15 @@ export const ABOUT_CONTENT: Readonly<Record<GuideLocale, AboutCopy>> = {
         "id": "sources",
         "heading": "हम स्रोत कैसे चुनते हैं?",
         "paragraphs": [
-          "हम पहले क़ानून, आधिकारिक दिशानिर्देश, नियामकों और GOV.UK व NHS जैसी सार्वजनिक सेवाओं की जानकारी देखते हैं। किसी संस्था की सेवा का ज़िक्र करते समय उसकी प्रकाशित शर्तों का उपयोग करते हैं। हम बताते हैं कि नियम ब्रिटेन के किस हिस्से में लागू है, और मौजूदा नियमों को प्रस्तावित बदलावों से अलग रखते हैं। जहाँ संभव हो, गाइड में स्रोत और उसे जाँचने की तारीख दी जाती है। किसी समय-सीमा, शुल्क या पात्रता पर फ़ैसला करने से पहले आधिकारिक जानकारी फिर देखें।"
+          "हम पहले क़ानून, आधिकारिक दिशानिर्देश, नियामकों और GOV.UK व NHS जैसी सार्वजनिक सेवाओं की जानकारी देखते हैं। किसी संस्था की सेवा का ज़िक्र करते समय उसकी प्रकाशित शर्तों का उपयोग करते हैं। हम बताते हैं कि नियम ब्रिटेन के किस हिस्से में लागू है, और मौजूदा नियमों को प्रस्तावित बदलावों से अलग रखते हैं। जहाँ संभव हो, गाइड में स्रोत की कड़ी और उसे देखने की तारीख दी जाती है। किसी समय-सीमा, शुल्क या पात्रता पर फ़ैसला करने से पहले आधिकारिक जानकारी फिर देखें।"
         ]
       },
       {
         "id": "preparation",
         "heading": "हम गाइड कैसे तैयार करते हैं?",
         "paragraphs": [
-          "हम शोध, मसौदे और अनुवाद में कृत्रिम बुद्धिमत्ता की मदद लेते हैं। अहम बातों को दिए गए स्रोतों से मिलाते हैं, अलग-अलग भाषाओं में नियमों और आँकड़ों की एकरूपता देखते हैं और गाइड की फ़ाइलों की स्वचालित जाँच करते हैं। प्रकाशन की मंज़ूरी वेबसाइट का मालिक देता है। पाठकों की भाषा के हिसाब से उदाहरण बदल सकते हैं। लागू नियम और उनकी सीमाएँ समान रहती हैं।"
+          "हम शोध, मसौदे और अनुवाद में कृत्रिम बुद्धिमत्ता की मदद लेते हैं। अहम बातों को दिए गए स्रोतों से मिलाते हैं, अलग-अलग भाषाओं में नियमों और आँकड़ों की एकरूपता देखते हैं और गाइड की फ़ाइलों की स्वचालित जाँच करते हैं। प्रकाशन की मंज़ूरी वेबसाइट का मालिक देता है। पाठकों की भाषा के हिसाब से उदाहरण बदल सकते हैं। लागू नियम और उनकी सीमाएँ समान रहती हैं।",
+          "गाइड की सामग्री की ज़िम्मेदारी Life in UK Editorial की है। प्रकाशन की तारीख उस संस्करण के प्रकाशित होने की तारीख है। संशोधन की तारीख बताती है कि उस संस्करण को आख़िरी बार कब बदला गया। स्रोत देखने की तारीख बताती है कि स्रोत कब देखा गया। जहाँ तथ्य-जाँच की तारीख दर्ज होती है, हम बताते हैं कि किस नियम या अंश की जाँच हुई।"
         ]
       },
       {

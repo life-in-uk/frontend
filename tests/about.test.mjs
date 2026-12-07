@@ -7,7 +7,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { ABOUT_SECTION_IDS, readAboutCopy } from "../scripts/seo/about-content.mjs";
 import { ABOUT_CONTENT } from "../src/about/aboutContent.ts";
-import { staticAboutPage } from "../src/seo/staticPages.ts";
+import { staticAboutPage, staticGuidePage } from "../src/seo/staticPages.ts";
 import { aboutStructuredData } from "../src/seo/structuredData.ts";
 import { localeSwitchPath, matchRoute } from "../src/router.ts";
 import { GUIDE_LOCALES, GUIDE_LOCALE_HREFLANG } from "../src/guides/locales.ts";
@@ -50,4 +50,21 @@ test("the static About page: the copy, canonical, five hreflang alternates and A
   const about = graph.find((n) => n["@type"] === "AboutPage");
   assert.deepEqual([about.about, about.publisher], [{ "@id": org["@id"] }, { "@id": org["@id"] }]);
   for (const claim of ["author", "reviewedBy", "contactPoint", "email"]) assert.equal(about[claim], undefined);
+});
+
+test("Guide accountability links to the matching About section without inventing a review date", () => {
+  const guide = {
+    slug: "renting-deposits-fees", category: "renting", title: "Guide title", summary: "Summary",
+    publishedAt: "2026-01-01T00:00:00Z", updatedAt: "2026-02-01T00:00:00Z",
+    content: "## Main\n\nGuide content.", sources: [], evidence: [],
+  };
+  for (const locale of GUIDE_LOCALES) {
+    const page = staticGuidePage({ origin: ORIGIN, locale, domainId: "renting", guide, published: [], availableLocales: GUIDE_LOCALES });
+    assert.match(page.body, new RegExp(`<p class="guide-editorial">[^<]+<bdi dir="ltr">Life in UK Editorial</bdi>[^<]+<a href="/${locale}/about#corrections">[^<]+</a></p>`));
+    const article = page.head.structuredData["@graph"].find((entry) => entry["@type"] === "Article");
+    assert.equal(article.datePublished, guide.publishedAt);
+    assert.equal(article.dateModified, guide.updatedAt);
+    assert.equal(article.reviewedBy, undefined);
+    assert.doesNotMatch(page.body, /corrections@lifeinuk\.info/);
+  }
 });

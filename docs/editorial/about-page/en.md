@@ -6,11 +6,13 @@ Life in UK helps people find and understand practical information about living i
 
 ## How we choose sources
 
-We start with legislation, official guidance, regulators and public services such as GOV.UK and the NHS. We use a provider's own published terms for claims about its services. We identify the part of the UK a rule applies to and separate current rules from proposals. Where possible, a Guide links to the source and shows when it was checked. Check the official source again if you are about to act on a deadline, fee or eligibility rule.
+We start with legislation, official guidance, regulators and public services such as GOV.UK and the NHS. We use a provider's own published terms for claims about its services. We identify the part of the UK a rule applies to and separate current rules from proposals. Where possible, a Guide links to its sources and records when each source was accessed. Check the official source again if you are about to act on a deadline, fee or eligibility rule.
 
 ## How we prepare Guides
 
 We use AI to assist research, drafting and translation. We compare material claims with the cited sources, check that key rules and numbers agree across languages, and use automated checks on the Guide files. The site owner approves publication. Examples can be adapted to readers' language needs. We keep the applicable rule and its limits consistent across versions.
+
+Life in UK Editorial is responsible for the Guides. A publication date refers to the published version. A modification date records when that version was last updated. A source access date records when that source was consulted. When a factual check date is recorded, we identify the rule or passage it covers.
 
 ## Corrections
 

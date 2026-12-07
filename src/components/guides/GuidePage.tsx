@@ -19,6 +19,7 @@ import { GuideMarkdown } from "./GuideMarkdown";
 import { titleReferencesFor } from "../../guides/titleReferences";
 import { guideStructuredData } from "../../seo/structuredData";
 import { GuideDisclaimer } from "./GuideDisclaimer";
+import { EDITORIAL_COPY, EDITORIAL_LABEL, editorialPolicyPath } from "../../about/editorial";
 import "./Guide.css";
 
 /** Optional section-specific look; the page works without any of it. */
@@ -331,6 +332,10 @@ export function GuidePage({
             />
           </div>
           <GuideDisclaimer domain={domain.id} locale={locale} content={state.guide.content} />
+          <p className="guide-editorial">
+            {EDITORIAL_COPY[locale].responsibility}{" — "}<bdi dir="ltr">{EDITORIAL_LABEL}</bdi>{" · "}
+            <Link to={editorialPolicyPath(locale)}>{EDITORIAL_COPY[locale].policy}</Link>
+          </p>
           {related.length > 0 && (
             <aside className="related-guides" aria-labelledby="related-title">
               <h2 id="related-title">{ui.related}</h2>
