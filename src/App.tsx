@@ -24,6 +24,7 @@ import {
 } from "./routeChunks";
 import { GUIDE_DOMAINS, UNIVERSITY_CATEGORY } from "./guides/domains";
 import { HOUSEHOLD_CATEGORY } from "./guides/household";
+import { TRAVEL_GUIDES_CATEGORY } from "./guides/travelGuides";
 import { applyGuideSeo, clearGuideSeo, homeAlternates, homeDescription } from "./guides/seo";
 import { GUIDE_LOCALE_LANG, GUIDE_LOCALES, GUIDE_UI, guideHomePath, textDirection } from "./guides/locales";
 import { useAvailableLocales } from "./components/site/pageLanguages";
@@ -82,6 +83,7 @@ function App() {
   const categories = publishedSections?.locale === activeLocale ? publishedSections.categories : undefined;
   const universityAvailable = categories?.has(UNIVERSITY_CATEGORY) ?? false;
   const householdAvailable = categories?.has(HOUSEHOLD_CATEGORY) ?? false;
+  const travelGuidesAvailable = categories?.has(TRAVEL_GUIDES_CATEGORY) ?? false;
   const educationAvailable = categories?.has("education") ?? false;
   // One language selector, in the header, on every public page: it keeps the same page in the
   // other language (localeSwitchPath), and pages that know which languages they exist in report
@@ -150,7 +152,7 @@ function App() {
       <a className="skip-link" href="#main" onClick={focusMain}>
         {SITE_UI[activeLocale].skipLink}
       </a>
-      <SiteHeader current={section} locale={activeLocale} switchPath={headerSwitch} universityAvailable={universityAvailable} educationAvailable={educationAvailable} householdAvailable={householdAvailable} />
+      <SiteHeader current={section} locale={activeLocale} switchPath={headerSwitch} universityAvailable={universityAvailable} educationAvailable={educationAvailable} householdAvailable={householdAvailable} travelGuidesAvailable={travelGuidesAvailable} />
       {/* Only in-app navigation to a page whose chunk is not loaded yet shows the
           fallback; main.tsx loads the first page's chunk before rendering. Keyed
           by path so the previous page unmounts at once (its head tags and other
@@ -165,10 +167,10 @@ function App() {
         {hubDomain === "money" && <MoneyHub />}
         {hubDomain === "work-visa" && <WorkVisaHub />}
         {hubDomain === "settlement" && <SettlementHub />}
-        {(route.name === "hub" || route.name === "localized-hub") && (route.domain === UNIVERSITY_CATEGORY || route.domain === "education" || route.domain === HOUSEHOLD_CATEGORY) && (
+        {(route.name === "hub" || route.name === "localized-hub") && (route.domain === UNIVERSITY_CATEGORY || route.domain === "education" || route.domain === HOUSEHOLD_CATEGORY || route.domain === TRAVEL_GUIDES_CATEGORY) && (
           <LocalizedGuideIndex locale={activeLocale} domain={route.domain} />
         )}
-        {route.name === "guide" && (route.domain === UNIVERSITY_CATEGORY || route.domain === "education" || route.domain === HOUSEHOLD_CATEGORY) && (
+        {route.name === "guide" && (route.domain === UNIVERSITY_CATEGORY || route.domain === "education" || route.domain === HOUSEHOLD_CATEGORY || route.domain === TRAVEL_GUIDES_CATEGORY) && (
           <GuidePage key={route.slug} domain={GUIDE_DOMAINS[route.domain]} slug={route.slug} />
         )}
         {hubDomain === "renting" && <RentingHub />}
@@ -211,7 +213,7 @@ function App() {
         {route.name === "travel" && <TravelPage key={activeLocale} locale={activeLocale} />}
         {route.name === "not-found" && <NotFoundPage locale={activeLocale} />}
       </Suspense>
-      <SiteFooter locale={activeLocale} universityAvailable={universityAvailable} educationAvailable={educationAvailable} householdAvailable={householdAvailable} languages={footerLanguages} />
+      <SiteFooter locale={activeLocale} universityAvailable={universityAvailable} educationAvailable={educationAvailable} householdAvailable={householdAvailable} travelGuidesAvailable={travelGuidesAvailable} languages={footerLanguages} />
     </>
   );
 }

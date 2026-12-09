@@ -17,6 +17,7 @@
 
 import { UNIVERSITY_CATEGORY, type GuideDomainId } from "./guides/domains.ts";
 import { HOUSEHOLD_CATEGORY } from "./guides/household.ts";
+import { TRAVEL_GUIDES_CATEGORY } from "./guides/travelGuides.ts";
 import { guideHomePath, guideRoutePath, isGuideLocale, type GuideLocale } from "./guides/locales.ts";
 
 export type Route =
@@ -55,6 +56,7 @@ const DOMAIN_BASES = new Map<string, GuideDomainId>([
   [UNIVERSITY_CATEGORY, UNIVERSITY_CATEGORY],
   ["education", "education"],
   [HOUSEHOLD_CATEGORY, HOUSEHOLD_CATEGORY],
+  [TRAVEL_GUIDES_CATEGORY, TRAVEL_GUIDES_CATEGORY],
 ]);
 
 export function matchRoute(pathname: string): Route {

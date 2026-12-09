@@ -8,7 +8,7 @@ import "./Site.css";
 export type LanguageLink = { locale: GuideLocale; href: string };
 
 /** Shared site footer: section navigation, About, this page's languages and the independence note. */
-export function SiteFooter({ locale = "zh-CN", universityAvailable = false, educationAvailable = false, householdAvailable = false, languages = [] }: { locale?: GuideLocale; universityAvailable?: boolean; educationAvailable?: boolean; householdAvailable?: boolean; languages?: readonly LanguageLink[] }) {
+export function SiteFooter({ locale = "zh-CN", universityAvailable = false, educationAvailable = false, householdAvailable = false, travelGuidesAvailable = false, languages = [] }: { locale?: GuideLocale; universityAvailable?: boolean; educationAvailable?: boolean; householdAvailable?: boolean; travelGuidesAvailable?: boolean; languages?: readonly LanguageLink[] }) {
   const ui = SITE_UI[locale];
   const about = `/${locale}/about`;
   return (
@@ -26,7 +26,7 @@ export function SiteFooter({ locale = "zh-CN", universityAvailable = false, educ
           <div>
             <h2>{ui.footer.topics}</h2>
             <ul>
-              {availableHomeTopics(universityAvailable, educationAvailable, householdAvailable).map((topic) => (
+              {availableHomeTopics(universityAvailable, educationAvailable, householdAvailable, travelGuidesAvailable).map((topic) => (
                 <li key={topic.id}>
                   {topicHref(topic, locale) ? (
                     <Link to={topicHref(topic, locale)!}>{ui.topics[topic.id]?.title ?? topic.title}</Link>

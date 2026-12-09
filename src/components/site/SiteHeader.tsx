@@ -14,7 +14,7 @@ import "./Site.css";
 type SiteHeaderProps = {
   /** The launched section currently shown, for aria-current. */
   current: "home" | GuideDomainId | "travel" | "about" | undefined;
-  universityAvailable?: boolean; educationAvailable?: boolean; householdAvailable?: boolean;
+  universityAvailable?: boolean; educationAvailable?: boolean; householdAvailable?: boolean; travelGuidesAvailable?: boolean;
   locale?: GuideLocale;
   /**
    * Same page in another language. Given only on pages without their own
@@ -91,7 +91,7 @@ function onPanelKeyDown(event: KeyboardEvent<HTMLElement>) {
 }
 
 /** Shared site header: brand, section navigation, search, language and About. */
-export function SiteHeader({ current, locale = "zh-CN", switchPath, universityAvailable = false, educationAvailable = false, householdAvailable = false }: SiteHeaderProps) {
+export function SiteHeader({ current, locale = "zh-CN", switchPath, universityAvailable = false, educationAvailable = false, householdAvailable = false, travelGuidesAvailable = false }: SiteHeaderProps) {
   const available = useAvailableLocales();
   const ui = SITE_UI[locale];
   const home = guideHomePath(locale);
@@ -100,7 +100,7 @@ export function SiteHeader({ current, locale = "zh-CN", switchPath, universityAv
   // Width the wide bar needed when it last did not fit, or null while it fits.
   const [needed, setNeeded] = useState<number | null>(null);
   const compact = narrow || needed !== null;
-  const topics = availableHomeTopics(universityAvailable, educationAvailable, householdAvailable);
+  const topics = availableHomeTopics(universityAvailable, educationAvailable, householdAvailable, travelGuidesAvailable);
   const navGroups = visibleNavGroups(locale, topics);
   const innerRef = useRef<HTMLDivElement>(null);
   const barRef = useRef<HTMLUListElement>(null);
@@ -122,7 +122,7 @@ export function SiteHeader({ current, locale = "zh-CN", switchPath, universityAv
   }
 
   // Labels and the language selector change what fits: measure the wide bar again.
-  const content = `${locale}|${switchPath ? "language" : ""}|${universityAvailable}|${educationAvailable}|${householdAvailable}`;
+  const content = `${locale}|${switchPath ? "language" : ""}|${universityAvailable}|${educationAvailable}|${householdAvailable}|${travelGuidesAvailable}`;
   const [measured, setMeasured] = useState(content);
   if (measured !== content) {
     setMeasured(content);

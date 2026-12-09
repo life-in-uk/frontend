@@ -9,6 +9,8 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync, re
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { expectedPages } from "../scripts/seo/inventory.mjs";
+import { GUIDE_LOCALES } from "../src/guides/locales.ts";
+import { sitemapEntries, transitionEntries } from "../scripts/seo/sitemap.mjs";
 import { resolveReleaseOrigin } from "../scripts/seo/origin.mjs";
 import { prerender } from "../scripts/seo/prerender.mjs";
 import { REDIRECTS_FILE, writeRedirects } from "../scripts/seo/redirects.mjs";
@@ -508,4 +510,62 @@ test("every page links its other language versions, and a page no other page lin
   ({ errors } = await validate(dir, inv));
   assert.ok(errors.includes("/ur/renting/renting-alpha: orphan page (no other prerendered page links to it)"), errors.join("\n"));
   rmSync(dir, { recursive: true });
+});
+
+test("Travel Guide builds follow each locale's publication and withdrawal", async (t) => {
+  const slug = "synthetic-travel";
+  const category = "travel-guides";
+  let previousEntries = [];
+  for (const locales of [[], GUIDE_LOCALES, ["zh-CN", "en"], []]) {
+    const inv = inventory(Object.fromEntries(locales.map((locale) => [locale, [[slug, category]]])));
+    for (const locale of locales) {
+      const fixture = inv.details[locale].get(slug);
+      fixture.content += `
+[Open Rail](/${locale}/travel#rail)
+`;
+    }
+    const dist = await build(inv);
+    t.after(() => rmSync(dist, { recursive: true }));
+    const { errors } = await validate(dist, inv);
+    assert.deepEqual(errors, []);
+    const sitemap = sitemapEntries(dist, ORIGIN);
+    const entries = sitemap.filter(({ loc }) => loc.includes(`/${category}`));
+    const expected = locales.flatMap((locale) => [`${ORIGIN}/${locale}/${category}`, `${ORIGIN}/${locale}/${category}/${slug}`]).sort();
+    assert.deepEqual(entries.map(({ loc }) => loc), expected);
+    for (const entry of entries) {
+      const isArticle = entry.loc.endsWith(`/${slug}`);
+      assert.deepEqual(entry.alternates.filter(({ hreflang }) => hreflang !== "x-default").map(({ href }) => href).sort(),
+        locales.map((locale) => `${ORIGIN}/${locale}/${category}${isArticle ? `/${slug}` : ""}`).sort());
+    }
+    const host = createStaticHost(dist);
+    await new Promise((resolve) => host.listen(0, "127.0.0.1", resolve));
+    try {
+      const base = `http://127.0.0.1:${host.address().port}`;
+      for (const locale of GUIDE_LOCALES) {
+        const hubPath = `/${locale}/${category}`;
+        const published = locales.includes(locale);
+        const home = await (await fetch(`${base}/${locale}`)).text();
+        assert.equal(home.includes(`href="${hubPath}"`), published);
+        assert.equal(home.includes(`/${category}/${slug}`), published, "home cannot expose fallback Travel Guides");
+        const hub = await fetch(base + hubPath);
+        const detail = await fetch(`${base + hubPath}/${slug}`);
+        assert.equal(hub.status, published ? 200 : 404);
+        assert.equal(detail.status, published ? 200 : 404);
+        if (published) {
+          assert.ok((await hub.text()).includes(`href="/${locale}/travel"`));
+          assert.ok((await detail.text()).includes(`href="/${locale}/travel#rail"`));
+        } else {
+          assert.match(await hub.text(), /name="robots" content="noindex"/);
+        }
+      }
+    } finally {
+      await new Promise((resolve) => host.close(resolve));
+    }
+    if (locales.length === 0 && previousEntries.some(({ loc }) => loc.includes(`/${category}`))) {
+      const transition = transitionEntries(new Set(previousEntries.map(({ loc }) => loc)), sitemap);
+      assert.equal(transition.some(({ loc }) => loc.includes(`/${category}`)), false);
+      assert.ok(transition.some(({ loc }) => loc === `${ORIGIN}/en`));
+    }
+    previousEntries = sitemap;
+  }
 });

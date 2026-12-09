@@ -1,5 +1,6 @@
 import { EDUCATION_COPY } from "./education.ts";
 import { HOUSEHOLD_CATEGORY, HOUSEHOLD_COPY } from "./household.ts";
+import { TRAVEL_GUIDES_CATEGORY, TRAVEL_GUIDES_COPY } from "./travelGuides.ts";
 import { UNIVERSITY_COPY } from "./locales.ts";
 // Shared site interface text (header, footer, home page, not-found) for the
 // five supported locales. Page chrome only: Guide titles, summaries and
@@ -108,6 +109,7 @@ export const SITE_UI: Record<GuideLocale, SiteUi> = {
       settlement: { title: "永居与入籍", description: "永居（ILR）各路线的条件、离境天数、英语和材料，拿到永居以后，以及入籍；改革方案单独标明。" },
       education: EDUCATION_COPY["zh-CN"],
       [HOUSEHOLD_CATEGORY]: HOUSEHOLD_COPY["zh-CN"],
+      [TRAVEL_GUIDES_CATEGORY]: TRAVEL_GUIDES_COPY["zh-CN"],
       "university-applications-student-visas": UNIVERSITY_COPY["zh-CN"],
       renting: { title: "租房与入住", description: "在英格兰通过中介租房：找房看房、审查和担保人、定金押金和费用、签约前检查，以及分步骤的租房清单。" },
       "daily-life": { title: "日常生活", description: "账单与通信等内容正在规划中。" },
@@ -216,6 +218,7 @@ export const SITE_UI: Record<GuideLocale, SiteUi> = {
       settlement: { title: "永居與入籍", description: "永居（ILR）各路線的條件、離境天數、英語和材料，拿到永居以後，以及入籍；改革方案單獨標明。" },
       education: EDUCATION_COPY["zh-TW"],
       [HOUSEHOLD_CATEGORY]: HOUSEHOLD_COPY["zh-TW"],
+      [TRAVEL_GUIDES_CATEGORY]: TRAVEL_GUIDES_COPY["zh-TW"],
       "university-applications-student-visas": UNIVERSITY_COPY["zh-TW"],
       renting: { title: "租房與入住", description: "在英格蘭透過仲介租房：找房看房、審查和擔保人、定金押金和費用、簽約前檢查，以及分步驟的租房清單。" },
       "daily-life": { title: "日常生活", description: "帳單與通訊等內容正在規劃中。" },
@@ -324,6 +327,7 @@ export const SITE_UI: Record<GuideLocale, SiteUi> = {
       settlement: { title: "Settlement and citizenship", description: "Indefinite leave to remain on each route, days outside the UK, English and documents, life after ILR, and citizenship; reform proposals are clearly marked." },
       education: EDUCATION_COPY["en"],
       [HOUSEHOLD_CATEGORY]: HOUSEHOLD_COPY["en"],
+      [TRAVEL_GUIDES_CATEGORY]: TRAVEL_GUIDES_COPY["en"],
       "university-applications-student-visas": UNIVERSITY_COPY["en"],
       renting: { title: "Renting and moving in", description: "Renting through a letting agent in England: finding and viewing, checks and guarantors, deposits and fees, what to check before signing, and a step-by-step renting checklist." },
       "daily-life": { title: "Daily life", description: "Content on bills, phone and internet is being planned." },
@@ -432,6 +436,7 @@ export const SITE_UI: Record<GuideLocale, SiteUi> = {
       settlement: { title: "مستقل رہائش اور شہریت", description: "ہر راستے پر مستقل رہائش (ILR) کی شرائط، برطانیہ سے باہر کے دن، انگریزی اور دستاویزات، ILR کے بعد کی زندگی، اور شہریت؛ اصلاحاتی تجاویز الگ سے نشان زد ہیں۔" },
       education: EDUCATION_COPY["ur"],
       [HOUSEHOLD_CATEGORY]: HOUSEHOLD_COPY["ur"],
+      [TRAVEL_GUIDES_CATEGORY]: TRAVEL_GUIDES_COPY["ur"],
       "university-applications-student-visas": UNIVERSITY_COPY["ur"],
       renting: { title: "کرایہ داری اور منتقلی", description: "انگلینڈ میں لیٹنگ ایجنٹ کے ذریعے کرایہ داری: گھر تلاش کرنا اور دیکھنا، جانچ اور ضامن، ڈپازٹ اور فیسیں، دستخط سے پہلے کیا دیکھیں، اور مرحلہ وار کرایہ داری چیک لسٹ۔" },
       "daily-life": { title: "روزمرہ زندگی", description: "بل اور فون و انٹرنیٹ سے متعلق مواد کی منصوبہ بندی ہو رہی ہے۔" },
@@ -540,6 +545,7 @@ export const SITE_UI: Record<GuideLocale, SiteUi> = {
       settlement: { title: "स्थायी निवास और नागरिकता", description: "हर रास्ते पर स्थायी निवास (ILR) की शर्तें, ब्रिटेन से बाहर के दिन, अंग्रेज़ी और दस्तावेज़, ILR के बाद का जीवन, और नागरिकता; सुधार प्रस्ताव अलग से चिह्नित हैं।" },
       education: EDUCATION_COPY["hi"],
       [HOUSEHOLD_CATEGORY]: HOUSEHOLD_COPY["hi"],
+      [TRAVEL_GUIDES_CATEGORY]: TRAVEL_GUIDES_COPY["hi"],
       "university-applications-student-visas": UNIVERSITY_COPY["hi"],
       renting: { title: "किराए पर घर और रहने आना", description: "इंग्लैंड में लेटिंग एजेंट के ज़रिए किराए पर घर: खोजना और देखना, जाँच और गारंटर, डिपॉज़िट और फ़ीस, हस्ताक्षर से पहले क्या जाँचें, और चरण-दर-चरण किराया चेकलिस्ट।" },
       "daily-life": { title: "रोज़मर्रा की ज़िंदगी", description: "बिल और फ़ोन-इंटरनेट से जुड़ी सामग्री की योजना बन रही है।" },

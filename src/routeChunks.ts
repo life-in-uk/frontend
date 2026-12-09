@@ -4,6 +4,7 @@
 import { lazyRoute } from "./lazyRoute";
 import { UNIVERSITY_CATEGORY } from "./guides/domains";
 import { HOUSEHOLD_CATEGORY } from "./guides/household";
+import { TRAVEL_GUIDES_CATEGORY } from "./guides/travelGuides";
 import type { Route } from "./router";
 
 export const AboutPage = lazyRoute(() => import("./components/about/AboutPage").then((m) => m.AboutPage));
@@ -32,6 +33,7 @@ const HUBS = {
   [UNIVERSITY_CATEGORY]: LocalizedGuideIndex,
   education: LocalizedGuideIndex,
   [HOUSEHOLD_CATEGORY]: LocalizedGuideIndex,
+  [TRAVEL_GUIDES_CATEGORY]: LocalizedGuideIndex,
 } as const;
 
 /** Loads the chunk the page for `route` (as given by pageRoute) renders, if it has one. */
