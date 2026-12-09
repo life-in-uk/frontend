@@ -3,9 +3,11 @@
 Every published Guide page is prerendered when the frontend is built: the HTML
 that crawlers, link previews and visitors without JavaScript receive contains
 the title, meta description, JSON-LD (`headline`, `dateModified`), the whole
-article and the sitemap `<lastmod>` **as they were at build time**. Visitors
-with JavaScript see new content as soon as the API serves it; the prerendered
-HTML does not change until the frontend is rebuilt and deployed.
+article and the sitemap `<lastmod>` **as they were at build time**. JavaScript
+can show updated content on an existing Guide URL as soon as the API serves
+it. Newly published routes enter site navigation with the release page
+inventory. The prerendered HTML changes when the frontend is rebuilt and
+deployed.
 
 So every editorial publication that changes a published Guide (new content,
 title, summary or date) is followed by a frontend rebuild and deployment, with
