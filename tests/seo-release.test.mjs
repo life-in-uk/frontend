@@ -9,7 +9,7 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync, re
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { expectedPages } from "../scripts/seo/inventory.mjs";
-import { GUIDE_LOCALES } from "../src/guides/locales.ts";
+import { GUIDE_LOCALES, GUIDE_LOCALE_HREFLANG } from "../src/guides/locales.ts";
 import { sitemapEntries, transitionEntries } from "../scripts/seo/sitemap.mjs";
 import { resolveReleaseOrigin } from "../scripts/seo/origin.mjs";
 import { prerender } from "../scripts/seo/prerender.mjs";
@@ -516,7 +516,7 @@ test("Travel Guide builds follow each locale's publication and withdrawal", asyn
   const slug = "synthetic-travel";
   const category = "travel-guides";
   let previousEntries = [];
-  for (const locales of [[], GUIDE_LOCALES, ["zh-CN", "en"], []]) {
+  for (const locales of [[], GUIDE_LOCALES, ["zh-CN", "en", "ur"], ["en", "ur"], []]) {
     const inv = inventory(Object.fromEntries(locales.map((locale) => [locale, [[slug, category]]])));
     for (const locale of locales) {
       const fixture = inv.details[locale].get(slug);
@@ -534,8 +534,13 @@ test("Travel Guide builds follow each locale's publication and withdrawal", asyn
     assert.deepEqual(entries.map(({ loc }) => loc), expected);
     for (const entry of entries) {
       const isArticle = entry.loc.endsWith(`/${slug}`);
-      assert.deepEqual(entry.alternates.filter(({ hreflang }) => hreflang !== "x-default").map(({ href }) => href).sort(),
-        locales.map((locale) => `${ORIGIN}/${locale}/${category}${isArticle ? `/${slug}` : ""}`).sort());
+      const alternates = locales.map((locale) => ({
+        hreflang: GUIDE_LOCALE_HREFLANG[locale],
+        href: `${ORIGIN}/${locale}/${category}${isArticle ? `/${slug}` : ""}`,
+      }));
+      const fallback = alternates.find(({ hreflang }) => hreflang === "zh-CN");
+      if (fallback) alternates.push({ hreflang: "x-default", href: fallback.href });
+      assert.deepEqual(entry.alternates, alternates);
     }
     const host = createStaticHost(dist);
     await new Promise((resolve) => host.listen(0, "127.0.0.1", resolve));
@@ -561,9 +566,9 @@ test("Travel Guide builds follow each locale's publication and withdrawal", asyn
     } finally {
       await new Promise((resolve) => host.close(resolve));
     }
-    if (locales.length === 0 && previousEntries.some(({ loc }) => loc.includes(`/${category}`))) {
+    if (previousEntries.some(({ loc }) => loc.includes(`/${category}`))) {
       const transition = transitionEntries(new Set(previousEntries.map(({ loc }) => loc)), sitemap);
-      assert.equal(transition.some(({ loc }) => loc.includes(`/${category}`)), false);
+      assert.deepEqual(transition.filter(({ loc }) => loc.includes(`/${category}`)), entries);
       assert.ok(transition.some(({ loc }) => loc === `${ORIGIN}/en`));
     }
     previousEntries = sitemap;
