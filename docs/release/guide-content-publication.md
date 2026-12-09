@@ -135,3 +135,62 @@ A rehearsal of steps 3 and 5 against a simulated post-publication API (the
 pages with no additions or withdrawals and passed the check for all 405 Guide
 pages; the current production build failed it for all 45 F5 pages, as
 expected.
+
+## Travel Guides
+
+Plan one frontend deployment for launch, in the same release window as the
+approved first Guide.
+
+1. **Deploy backend support.** Use a successful main CI image that includes
+   [backend PR #109](https://github.com/life-in-uk/backend/pull/109). Approve
+   the protected backend deployment separately. Before editorial publication,
+   verify that the installed protected publisher has the reviewed
+   `travel-guides` allowlist entry in `/opt/lifeinuk/editorial-ci/manifest.py`.
+   Its host copy is managed separately from the image. Any required host
+   update uses the existing authorized publisher installation procedure.
+2. **Wait for editorial readiness.** Claude owns QR-009. Schedule the release
+   when its exact five-locale candidate, per-Guide manifest and release
+   specification are reviewed, and the owner can approve both publication
+   and the subsequent frontend deploy. Use the existing protected
+   [Guide publisher](https://github.com/life-in-uk/backend/blob/main/deploy/PUBLISHING.md).
+3. **Publish, verify, then build.** After owner-authorized backend publication,
+   verify the receipt, all five API variants and the backend loopback sitemap.
+   Build once from a CI-green frontend main commit containing
+   [frontend PR #73](https://github.com/life-in-uk/frontend/pull/73), using the
+   post-publication API. The build includes one hub and one Guide per published
+   locale. Get separate approval for that deployment. Verify navigation,
+   locale switching, public routes, reciprocal hreflang, sitemap and links
+   back to the existing tools. An earlier empty-section frontend deployment
+   is redundant for this feature. If an unrelated approved frontend release
+   happens first, QR-009 still needs a fresh build after publication.
+4. **Withdraw or expire, then rebuild.** After an authorized backend withdrawal
+   or scheduled locale expiry, verify the affected API variants and backend
+   sitemap first. Rebuild and deploy through the existing frontend approval
+   gate in the same release window. Confirm that withdrawn routes return 404,
+   removed locales are absent from the remaining hub and article alternates,
+   and `x-default` is omitted when zh-CN is absent. Keep the hub and links for
+   each locale with another published Travel Guide. A frontend artifact
+   rollback can restore old HTML and is separate from editorial withdrawal.
+
+### Existing limitations
+
+The public frontend serves build-time HTML and a release sitemap. A backend
+publication, withdrawal or locale expiry does not update those files. Until a
+fresh frontend deployment removes or replaces them, the public edge can still
+serve old article HTML, navigation, hreflang and sitemap entries. The app
+also gates newly published links against the deployed release page inventory.
+
+A successful but empty zh-CN Guide list is distinct from a source-list
+outage. Other published locales still have their own hubs and articles. If
+`GET /api/guides` fails, the hydrated homepage's Featured and More Guides
+sections depend on that source list and cannot render their combined cards,
+even where a locale's own list succeeds. The translated home search and
+section links use that locale's list independently. The release build fails
+closed if a required locale API request fails.
+
+### Engineering review observation
+
+Both Travel Guides PRs merged on 9 December 2026 before the independent
+engineering review was complete. The owner later accepted the review with
+no deployment blockers. Complete and record future independent engineering
+reviews before merging.

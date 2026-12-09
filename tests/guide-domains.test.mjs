@@ -15,6 +15,8 @@ import { GUIDE_TITLE_REFERENCES } from "../src/guides/catalog.ts";
 import { localeSwitchPath, matchRoute } from "../src/router.ts";
 import { GUIDE_LOCALES } from "../src/guides/locales.ts";
 import { availableHomeTopics } from "../src/home/topics.ts";
+import { STATIC_HUB_DOMAINS } from "../src/seo/staticPages.ts";
+import { domainIdFor } from "../scripts/seo/inventory.mjs";
 
 const meta = (slug, category) => ({
   slug,
@@ -52,6 +54,17 @@ test("each domain owns one route base and one API category", () => {
   assert.equal(new Set(domains.map((d) => d.category)).size, domains.length);
   for (const [id, domain] of Object.entries(GUIDE_DOMAINS))
     assert.equal(domain.id, id);
+});
+
+test("the API category allowlist, static hubs and localized routes agree", () => {
+  const domains = Object.values(GUIDE_DOMAINS);
+  assert.deepEqual([...STATIC_HUB_DOMAINS].sort(), domains.map(({ id }) => id).sort());
+  for (const { category, id, basePath } of domains) {
+    assert.equal(domainIdFor(category), id);
+    assert.deepEqual(matchRoute(`/en${basePath}`), { name: "localized-hub", locale: "en", domain: id });
+  }
+  assert.equal(domainIdFor("unknown-guide-category"), undefined);
+  assert.deepEqual(matchRoute("/en/unknown-guide-category/some-guide"), { name: "not-found", locale: "en" });
 });
 
 test("matches hub and Guide routes for both domains", () => {

@@ -20,9 +20,10 @@ const browser = await chromium.launch();
 try {
   const page = await browser.newPage({ viewport: { width: 1440, height: 850 } });
   let published = [];
+  let sourceListUnavailable = false;
   await page.route("**/api/**", (route) => {
     const [, , resource, first, segment, last] = new URL(route.request().url()).pathname.split("/");
-    if (resource !== "guides") return route.fulfill({ status: 503, json: {} });
+    if (resource !== "guides" || (!first && sourceListUnavailable)) return route.fulfill({ status: 503, json: {} });
     const locale = first === "locales" ? segment : last ?? "zh-CN";
     const available = published.includes(locale);
     const meta = { slug, category, title: title(locale), summary: "Synthetic summary.", publishedAt: date, updatedAt: date };
@@ -80,9 +81,34 @@ try {
   await page.locator('[role="tab"][aria-selected="true"]').filter({ hasText: /ریل/ }).waitFor();
 
   await checkHidden("hi");
+
+  published = ["en", "ur"];
+  await checkHidden("zh-CN");
+  await page.goto(url(hub("en")));
+  await page.locator(`head link[hreflang="ur"][href="${url(hub("ur"))}"]`).waitFor({ state: "attached" });
+  assert.equal(await page.locator('head link[hreflang="zh-CN"], head link[hreflang="x-default"]').count(), 0);
+  await page.locator(`main a[href="${article("en")}"]`).click();
+  await page.getByRole("heading", { level: 1, name: title("en") }).waitFor();
+  await page.locator(`head link[hreflang="ur"][href="${url(article("ur"))}"]`).waitFor({ state: "attached" });
+  await page.locator('.masthead-language select option[value="zh-CN"]:disabled').waitFor({ state: "attached" });
+  assert.equal(await page.locator('head link[hreflang="zh-CN"], head link[hreflang="x-default"]').count(), 0);
+  await page.locator(".masthead-language select").selectOption("ur");
+  await page.waitForURL(url(article("ur")));
+  await page.getByRole("heading", { level: 1, name: title("ur") }).waitFor();
+
+  // A source-list outage affects the homepage's combined Guide cards separately.
+  sourceListUnavailable = true;
+  await page.goto(url("/en"));
+  await page.getByText(SITE_UI.en.featured.error, { exact: true }).waitFor();
+  await page.locator(`main a[href="${hub("en")}"]`).waitFor();
+  assert.equal(await page.locator(`main a[href="${article("en")}"]`).count(), 0);
+  await page.locator(`main a[href="${hub("en")}"]`).click();
+  await page.locator(`main a[href="${article("en")}"]`).waitFor();
+  sourceListUnavailable = false;
+
   published = [];
   await checkHidden("en");
 } finally {
   await browser.close();
 }
-console.log("Travel Guides browser checks passed for empty, published, partial and withdrawn inventories.");
+console.log("Travel Guides browser checks passed for empty, published, partial, translated-only and withdrawn inventories plus a source-list outage.");
