@@ -18,9 +18,11 @@ import {
   EDUCATION_GUIDE_DOMAIN,
   UNIVERSITY_CATEGORY,
   UNIVERSITY_GUIDE_DOMAIN,
+  TRAVEL_GUIDE_DOMAIN,
 } from "../guides/domains.ts";
 import { EDUCATION_COPY } from "../guides/education.ts";
 import { HOUSEHOLD_CATEGORY, HOUSEHOLD_COPY } from "../guides/household.ts";
+import { TRAVEL_GUIDES_CATEGORY, TRAVEL_GUIDES_COPY } from "../guides/travelGuides.ts";
 import { UNIVERSITY_COPY, guideRoutePath, type GuideLocale } from "../guides/locales.ts";
 
 export type TopicTone =
@@ -159,6 +161,14 @@ export const HOME_TOPICS: readonly HomeTopic[] = [
     icon: "bus",
     page: "travel",
   },
+  {
+    id: TRAVEL_GUIDES_CATEGORY,
+    navGroup: "transport",
+    ...TRAVEL_GUIDES_COPY["zh-CN"],
+    tone: "travel",
+    icon: "bus",
+    domain: TRAVEL_GUIDE_DOMAIN,
+  },
 ];
 
 /**
@@ -166,10 +176,11 @@ export const HOME_TOPICS: readonly HomeTopic[] = [
  * Guides, and never a placeholder without a page ("coming soon" entries were removed from the home
  * page, header and footer).
  */
-export function availableHomeTopics(universityAvailable: boolean, educationAvailable = false, householdAvailable = false): readonly HomeTopic[] {
+export function availableHomeTopics(universityAvailable: boolean, educationAvailable = false, householdAvailable = false, travelGuidesAvailable = false): readonly HomeTopic[] {
   return HOME_TOPICS.filter((topic) => (topic.id !== UNIVERSITY_CATEGORY || universityAvailable)
     && (topic.id !== HOUSEHOLD_CATEGORY || householdAvailable)
     && (topic.id !== "education" || educationAvailable)
+    && (topic.id !== TRAVEL_GUIDES_CATEGORY || travelGuidesAvailable)
     && (topic.domain !== undefined || topic.page !== undefined));
 }
 

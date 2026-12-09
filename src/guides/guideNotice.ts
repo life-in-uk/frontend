@@ -62,6 +62,7 @@ export const NOTICE_KIND: Readonly<Record<GuideDomainId, NoticeKind>> = {
   renting: "legal",
   education: "general",
   "household-services": "general",
+  "travel-guides": "general",
 };
 
 /** An equivalent statement already in a Guide's own text, per language ("general information"). */

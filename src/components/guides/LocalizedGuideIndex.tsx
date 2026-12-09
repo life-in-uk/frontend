@@ -14,6 +14,9 @@ import { studentPathwaysEntry } from "../../guides/workVisaPlan";
 import { Link } from "../Link";
 import { useReportAvailableLocales } from "../site/pageLanguages";
 import { groupGuidesByDomain } from "../../guides/indexGroups";
+import { TRAVEL_GUIDES_CATEGORY, TRAVEL_GUIDES_COPY } from "../../guides/travelGuides";
+import { travelPath } from "../../travel/routes";
+import { SITE_UI } from "../../guides/siteUi";
 import "./Guide.css";
 import "../work-visa/WorkVisa.css";
 
@@ -28,7 +31,9 @@ export function LocalizedGuideIndex({ locale, domain }: { locale: GuideLocale; d
   const title = domain ? GUIDE_UI[locale].domain[domain] : strings.title;
   const education = domain === "education" ? EDUCATION_COPY[locale] : undefined;
   const household = domain === HOUSEHOLD_CATEGORY;
+  const travel = domain === TRAVEL_GUIDES_CATEGORY;
   const description = education?.description ?? (household ? HOUSEHOLD_COPY[locale].description
+    : travel ? TRAVEL_GUIDES_COPY[locale].description
     : domain === UNIVERSITY_CATEGORY ? UNIVERSITY_COPY[locale].description : strings.description);
   // On a prerendered hub its hreflang links already say which languages it has.
   const [available, setAvailable] = useState<GuideLocale[]>(() => startupAlternateLocales(currentPath()) ?? [locale]);
@@ -177,6 +182,9 @@ export function LocalizedGuideIndex({ locale, domain }: { locale: GuideLocale; d
       {state.status === "error" && <div className="guide-status-card" role="alert"><p>{strings.failed}</p></div>}
       {state.status === "ready" && state.guides.length === 0 && <p className="guide-status" role="status">{strings.empty}</p>}
       {state.status === "ready" && state.guides.length > 0 && guideList(state.guides, locale)}
+      {travel && state.status === "ready" && state.guides.length > 0 && (
+        <p><Link to={travelPath(locale)}>{SITE_UI[locale].topics.travel.title}</Link></p>
+      )}
       {pathwaysLink}
     </main>
   );

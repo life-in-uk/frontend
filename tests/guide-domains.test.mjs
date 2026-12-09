@@ -12,7 +12,9 @@ import {
 } from "../src/guides/domains.ts";
 import { sourceTextLang } from "../src/guides/format.ts";
 import { GUIDE_TITLE_REFERENCES } from "../src/guides/catalog.ts";
-import { matchRoute } from "../src/router.ts";
+import { localeSwitchPath, matchRoute } from "../src/router.ts";
+import { GUIDE_LOCALES } from "../src/guides/locales.ts";
+import { availableHomeTopics } from "../src/home/topics.ts";
 
 const meta = (slug, category) => ({
   slug,
@@ -42,6 +44,7 @@ test("each domain owns one route base and one API category", () => {
     "university-applications-student-visas",
     "education",
     "household-services",
+    "travel-guides",
   ]);
   // Route bases and categories never overlap between domains.
   const domains = Object.values(GUIDE_DOMAINS);
@@ -226,4 +229,22 @@ test("Household hub sections: insurance, then broadband and energy; unknown Guid
   assert.deepEqual(householdSections([]), []);
   for (const labels of Object.values(HOUSEHOLD_SECTIONS))
     for (const label of Object.values(labels)) assert.ok(label.trim());
+});
+
+test("Travel Guides use the existing locale switcher alongside the Travel tools", () => {
+  const domain = "travel-guides";
+  const guide = { name: "localized-guide", domain, slug: "synthetic-travel" };
+  for (const locale of GUIDE_LOCALES) {
+    const hubPath = `/${locale}/${domain}`;
+    const hub = matchRoute(hubPath);
+    assert.deepEqual(hub, { name: "localized-hub", domain, locale });
+    assert.deepEqual(matchRoute(`${hubPath}/${guide.slug}`), { ...guide, locale });
+    assert.equal(localeSwitchPath({ ...guide, locale: "en" }, locale), `${hubPath}/${guide.slug}`);
+    assert.deepEqual(matchRoute(`/${locale}/travel`), { name: "travel", locale });
+  }
+  assert.equal(availableHomeTopics(false).some(({ id }) => id === domain), false);
+  assert.deepEqual(
+    availableHomeTopics(false, false, false, true).filter(({ navGroup }) => navGroup === "transport").map(({ id }) => id),
+    ["travel", domain],
+  );
 });

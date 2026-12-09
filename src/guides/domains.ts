@@ -4,6 +4,7 @@
 
 import { EDUCATION_ARRIVALS, EDUCATION_COPY } from "./education.ts";
 import { HOUSEHOLD_CATEGORY, HOUSEHOLD_COPY } from "./household.ts";
+import { TRAVEL_GUIDES_CATEGORY, TRAVEL_GUIDES_COPY } from "./travelGuides.ts";
 import type { GuideMetadata, GuideSource } from "./api";
 import { guideRoutePath, type GuideLocale } from "./locales.ts";
 import {
@@ -46,9 +47,19 @@ export const HOUSEHOLD_GUIDE_DOMAIN: GuideDomain = {
   relatedGuides: {},
 };
 
+export const TRAVEL_GUIDE_DOMAIN: GuideDomain = {
+  id: TRAVEL_GUIDES_CATEGORY,
+  basePath: `/${TRAVEL_GUIDES_CATEGORY}`,
+  category: TRAVEL_GUIDES_CATEGORY,
+  label: TRAVEL_GUIDES_COPY["zh-CN"].title,
+  backLabel: TRAVEL_GUIDES_COPY["zh-CN"].title,
+  titleReferences: {},
+  relatedGuides: {},
+};
+
 export const UNIVERSITY_CATEGORY = "university-applications-student-visas";
 
-export type GuideDomainId = typeof UNIVERSITY_CATEGORY | typeof HOUSEHOLD_CATEGORY | "education" | "health" | "family-visa" | "money" | "work-visa" | "settlement" | "renting";
+export type GuideDomainId = typeof UNIVERSITY_CATEGORY | typeof HOUSEHOLD_CATEGORY | typeof TRAVEL_GUIDES_CATEGORY | "education" | "health" | "family-visa" | "money" | "work-visa" | "settlement" | "renting";
 
 export type GuideDomain = {
   id: GuideDomainId;
@@ -291,6 +302,7 @@ export const GUIDE_DOMAINS: Readonly<Record<GuideDomainId, GuideDomain>> = {
   [UNIVERSITY_CATEGORY]: UNIVERSITY_GUIDE_DOMAIN,
   education: EDUCATION_GUIDE_DOMAIN,
   [HOUSEHOLD_CATEGORY]: HOUSEHOLD_GUIDE_DOMAIN,
+  [TRAVEL_GUIDES_CATEGORY]: TRAVEL_GUIDE_DOMAIN,
 };
 
 /** A Simplified Chinese Guide's canonical path (`/zh-CN/health/:slug`). */

@@ -3,6 +3,7 @@
 import type { GuideMetadata } from "../guides/api";
 import type { GuideDomain } from "../guides/domains";
 import { belongsToDomain } from "../guides/domains.ts";
+import { TRAVEL_GUIDES_CATEGORY } from "../guides/travelGuides.ts";
 import { shortGuideTitle, shortLocalizedTitle } from "../guides/format.ts";
 import { GUIDE_LOCALE_LANG, guideRoutePath, type GuideLocale } from "../guides/locales.ts";
 
@@ -20,8 +21,8 @@ export type HomeGuide = PlacedGuide & {
 /**
  * The home page's Guides for `locale`. The Simplified Chinese list decides
  * what exists; a Guide counts as translated only when it is present in the
- * locale's own published list for the same section. Everything else stays
- * visible as a fallback that links to the Chinese original.
+ * locale's own published list for the same section. Sections with Chinese
+ * fallbacks link to the original where a translation is absent.
  */
 export function localizeHomeGuides(
   source: readonly GuideMetadata[],
@@ -34,7 +35,10 @@ export function localizeHomeGuides(
   const translations = locale === "zh-CN" ? [] : placeGuides(localized, domains);
   const translationFor = (item: PlacedGuide) =>
     translations.find((t) => t.guide.slug === item.guide.slug && t.domain === item.domain);
-  const items: HomeGuide[] = placedSource.map((item) => {
+  // Travel Guides are discoverable only in languages with a published edition.
+  const items: HomeGuide[] = placedSource.filter((item) =>
+    item.domain.id !== TRAVEL_GUIDES_CATEGORY || locale === "zh-CN" || translationFor(item),
+  ).map((item) => {
     const translated = translationFor(item);
     return translated
       ? { ...translated, locale, fallback: false, href: guideRoutePath(locale, item.domain.id, item.guide.slug) }

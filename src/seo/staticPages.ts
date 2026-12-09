@@ -17,6 +17,8 @@ import type { GuideDetail, GuideMetadata } from "../guides/api.ts";
 import { EDUCATION_COPY, educationSections } from "../guides/education.ts";
 import { studentPathwaysEntry } from "../guides/workVisaPlan.ts";
 import { HOUSEHOLD_CATEGORY } from "../guides/household.ts";
+import { TRAVEL_GUIDES_CATEGORY } from "../guides/travelGuides.ts";
+import { travelPath } from "../travel/routes.ts";
 import { UNIVERSITY_CATEGORY, domainGuides, GUIDE_DOMAINS } from "../guides/domains.ts";
 import type { GuideDomain, GuideDomainId } from "../guides/domains.ts";
 import { formatUkDateFor } from "../guides/format.ts";
@@ -63,7 +65,7 @@ import { familyVisaTopicPath } from "../router.ts";
 import type { FamilyVisaTopicId } from "../router.ts";
 
 /** Hubs that are crawlable topic pages, in navigation order. */
-export const STATIC_HUB_DOMAINS: readonly GuideDomainId[] = ["family-visa", "work-visa", "settlement", "renting", "health", "money", "university-applications-student-visas", "education", HOUSEHOLD_CATEGORY];
+export const STATIC_HUB_DOMAINS: readonly GuideDomainId[] = ["family-visa", "work-visa", "settlement", "renting", "health", "money", "university-applications-student-visas", "education", HOUSEHOLD_CATEGORY, TRAVEL_GUIDES_CATEGORY];
 
 type Localized = Readonly<Record<GuideLocale, string>>;
 
@@ -495,6 +497,7 @@ export function staticHubPage(input: StaticHubInput): StaticPage | null {
         : renderGuideList(guides, locale, domain),
     pathways ? `<p><a href="${guideRoutePath(locale, "work-visa", pathways.slug)}">${escapeHtml(pathways.title)}</a></p>` : "",
     domain.id === "family-visa" ? renderFamilyVisaTopics(locale, input.topicPaths ?? []) : "",
+    domain.id === TRAVEL_GUIDES_CATEGORY ? `<p><a href="${escapeHtml(travelPath(locale))}">${escapeHtml(SITE_UI[locale].topics.travel.title)}</a></p>` : "",
     `</main>`,
   ].join("\n");
   const head: PageHead = {

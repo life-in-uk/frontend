@@ -159,7 +159,7 @@ test("Guide pages: three-level breadcrumb and one JSON-LD script in the head; hu
 test("section disclaimer: the approved notice for the Guide's subject, unless its own text already has one", async () => {
   const { guideNotice, hasOwnDisclaimer, NOTICES, NOTICE_KIND } = await import("../src/guides/guideNotice.ts");
   const kinds = { health: "health", money: "money", renting: "legal", "family-visa": "immigration", "work-visa": "immigration",
-    settlement: "immigration", "university-applications-student-visas": "immigration", education: "general", "household-services": "general" };
+    settlement: "immigration", "university-applications-student-visas": "immigration", education: "general", "household-services": "general", "travel-guides": "general" };
   assert.deepEqual(NOTICE_KIND, kinds, "every section has a subject");
   const own = { en: "This guide is general information, not legal advice.", "zh-CN": "本文是一般信息，不是法律建议。",
     "zh-TW": "本文是一般資訊，不是法律建議。", ur: "یہ عام معلومات ہیں، قانونی مشورہ نہیں۔", hi: "यह सामान्य जानकारी है, क़ानूनी सलाह नहीं।" };
