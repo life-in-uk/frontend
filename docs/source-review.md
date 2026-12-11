@@ -53,6 +53,23 @@ medium: administrative processes, NHS eligibility, bills and banking; lower:
 stable practical guidance), with named exceptions. Priorities order the queue
 only. A Guide is never marked out of date because time has passed.
 
+## Dated maintenance triggers
+
+Some Guides cite rules with a known change date. Dated triggers live in
+`scripts/sources/triggers.mjs`; `sources:check` and `sources:inventory` list
+each one from 60 days before its date until it is closed (set `reviewed` and
+record the outcome in the Review log below). Signal-based rows have no date
+and are rechecked when the signal appears. Content changes still go through
+the normal editorial pipeline.
+
+| Date or signal | Guide | Recheck |
+|---|---|---|
+| 6 April 2027 | `flight-delays-cancellations-compensation` | S.I. 2026/455 amends the Package Travel Regulations 2018 for contracts made from that date (earlier contracts saved); recheck the package section, scenario 6 and the "future changes" note |
+| 23 October 2027 (and any earlier Commission transition guidance) | `flight-delays-cancellations-compensation` | Regulation (EU) 2026/2202 applies: amended EU261 Arts 3(1)(b), 6(3)-(4), 6b, 7(7)-(9), 8(1)-(3), 15a; move the "new EU rules" column to current, recheck self-rerouting, claim and complaint clocks and the EU complaint route |
+| Royal Assent or commencement of the Civil Aviation Bill | `flight-delays-cancellations-compensation` | CAA enforcement powers and any passenger-facing UK261 change |
+| CAA ADR or PACT page change (providers, 12-month or 6/5-year windows, PACT scope) | `flight-delays-cancellations-compensation` | claim steps 3-6 |
+| New CJEU or UK appellate ruling on connections, codeshares, diversions, self-rerouting or strikes | `flight-delays-cancellations-compensation` | jurisdiction table, extraordinary-circumstances and onward-travel sections |
+
 ## After a review item
 
 The owner decides. If a Guide needs changing, use the normal editorial

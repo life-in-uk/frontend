@@ -1,0 +1,211 @@
+{
+  "slug": "flight-delays-cancellations-compensation",
+  "category": "travel-guides",
+  "source": "QR-009 draft release package (qr009-release-20261211), 34 structured sources",
+  "sources": [
+    {
+      "key": "uk261",
+      "organisation": "legislation.gov.uk",
+      "title": "Regulation (EC) No 261/2004 (UK version)",
+      "url": "https://www.legislation.gov.uk/eur/2004/261/contents"
+    },
+    {
+      "key": "eu261",
+      "organisation": "EUR-Lex",
+      "title": "Regulation (EC) No 261/2004",
+      "url": "https://eur-lex.europa.eu/eli/reg/2004/261/oj/eng"
+    },
+    {
+      "key": "eu-2026-2202",
+      "organisation": "EUR-Lex",
+      "title": "Regulation (EU) 2026/2202",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2202/oj/eng"
+    },
+    {
+      "key": "your-europe-air",
+      "organisation": "Your Europe (European Union)",
+      "title": "Air passenger rights",
+      "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+    },
+    {
+      "key": "ec-guidelines-2024",
+      "organisation": "European Commission (EUR-Lex)",
+      "title": "Interpretative Guidelines on Regulation (EC) No 261/2004 (2024)",
+      "url": "https://eur-lex.europa.eu/eli/C/2024/5687/oj/eng"
+    },
+    {
+      "key": "caa-delays",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Delays",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/"
+    },
+    {
+      "key": "caa-cancellations",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Cancellations",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/"
+    },
+    {
+      "key": "caa-denied-boarding",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Denied boarding",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/denied-boarding/"
+    },
+    {
+      "key": "caa-missed-flights",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Missed flights",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/missed-flights/"
+    },
+    {
+      "key": "caa-entitled",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Am I entitled to compensation?",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/am-i-entitled-to-compensation/"
+    },
+    {
+      "key": "caa-claiming",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Claiming for costs and compensation",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/claiming-for-costs-and-compensation/"
+    },
+    {
+      "key": "caa-how-to-complain",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "How to make a complaint",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-to-make-a-complaint/"
+    },
+    {
+      "key": "caa-tips",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Tips on complaining",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/tips-on-complaining/"
+    },
+    {
+      "key": "caa-adr",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Alternative Dispute Resolution",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/alternative-dispute-resolution/"
+    },
+    {
+      "key": "caa-help",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "How the CAA can help",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/"
+    },
+    {
+      "key": "caa-court",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Taking your airline to court",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/making-a-claim/taking-your-airline-to-court/"
+    },
+    {
+      "key": "caa-airline-failure",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Failure of scheduled airlines",
+      "url": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/airline-and-travel-company-problems/failure-of-scheduled-airlines/"
+    },
+    {
+      "key": "caa-planning",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "Planning your trip",
+      "url": "https://www.caa.co.uk/air-passengers/about-your-trip/planning-your-trip/"
+    },
+    {
+      "key": "caa-atol-certificates",
+      "organisation": "UK Civil Aviation Authority (CAA)",
+      "title": "ATOL Certificates",
+      "url": "https://www.caa.co.uk/atol-protection/atol-compliance/complying-with-the-atol-standard-terms/atol-certificates/"
+    },
+    {
+      "key": "atol-protection",
+      "organisation": "ATOL (UK Civil Aviation Authority)",
+      "title": "What is ATOL protection?",
+      "url": "https://www.atol.org/about-atol/what-does-atol-protection-mean/"
+    },
+    {
+      "key": "ca-card-refunds",
+      "organisation": "Citizens Advice",
+      "title": "Getting your money back if you paid by card or PayPal",
+      "url": "https://www.citizensadvice.org.uk/consumer/somethings-gone-wrong-with-a-purchase/getting-your-money-back-if-you-paid-by-card-or-paypal/"
+    },
+    {
+      "key": "ca-flights",
+      "organisation": "Citizens Advice",
+      "title": "If your flight's delayed or cancelled",
+      "url": "https://www.citizensadvice.org.uk/consumer/holiday-cancellations-and-compensation/if-your-flights-delayed-or-cancelled/"
+    },
+    {
+      "key": "cca-s75",
+      "organisation": "legislation.gov.uk",
+      "title": "Consumer Credit Act 1974, section 75",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/75"
+    },
+    {
+      "key": "fos-credit",
+      "organisation": "Financial Ombudsman Service",
+      "title": "Goods and services bought on credit",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/consumer-credit/goods-services-bought-credit"
+    },
+    {
+      "key": "ptr-reg13",
+      "organisation": "legislation.gov.uk",
+      "title": "The Package Travel and Linked Travel Arrangements Regulations 2018, regulation 13",
+      "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/13"
+    },
+    {
+      "key": "ptr-reg14",
+      "organisation": "legislation.gov.uk",
+      "title": "The Package Travel and Linked Travel Arrangements Regulations 2018, regulation 14",
+      "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/14"
+    },
+    {
+      "key": "si-2026-455",
+      "organisation": "legislation.gov.uk",
+      "title": "The Package Travel and Linked Travel Arrangements (Amendment) Regulations 2026, regulation 1",
+      "url": "https://www.legislation.gov.uk/uksi/2026/455/regulation/1/made"
+    },
+    {
+      "key": "limitation-act-s9",
+      "organisation": "legislation.gov.uk",
+      "title": "Limitation Act 1980, section 9",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/9"
+    },
+    {
+      "key": "govuk-money-claim",
+      "organisation": "GOV.UK",
+      "title": "Make a court claim for money",
+      "url": "https://www.gov.uk/make-court-claim-for-money"
+    },
+    {
+      "key": "govuk-foreign-travel-advice",
+      "organisation": "GOV.UK (FCDO)",
+      "title": "Foreign travel advice",
+      "url": "https://www.gov.uk/foreign-travel-advice"
+    },
+    {
+      "key": "cjeu-c451-20",
+      "organisation": "Court of Justice of the European Union (EUR-Lex)",
+      "title": "Airhelp v Austrian Airlines, C-451/20",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0451"
+    },
+    {
+      "key": "cjeu-c826-19",
+      "organisation": "Court of Justice of the European Union (EUR-Lex)",
+      "title": "WZ v Austrian Airlines, C-826/19",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0826"
+    },
+    {
+      "key": "cjeu-c28-20",
+      "organisation": "Court of Justice of the European Union (EUR-Lex)",
+      "title": "Airhelp v SAS, C-28/20",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0028"
+    },
+    {
+      "key": "cjeu-c49-22",
+      "organisation": "Court of Justice of the European Union (EUR-Lex)",
+      "title": "Austrian Airlines (repatriation flight), C-49/22",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0049"
+    }
+  ]
+}

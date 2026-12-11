@@ -17,6 +17,7 @@ const BY_CATEGORY = {
   renting: "high",
   money: "medium",
   "health-nhs": "medium",
+  "travel-guides": "medium",
 };
 
 /** Explicit exceptions to the category default, each with its reason. */
@@ -30,6 +31,7 @@ export const RISK_OVERRIDES = {
   "nhs-interpreter-language-help-england": { risk: "lower", reason: "general practical guidance" },
   "chinese-medical-records-vaccinations-england": { risk: "lower", reason: "general practical guidance" },
   "nhs-ihs-costs-england": { risk: "high", reason: "states the Immigration Health Surcharge and NHS charges" },
+  "flight-delays-cancellations-compensation": { risk: "high", reason: "passenger-rights law with dated changes: EU 2026/2202 from 23 Oct 2027, package travel amendments from 6 Apr 2027" },
 };
 
 /** { risk, reason } for a Guide (slug and API category). */
