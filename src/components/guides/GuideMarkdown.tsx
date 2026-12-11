@@ -6,15 +6,20 @@ import { isSafeExternalUrl } from "../../guides/api";
 import type { Block, Inline, ListBlock, TableBlock } from "../../guides/markdown";
 import {
   EVIDENCE_PREFIX,
+  blockDir,
+  blockText,
   evidenceKeys,
   inlineText,
+  listDirs,
   tablePresentation,
 } from "../../guides/markdown";
 import type { GuideDomain } from "../../guides/domains";
-import { GUIDE_UI, guideRoutePath, type GuideLocale } from "../../guides/locales";
+import { GUIDE_UI, guideRoutePath, textDirection, type GuideLocale } from "../../guides/locales";
 import { NO_REFERENCES, splitTitleReferences, type TitleReferences } from "../../guides/titleReferences";
 import { Link } from "../Link";
 import { EvidencePanel } from "./EvidencePanel";
+
+type Direction = "ltr" | "rtl";
 
 type Props = {
   /** The domain the article renders in; reference links stay inside it. */
@@ -141,13 +146,17 @@ export function GuideMarkdown({
    * Lists, with one nested level. Task items are a read-only checklist: a
    * drawn marker, never a form control, since nothing is saved.
    */
-  function renderList(block: ListBlock, key: number): ReactNode {
+  function renderList(block: ListBlock, key: number, container: Direction): ReactNode {
+    const dirs = listDirs(block, container);
+    const inner = dirs.list ?? container;
     const items = block.items.map((item, itemIndex) => {
       const { ids, panels } = idsFor(item.children);
+      const itemDir = dirs.items[itemIndex];
       return (
         <li
           key={itemIndex}
           className={item.task ? `task-item task-${item.task}` : undefined}
+          dir={itemDir}
         >
           {item.task && (
             <span className="task-marker" aria-hidden="true">
@@ -157,7 +166,7 @@ export function GuideMarkdown({
           {item.task === "done" && <span className="sr-only">{locale === "en" ? "(checked)" : locale === "ur" ? "(مکمل)" : locale === "hi" ? "(चिह्नित)" : "（已勾选）"}</span>}
           {renderInline(item.children, ids)}
           {panels}
-          {item.sublist && renderList(item.sublist, 0)}
+          {item.sublist && renderList(item.sublist, 0, itemDir ?? inner)}
         </li>
       );
     });
@@ -168,12 +177,13 @@ export function GuideMarkdown({
       <ol
         key={key}
         className={className}
+        dir={dirs.list}
         start={block.start === 1 ? undefined : block.start}
       >
         {items}
       </ol>
     ) : (
-      <ul key={key} className={className}>
+      <ul key={key} className={className} dir={dirs.list}>
         {items}
       </ul>
     );
@@ -207,7 +217,7 @@ export function GuideMarkdown({
     );
   }
 
-  function renderBlocks(list: Block[]): ReactNode[] {
+  function renderBlocks(list: Block[], container: Direction): ReactNode[] {
     return list.map((block, index) => {
       switch (block.type) {
         case "heading": {
@@ -224,17 +234,19 @@ export function GuideMarkdown({
           const { ids, panels } = idsFor(block.children);
           return (
             <Fragment key={index}>
-              <p>{renderInline(block.children, ids)}</p>
+              <p dir={blockDir(inlineText(block.children), container)}>{renderInline(block.children, ids)}</p>
               {panels}
             </Fragment>
           );
         }
         case "list":
-          return renderList(block, index);
-        case "blockquote":
+          return renderList(block, index, container);
+        case "blockquote": {
+          const dir = blockDir(blockText(block), container);
           return (
-            <blockquote key={index}>{renderBlocks(block.children)}</blockquote>
+            <blockquote key={index} dir={dir}>{renderBlocks(block.children, dir ?? container)}</blockquote>
           );
+        }
         case "table":
           return renderTable(block, index);
         case "rule":
@@ -243,7 +255,7 @@ export function GuideMarkdown({
     });
   }
 
-  return <>{renderBlocks(blocks)}</>;
+  return <>{renderBlocks(blocks, textDirection(locale))}</>;
 }
 
 /**

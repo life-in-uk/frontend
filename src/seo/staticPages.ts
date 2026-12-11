@@ -37,7 +37,7 @@ import {
   textDirection,
 } from "../guides/locales.ts";
 import type { GuideLocale } from "../guides/locales.ts";
-import { EVIDENCE_PREFIX, inlineText, parseMarkdown, tablePresentation, withoutRepeatedUpdatedLine } from "../guides/markdown.ts";
+import { EVIDENCE_PREFIX, blockDir, blockText, inlineText, listDirs, parseMarkdown, tablePresentation, withoutRepeatedUpdatedLine } from "../guides/markdown.ts";
 import type { Block, Inline, ListBlock, TableBlock } from "../guides/markdown.ts";
 import { resolveQuickAnswers } from "../guides/moneyQuickAnswers.ts";
 import { moneyQuickAnswersFor } from "../guides/moneyQuickAnswersLocales.ts";
@@ -171,17 +171,24 @@ function renderInline(nodes: Inline[], context: RenderContext): string {
     .join("");
 }
 
-function renderList(block: ListBlock, context: RenderContext): string {
+/** ` dir="…"` when a block runs against its container (blockDir); otherwise nothing. */
+const dirAttr = (dir: "ltr" | "rtl" | undefined) => (dir ? ` dir="${dir}"` : "");
+
+function renderList(block: ListBlock, context: RenderContext, container: "ltr" | "rtl"): string {
   const tag = block.ordered ? "ol" : "ul";
   const start = block.ordered && block.start !== 1 ? ` start="${block.start}"` : "";
+  const dirs = listDirs(block, container);
+  const inner = dirs.list ?? container;
   const items = block.items
-    .map((item) => {
+    .map((item, index) => {
       const mark = item.task === "done" ? "☑ " : item.task === "open" ? "☐ " : "";
-      const sub = item.sublist ? renderList(item.sublist, context) : "";
-      return `<li>${mark}${renderInline(item.children, context)}${sub}</li>`;
+      const sub = item.sublist ? renderList(item.sublist, context, dirs.items[index] ?? inner) : "";
+      return `<li${dirAttr(dirs.items[index])}>${mark}${renderInline(item.children, context)}${sub}</li>`;
     })
     .join("");
-  return `<${tag}${start}>${items}</${tag}>`;
+  // A read-only checklist: the same class as the app (GuideMarkdown.tsx), so .guide-body draws no bullet beside ☐/☑.
+  const className = block.items.every((item) => item.task) ? ' class="task-list"' : "";
+  return `<${tag}${className}${dirAttr(dirs.list)}${start}>${items}</${tag}>`;
 }
 
 /** The same table markup as the app (GuideMarkdown.tsx). */
@@ -200,7 +207,7 @@ function renderTable(table: TableBlock, context: RenderContext): string {
   return `<div class="guide-table" role="region"${name} tabindex="0"><table><thead>${row(table.header, true)}</thead>${body}</table></div>`;
 }
 
-export function renderBlocks(blocks: Block[], context: RenderContext): string {
+export function renderBlocks(blocks: Block[], context: RenderContext, container: "ltr" | "rtl" = textDirection(context.locale)): string {
   return blocks
     .map((block) => {
       switch (block.type) {
@@ -209,11 +216,13 @@ export function renderBlocks(blocks: Block[], context: RenderContext): string {
           return `<h${level}>${renderInline(block.children, context)}</h${level}>`;
         }
         case "paragraph":
-          return `<p>${renderInline(block.children, context)}</p>`;
+          return `<p${dirAttr(blockDir(inlineText(block.children), container))}>${renderInline(block.children, context)}</p>`;
         case "list":
-          return renderList(block, context);
-        case "blockquote":
-          return `<blockquote>${renderBlocks(block.children, context)}</blockquote>`;
+          return renderList(block, context, container);
+        case "blockquote": {
+          const dir = blockDir(blockText(block), container);
+          return `<blockquote${dirAttr(dir)}>${renderBlocks(block.children, context, dir ?? container)}</blockquote>`;
+        }
         case "table":
           return renderTable(block, context);
         case "rule":
@@ -330,7 +339,8 @@ export function staticGuidePage(input: StaticGuideInput): StaticPage {
     `<p class="static-summary">${escapeHtml(guide.summary)}</p>`,
     `<p class="static-updated">${escapeHtml(ui.updated)} <time datetime="${escapeHtml(guide.updatedAt)}">${escapeHtml(formatUkDateFor(guide.updatedAt, GUIDE_LOCALE_LANG[locale]))}</time></p>`,
     journeyLink(locale, domain),
-    renderBlocks(body, { locale, domain, references }),
+    // The same .guide-body wrapper as the app (GuidePage.tsx), so lists, quotes and tables share its styles.
+    `<div class="guide-body">${renderBlocks(body, { locale, domain, references })}</div>`,
     notice ? `<p class="guide-notice">${escapeHtml(notice)}</p>` : "",
     renderEvidence(guide, locale),
     `</article>`,
