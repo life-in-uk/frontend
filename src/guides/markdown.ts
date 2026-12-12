@@ -392,6 +392,66 @@ export function inlineText(nodes: Inline[]): string {
     .join("");
 }
 
+/** Letters of the right-to-left scripts a Guide can contain (Arabic script covers Urdu). */
+const RTL_LETTER = /(?=\p{L})[\p{Script=Arabic}\p{Script=Hebrew}\p{Script=Syriac}\p{Script=Thaana}\p{Script=Nko}]/u;
+/** Any other letter (Latin, Han, Devanagari, …) is a left-to-right letter. */
+const LTR_LETTER = /(?![\p{Script=Arabic}\p{Script=Hebrew}\p{Script=Syriac}\p{Script=Thaana}\p{Script=Nko}])\p{L}/u;
+
+/**
+ * The base direction of a text from its letters alone: "ltr" or "rtl" when every
+ * letter is in scripts of one direction, null when it mixes both or has none.
+ * Direction only: this never identifies a language (Latin letters are not English).
+ */
+export function letterDirection(text: string): "ltr" | "rtl" | null {
+  const rtl = RTL_LETTER.test(text);
+  const ltr = LTR_LETTER.test(text);
+  return rtl === ltr ? null : rtl ? "rtl" : "ltr";
+}
+
+/**
+ * The `dir` a block needs inside a container of direction `container`: set only
+ * when all of its letters run the other way (an English letter quoted on an Urdu
+ * page). Mixed text keeps the container's direction, so an Urdu sentence that
+ * starts with "UK261" or "£220" stays right-to-left.
+ */
+export function blockDir(text: string, container: "ltr" | "rtl"): "ltr" | "rtl" | undefined {
+  const direction = letterDirection(text);
+  return direction && direction !== container ? direction : undefined;
+}
+
+/** A list's text items, for direction: each item with its nested items. */
+export function listItemText(item: ListItem): string {
+  return inlineText(item.children) + (item.sublist ? " " + item.sublist.items.map(listItemText).join(" ") : "");
+}
+
+/** All text in a block (for direction). */
+export function blockText(block: Block): string {
+  switch (block.type) {
+    case "heading":
+    case "paragraph":
+      return inlineText(block.children);
+    case "list":
+      return block.items.map(listItemText).join(" ");
+    case "blockquote":
+      return block.children.map(blockText).join(" ");
+    case "table":
+      return [block.header, ...block.rows].flat().map(inlineText).join(" ");
+    case "rule":
+      return "";
+  }
+}
+
+/**
+ * Directions for a list in a container: the whole list turns when every item does
+ * (its markers and indent follow); otherwise only the items that turn, each on its own.
+ */
+export function listDirs(block: ListBlock, container: "ltr" | "rtl"): { list?: "ltr" | "rtl"; items: ("ltr" | "rtl" | undefined)[] } {
+  const items = block.items.map((item) => blockDir(listItemText(item), container));
+  const first = items[0];
+  if (first && items.every((dir) => dir === first)) return { list: first, items: block.items.map(() => undefined) };
+  return { items };
+}
+
 export const EVIDENCE_PREFIX = "#guide-evidence-";
 
 /** Evidence keys referenced by "查看官方依据" links, in document order. */
