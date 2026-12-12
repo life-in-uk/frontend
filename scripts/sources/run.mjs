@@ -17,6 +17,7 @@ import { join } from "node:path";
 import { assessSource, fetchSource, renderQueue, reviewQueue } from "./check.mjs";
 import { buildSourceInventory, inventorySummary, loadPublishedDetails } from "./inventory.mjs";
 import { RISK_ORDER } from "./risk.mjs";
+import { openTriggers, renderTriggers } from "./triggers.mjs";
 
 /** Official bodies and statutory or national advice services; other domains (banks) need --all. */
 export const ALLOWLIST = [
@@ -24,6 +25,8 @@ export const ALLOWLIST = [
   "www.nhs.uk", "www.england.nhs.uk", "www.nhsbsa.nhs.uk", "nhsbsa.nhs.uk", "faq.nhsbsa.nhs.uk", "www.sps.nhs.uk", "pthb.nhs.wales",
   "www.ofgem.gov.uk", "www.ofcom.org.uk", "www.ccw.org.uk", "handbook.fca.org.uk", "www.fca.org.uk", "www.fscs.org.uk", "www.bankofengland.co.uk",
   "england.shelter.org.uk", "www.citizensadvice.org.uk", "www.bma.org.uk", "www.healthwatch.co.uk",
+  // Travel Guides: UK aviation regulator, its ATOL site, the Financial Ombudsman and EU official sources.
+  "www.caa.co.uk", "www.atol.org", "www.financial-ombudsman.org.uk", "europa.eu", "eur-lex.europa.eu",
 ];
 
 export function parseArgs(argv) {
@@ -64,8 +67,10 @@ async function main() {
   const outDir = process.env.SOURCE_REVIEW_DIR || join(homedir(), ".local/state/life-in-uk/source-review");
   const inventory = buildSourceInventory(await loadPublishedDetails(api));
   const summary = inventorySummary(inventory);
+  const triggers = openTriggers(new Date(), { publishedSlugs: new Set(inventory.guides.keys()) });
   if (args.command === "inventory") {
     console.log(JSON.stringify(summary, null, 1));
+    if (triggers.length) console.log(renderTriggers(triggers));
     const shared = [...inventory.sources.values()].sort((a, b) => b.guides.size - a.guides.size).slice(0, 10);
     for (const source of shared) {
       const locales = new Set([...source.guides.values()].flatMap((cite) => cite.locales));
@@ -90,11 +95,12 @@ async function main() {
   }
   const items = reviewQueue(inventory, results);
   const stamp = checkedAt.replace(/[:.]/g, "-");
-  const markdown = renderQueue(items, { checkedAt, summary, checked: chosen.length, skipped });
+  const markdown = renderQueue(items, { checkedAt, summary, checked: chosen.length, skipped, triggers: renderTriggers(triggers) });
   await writeFile(join(outDir, `review-${stamp}.md`), markdown, "utf8");
-  await writeFile(join(outDir, `review-${stamp}.json`), JSON.stringify({ checkedAt, summary, items, skipped }, null, 1), "utf8");
+  await writeFile(join(outDir, `review-${stamp}.json`), JSON.stringify({ checkedAt, summary, items, skipped, triggers }, null, 1), "utf8");
   await writeFile(baselineFile, JSON.stringify(baseline, null, 1), "utf8");
   console.log(`\nreview queue: ${join(outDir, `review-${stamp}.md`)}`);
+  if (triggers.length) console.log(`dated maintenance triggers open: ${triggers.map((t) => `${t.due} ${t.slug}`).join("; ")}`);
   console.log(`review ${items.filter((i) => i.status === "review").length} · notes ${items.filter((i) => i.status === "note").length} · unavailable ${items.filter((i) => i.status === "unavailable").length}`);
 }
 

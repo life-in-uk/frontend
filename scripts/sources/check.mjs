@@ -170,7 +170,7 @@ export function reviewQueue(inventory, results) {
 }
 
 /** Human-readable review queue. */
-export function renderQueue(items, { checkedAt, summary, checked, skipped }) {
+export function renderQueue(items, { checkedAt, summary, checked, skipped, triggers = "" }) {
   const lines = [
     `# Source review queue — ${checkedAt}`,
     "",
@@ -182,6 +182,7 @@ export function renderQueue(items, { checkedAt, summary, checked, skipped }) {
     "",
     `Review: ${items.filter((i) => i.status === "review").length} · Notes: ${items.filter((i) => i.status === "note").length} · Unavailable: ${items.filter((i) => i.status === "unavailable").length}`,
   ];
+  if (triggers) lines.push(triggers.trimEnd());
   for (const item of items) {
     lines.push("", `## [${item.status.toUpperCase()}] ${item.organisation} — ${item.title}`, "", `- URL: ${item.url}`, `- Maintenance priority: ${item.risk}`);
     if (item.detail) lines.push(`- Unavailable: ${item.detail} (the source could not be read; this is not a detected change)`);
