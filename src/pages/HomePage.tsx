@@ -28,6 +28,7 @@ import "../components/home/Home.css";
 const FEATURED_COUNT = 4;
 const MORE_GUIDES_LIMIT = 8;
 const QUESTIONS_PER_GROUP = 6;
+const NO_SOURCE_GUIDES: GuideMetadata[] = [];
 
 const LAUNCHED = launchedTopics();
 const DOMAINS = LAUNCHED.map((topic) => topic.domain);
@@ -65,13 +66,17 @@ export function HomePage({ locale = "zh-CN" }: { locale?: GuideLocale }) {
   const localized = useLocalizedGuides(locale);
   const translatedPage = locale !== "zh-CN";
   const ui = SITE_UI[locale];
-  const status =
-    source.status === "error" || localized.status === "error"
+  // During a source-catalogue outage a translated home page still lists the
+  // cards its own published catalogue provides, without Chinese fallbacks.
+  const sourceUnavailable = translatedPage && source.status === "error" && localized.status === "ready";
+  const status = sourceUnavailable
+    ? "ready"
+    : source.status === "error" || localized.status === "error"
       ? "error"
       : source.status === "ready" && localized.status === "ready"
         ? "ready"
         : "loading";
-  const guides = source.status === "ready" ? source.guides : undefined;
+  const guides = source.status === "ready" ? source.guides : sourceUnavailable ? NO_SOURCE_GUIDES : undefined;
   const translations = localized.status === "ready" ? localized.guides : undefined;
   // Translated home cards can show labelled Chinese fallbacks. Search uses
   // only the selected locale's public list, independently of those cards.
