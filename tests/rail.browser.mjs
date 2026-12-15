@@ -57,6 +57,10 @@ try {
     assert.equal(await card.getByLabel("Board").inputValue(), "arrivals");
     await card.getByRole("textbox", { name: "Search station" }).fill("kgx");
     await card.getByRole("button", { name: /Kings Cross/ }).waitFor();
+    for (const query of ["King's Cross", "King’s Cross"]) {
+      await card.getByRole("textbox", { name: "Search station" }).fill(query);
+      await card.getByRole("button", { name: /London Kings Cross/ }).waitFor();
+    }
     await card.getByRole("textbox", { name: "Search station" }).fill("shf");
     await card.getByRole("button", { name: "Sheffield", exact: true }).click();
     assert.equal(state.requests, 0);

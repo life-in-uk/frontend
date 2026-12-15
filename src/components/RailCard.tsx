@@ -4,7 +4,7 @@ import { getDisruptions, RailNotConfiguredError, RailRateLimitedError } from "..
 import { GUIDE_LOCALE_LANG, type GuideLocale } from "../guides/locales";
 import { TRAVEL_UI } from "../travel/i18n";
 import { RAIL_UI } from "../travel/railI18n";
-import { loadStations } from "../rail/stations";
+import { loadStations, matchStations } from "../rail/stations";
 import type { Board, Direction } from "../rail/api";
 import type { Station } from "../rail/stations";
 import "./RailCard.css";
@@ -34,7 +34,7 @@ export function RailCard({ locale = "zh-CN" }: { locale?: GuideLocale }) {
     setRequest({ crs: station.crs, direction, id: Date.now() });
   }
   function changeDirection(value: Direction) { setDirection(value); setRequest(null); setState({ status: "idle" }); }
-  const matches = !station && query.trim().length >= 2 ? stations?.filter(s => (s.name.toLocaleLowerCase().includes(query.trim().toLocaleLowerCase()) || s.crs.toLowerCase().includes(query.trim().toLowerCase()))).slice(0, 20) ?? [] : [];
+  const matches = !station && query.trim().length >= 2 ? (stations ? matchStations(stations, query).slice(0, 20) : []) : [];
   return <section className="information-section rail-section" aria-labelledby="rail-heading">
     <article className="information-card rail-card" aria-busy={state.status === "loading"}>
       <header className="rail-header">
