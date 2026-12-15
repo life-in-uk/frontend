@@ -44,3 +44,18 @@ test("rejects mismatched station and direction and malformed disruption records"
   body = { ...valid, disruptions: [disruption] };
   assert.deepEqual(await getDisruptions("SHF", "arrivals", new AbortController().signal), body);
 });
+
+test("station search ignores apostrophe variants and keeps name and CRS matches", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const { parseStations, matchStations } = await import("../src/rail/stations.ts");
+  const stations = parseStations(await readFile(new URL("../public/rail/stations.csv", import.meta.url), "utf8"));
+  const crs = (query) => matchStations(stations, query).map(station => station.crs);
+  for (const query of ["King's Cross", "King’s Cross", "Kings Cross", "KGX", "kgx"]) {
+    assert.ok(crs(query).includes("KGX"), query);
+  }
+  assert.equal(stations.find(station => station.crs === "KGX").name, "London Kings Cross");
+  assert.ok(crs("St James Park").includes("SJP"));
+  assert.ok(crs("St James' Park").includes("SJP"));
+  assert.ok(crs("Sheffield").includes("SHF"));
+  assert.deepEqual(matchStations(stations, "''"), []);
+});
