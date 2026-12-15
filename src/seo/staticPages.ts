@@ -24,6 +24,7 @@ import type { GuideDomain, GuideDomainId } from "../guides/domains.ts";
 import { formatUkDateFor } from "../guides/format.ts";
 import { GUIDE_INDEX_COPY } from "../guides/guideIndex.ts";
 import { ABOUT_CONTENT } from "../about/aboutContent.ts";
+import { EDITORIAL_COPY, EDITORIAL_LABEL, editorialPolicyPath } from "../about/editorial.ts";
 import { groupGuidesByDomain } from "../guides/indexGroups.ts";
 import {
   GUIDE_LOCALE_HREFLANG,
@@ -343,6 +344,7 @@ export function staticGuidePage(input: StaticGuideInput): StaticPage {
     `<div class="guide-body">${renderBlocks(body, { locale, domain, references })}</div>`,
     notice ? `<p class="guide-notice">${escapeHtml(notice)}</p>` : "",
     renderEvidence(guide, locale),
+    `<p class="guide-editorial">${escapeHtml(EDITORIAL_COPY[locale].responsibility)} — <bdi dir="ltr">${escapeHtml(EDITORIAL_LABEL)}</bdi> · <a href="${editorialPolicyPath(locale)}">${escapeHtml(EDITORIAL_COPY[locale].policy)}</a></p>`,
     `</article>`,
     // Sections without a curated list keep their section-wide list; their few cross-section next steps are added after it.
     curated
