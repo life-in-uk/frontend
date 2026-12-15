@@ -24,7 +24,7 @@ export const ABOUT_CONTENT: Readonly<Record<GuideLocale, AboutCopy>> = {
         "heading": "我们如何准备指南",
         "paragraphs": [
           "我们用人工智能辅助研究、撰写和翻译。重要说法与引用来源逐一比对，各语言版本也核对主要规则及数字是否一致，并对指南文件做自动检查。网站所有者负责批准发布。示例可以按读者的语言需要调整，适用规则及其限制在各版本中保持一致。",
-          "Life in UK Editorial 对指南内容负责。发布日期指该版本发布的日期，修改日期记录该版本最近一次更新的时间，来源查阅日期记录何时查阅该来源。如记录了事实核对日期，我们会说明核对的是哪条规则或哪段内容。"
+          "Life in UK Editorial 对指南内容负责。发布日期指该版本发布的日期，修改日期记录该版本最近一次更新的时间，来源查阅日期记录何时查阅该来源。整篇指南的核对日期表示上次对照所引来源核对主要事实的时间。如注明核对的是某条规则或某段内容，该日期只适用于该规则或段落。"
         ]
       },
       {
@@ -62,7 +62,7 @@ export const ABOUT_CONTENT: Readonly<Record<GuideLocale, AboutCopy>> = {
         "heading": "我們如何準備指南",
         "paragraphs": [
           "我們以人工智慧輔助研究、撰稿及翻譯，並比對重要資訊與所引資料、查核各語言版本的主要規定和數字，以及執行指南檔案的自動檢查。內容由網站所有者批准發布。例子可依讀者的語言需求調整，各版本仍維持相同的適用規定與限制。",
-          "Life in UK Editorial 對指南內容負責。發布日期是該版本發布的日期，修改日期記錄該版本最近一次更新的時間，來源查閱日期記錄何時查閱該來源。如有記錄事實查核日期，我們會說明查核涵蓋哪條規定或哪段內容。"
+          "Life in UK Editorial 對指南內容負責。發布日期是該版本發布的日期，修改日期記錄該版本最近一次更新的時間，來源查閱日期記錄何時查閱該來源。整篇指南的查核日期表示上次對照所引來源查核主要事實的時間。如註明查核的是某條規定或某段內容，該日期只適用於該規定或段落。"
         ]
       },
       {
@@ -100,7 +100,7 @@ export const ABOUT_CONTENT: Readonly<Record<GuideLocale, AboutCopy>> = {
         "heading": "How we prepare Guides",
         "paragraphs": [
           "We use AI to assist research, drafting and translation. We compare material claims with the cited sources, check that key rules and numbers agree across languages, and use automated checks on the Guide files. The site owner approves publication. Examples can be adapted to readers' language needs. We keep the applicable rule and its limits consistent across versions.",
-          "Life in UK Editorial is responsible for the Guides. A publication date refers to the published version. A modification date records when that version was last updated. A source access date records when that source was consulted. When a factual check date is recorded, we identify the rule or passage it covers."
+          "Life in UK Editorial is responsible for the Guides. A publication date refers to the published version. A modification date records when that version was last updated. A source access date records when that source was consulted. A check date for a Guide shows when its key facts were checked against the cited sources. A check date given for a specific rule or passage applies only to that rule or passage."
         ]
       },
       {
@@ -138,7 +138,7 @@ export const ABOUT_CONTENT: Readonly<Record<GuideLocale, AboutCopy>> = {
         "heading": "ہم رہنمائی کیسے تیار کرتے ہیں؟",
         "paragraphs": [
           "ہم تحقیق، مسودے اور ترجمے میں مصنوعی ذہانت کی مدد لیتے ہیں۔ اہم باتوں کو حوالے سے ملاتے ہیں، زبانوں میں اہم قواعد اور اعداد کی مطابقت دیکھتے ہیں اور فائلوں کی خودکار جانچ کرتے ہیں۔ اشاعت کی منظوری ویب سائٹ کا مالک دیتا ہے۔ مثال زبان کے مطابق بدل سکتی ہے؛ لاگو قاعدہ اور اس کی حدود وہی رہتی ہیں۔",
-          "رہنمائی کے مواد کی ذمہ داری Life in UK Editorial کی ہے۔ تاریخِ اشاعت اس نسخے کی اشاعت کی تاریخ ہے۔ تاریخِ ترمیم بتاتی ہے کہ اس نسخے کو آخری بار کب بدلا گیا۔ ماخذ تک رسائی کی تاریخ بتاتی ہے کہ وہ ماخذ کب دیکھا گیا۔ جہاں حقائق کی جانچ کی تاریخ درج ہو، وہاں ہم بتاتے ہیں کہ کون سا قاعدہ یا عبارت جانچی گئی۔"
+          "رہنمائی کے مواد کی ذمہ داری Life in UK Editorial کی ہے۔ تاریخِ اشاعت اس نسخے کی اشاعت کی تاریخ ہے۔ تاریخِ ترمیم بتاتی ہے کہ اس نسخے کو آخری بار کب بدلا گیا۔ ماخذ تک رسائی کی تاریخ بتاتی ہے کہ وہ ماخذ کب دیکھا گیا۔ پوری رہنمائی کی جانچ کی تاریخ بتاتی ہے کہ اس کے اہم حقائق کا حوالہ دیے گئے ماخذ سے موازنہ کب کیا گیا۔ اگر کسی خاص قاعدے یا عبارت کی جانچ کی تاریخ دی گئی ہے تو وہ صرف اسی قاعدے یا عبارت پر لاگو ہوتی ہے۔"
         ]
       },
       {
@@ -176,7 +176,7 @@ export const ABOUT_CONTENT: Readonly<Record<GuideLocale, AboutCopy>> = {
         "heading": "हम गाइड कैसे तैयार करते हैं?",
         "paragraphs": [
           "हम शोध, मसौदे और अनुवाद में कृत्रिम बुद्धिमत्ता की मदद लेते हैं। अहम बातों को दिए गए स्रोतों से मिलाते हैं, अलग-अलग भाषाओं में नियमों और आँकड़ों की एकरूपता देखते हैं और गाइड की फ़ाइलों की स्वचालित जाँच करते हैं। प्रकाशन की मंज़ूरी वेबसाइट का मालिक देता है। पाठकों की भाषा के हिसाब से उदाहरण बदल सकते हैं। लागू नियम और उनकी सीमाएँ समान रहती हैं।",
-          "गाइड की सामग्री की ज़िम्मेदारी Life in UK Editorial की है। प्रकाशन की तारीख उस संस्करण के प्रकाशित होने की तारीख है। संशोधन की तारीख बताती है कि उस संस्करण को आख़िरी बार कब बदला गया। स्रोत देखने की तारीख बताती है कि स्रोत कब देखा गया। जहाँ तथ्य-जाँच की तारीख दर्ज होती है, हम बताते हैं कि किस नियम या अंश की जाँच हुई।"
+          "गाइड की सामग्री की ज़िम्मेदारी Life in UK Editorial की है। प्रकाशन की तारीख उस संस्करण के प्रकाशित होने की तारीख है। संशोधन की तारीख बताती है कि उस संस्करण को आख़िरी बार कब बदला गया। स्रोत देखने की तारीख बताती है कि स्रोत कब देखा गया। पूरी गाइड की जाँच की तारीख बताती है कि उसके मुख्य तथ्यों का मिलान दिए गए स्रोतों से कब किया गया। अगर किसी खास नियम या अंश की जाँच की तारीख दी गई है, तो वह सिर्फ़ उसी नियम या अंश पर लागू होती है।"
         ]
       },
       {

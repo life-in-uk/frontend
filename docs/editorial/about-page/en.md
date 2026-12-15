@@ -12,7 +12,7 @@ We start with legislation, official guidance, regulators and public services suc
 
 We use AI to assist research, drafting and translation. We compare material claims with the cited sources, check that key rules and numbers agree across languages, and use automated checks on the Guide files. The site owner approves publication. Examples can be adapted to readers' language needs. We keep the applicable rule and its limits consistent across versions.
 
-Life in UK Editorial is responsible for the Guides. A publication date refers to the published version. A modification date records when that version was last updated. A source access date records when that source was consulted. When a factual check date is recorded, we identify the rule or passage it covers.
+Life in UK Editorial is responsible for the Guides. A publication date refers to the published version. A modification date records when that version was last updated. A source access date records when that source was consulted. A check date for a Guide shows when its key facts were checked against the cited sources. A check date given for a specific rule or passage applies only to that rule or passage.
 
 ## Corrections
 
