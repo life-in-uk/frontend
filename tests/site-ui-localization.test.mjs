@@ -110,6 +110,13 @@ test("the Simplified Chinese home page has no fallbacks", () => {
   assert.ok(items.every((item) => !item.fallback && item.locale === "zh-CN" && item.href.startsWith("/zh-CN/")));
 });
 
+test("without the source catalogue a translated home page lists only its own published Guides (#75)", () => {
+  const items = localizeHomeGuides([], [meta(gp, "Just arrived in the UK: how do I register with a GP?", "health-nhs")], domains, "en");
+  assert.deepEqual(items.map((item) => [item.guide.slug, item.locale, item.fallback, item.href]), [
+    [gp, "en", false, `/en/health/${gp}`],
+  ]);
+});
+
 test("a translation in the wrong section never counts as translated", () => {
   const items = localizeHomeGuides(source, [meta(gp, "Wrong section", "money")], domains, "hi");
   assert.equal(items.find((item) => item.guide.slug === gp).fallback, true);

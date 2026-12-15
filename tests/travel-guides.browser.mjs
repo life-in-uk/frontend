@@ -96,13 +96,12 @@ try {
   await page.waitForURL(url(article("ur")));
   await page.getByRole("heading", { level: 1, name: title("ur") }).waitFor();
 
-  // A source-list outage affects the homepage's combined Guide cards separately.
+  // During a source-list outage the translated homepage keeps its own published cards (#75).
   sourceListUnavailable = true;
   await page.goto(url("/en"));
-  await page.getByText(SITE_UI.en.featured.error, { exact: true }).waitFor();
-  await page.locator(`main a[href="${hub("en")}"]`).waitFor();
-  assert.equal(await page.locator(`main a[href="${article("en")}"]`).count(), 0);
-  await page.locator(`main a[href="${hub("en")}"]`).click();
+  await page.locator(`main a[href="${article("en")}"]`).first().waitFor();
+  assert.equal(await page.getByText(SITE_UI.en.featured.error, { exact: true }).count(), 0);
+  await page.locator(`main a[href="${hub("en")}"]`).first().click();
   await page.locator(`main a[href="${article("en")}"]`).waitFor();
   sourceListUnavailable = false;
 
